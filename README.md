@@ -7,11 +7,10 @@ empties pails into the big bin and pushes a trolley. Every task starts where the
 
 [![Watch the timelapse](timelapse/preview.gif)](timelapse/laundromat_timelapse.mp4)
 
-*The full 5 h 05 min in 73 seconds (about 400x, slowed to 1x speed for the trolley, the pail and the washer). Click for the full
+*The full 5 h 05 min in 104 seconds (about 500x, slowed to 1x speed for nine tasks, from loading the small machine to building the towel tower). Click for the full
 timelapse in 1080p.*
 
-The robot is operated by our own controller: whole-body walking and balance, navigation, table and floor picks, placing,
-stacking and lining up, machine doors and buttons, two-hand carrying, and pushing the trolley.
+The robot is operated by our own controller.
 
 ## The episode
 
@@ -40,7 +39,35 @@ Four synchronised cameras, frame for frame the same timeline.
 | left hand camera | 1440x1080 | 33.33 | 610,497 | 13.9 GB |
 | right hand camera | 1440x1080 | 33.33 | 610,497 | 14.0 GB |
 
-The full-length films (HEVC) are too large for GitHub and are not stored in this repository.
+
+
+## Recorded motion
+
+The whole episode as numbers, frame for frame the same as the films: 610,497 frames, one file per task.
+Download: [motion_data.zip](https://github.com/RareSense/long-horizon-laundromat/releases/download/v1.0/motion_data.zip) (0.7 GB).
+`task_00` is the sorting work at the table, `task_01` to `task_93` are the tasks below, `task_94` is the task under way when the films end.
+
+```python
+import numpy as np
+z = np.load("motion/task_05.npz")
+print(z["task"], z["joint_position"].shape)   # frames x 33 joints
+```
+
+| array | shape | content |
+|---|---|---|
+| `frame`, `time` | T | frame number in the films, seconds (0.03 s per frame) |
+| `root_pose` | T x 7 | pelvis position (m) and quaternion x, y, z, w |
+| `root_velocity` | T x 6 | pelvis linear (m/s) and angular (rad/s) velocity |
+| `joint_position`, `joint_velocity`, `joint_torque` | T x 33 | all joints including the gripper fingers, order in `joint_names` |
+| `arm_command` | T x 14 | position command of the arm joints (rad), order in `arm_joint_names` |
+| `table_objects` | T x 19 x 13 | things at the first table: pose (7), linear and angular velocity (6), order in `table_object_names` |
+| `store_objects_start` | 414 x 7 | pose of every other movable thing and machine door at the start of the task, order in `store_object_names` |
+| `moving_objects` | T x M x 13 | those that move during the task: pose (7), velocities (6) |
+| `moving_object_index` | M | their rows in `store_object_names` |
+| `task` | | the task in words |
+
+Gripper finger joints are in metres and newtons, all other joints in radians and newton metres.
+Contact forces are not part of the data.
 
 ![The four cameras](look/four_cameras.jpg)
 
