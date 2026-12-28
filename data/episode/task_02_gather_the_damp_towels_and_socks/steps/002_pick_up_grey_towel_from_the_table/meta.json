@@ -1,0 +1,9 @@
+{
+ "step": 2,
+ "action": "pick up grey towel from the table",
+ "start_frame": 26128,
+ "end_frame": 26248,
+ "start_time": 783.84,
+ "end_time": 787.44,
+ "seconds": 3.6
+}

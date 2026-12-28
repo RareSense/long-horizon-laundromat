@@ -1,0 +1,190 @@
+{
+ "task": 34,
+ "title": "Lay a face cloth ready at each of two places of the south hall",
+ "goal": "one cloth at each place",
+ "start_frame": 222203,
+ "end_frame": 228568,
+ "start_time": 6666.09,
+ "end_time": 6857.04,
+ "frames": 6365,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 222203,
+   "end_frame": 225335,
+   "start_time": 6666.09,
+   "end_time": 6760.05,
+   "seconds": 93.96,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up face cloth from the table",
+   "start_frame": 225335,
+   "end_frame": 225475,
+   "start_time": 6760.05,
+   "end_time": 6764.25,
+   "seconds": 4.2,
+   "folder": "steps/002_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up face cloth from the table",
+   "start_frame": 225475,
+   "end_frame": 225643,
+   "start_time": 6764.25,
+   "end_time": 6769.29,
+   "seconds": 5.04,
+   "folder": "steps/003_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 225643,
+   "end_frame": 226435,
+   "start_time": 6769.29,
+   "end_time": 6793.05,
+   "seconds": 23.76,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put face cloth on the table",
+   "start_frame": 226435,
+   "end_frame": 226552,
+   "start_time": 6793.05,
+   "end_time": 6796.56,
+   "seconds": 3.51,
+   "folder": "steps/005_put_face_cloth_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "walk",
+   "start_frame": 226552,
+   "end_frame": 228448,
+   "start_time": 6796.56,
+   "end_time": 6853.44,
+   "seconds": 56.88,
+   "folder": "steps/006_walk"
+  },
+  {
+   "step": 7,
+   "action": "put face cloth on the table",
+   "start_frame": 228448,
+   "end_frame": 228568,
+   "start_time": 6853.44,
+   "end_time": 6857.04,
+   "seconds": 3.6,
+   "folder": "steps/007_put_face_cloth_on_the_table"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "cloth_b__71",
+   "start": [
+    -5.466,
+    -17.38,
+    0.925,
+    0.0,
+    0.0,
+    -0.7071,
+    0.7071
+   ],
+   "end": [
+    -8.7624,
+    -17.378,
+    0.925,
+    0.0,
+    0.0,
+    -0.6929,
+    0.721
+   ]
+  },
+  {
+   "name": "cloth_d__71",
+   "start": [
+    -5.3455,
+    -17.3854,
+    0.925,
+    0.0,
+    0.0,
+    -0.7143,
+    0.6999
+   ],
+   "end": [
+    -9.9431,
+    -15.2561,
+    0.925,
+    -0.0,
+    -0.0,
+    0.7511,
+    -0.6602
+   ]
+  },
+  {
+   "name": "can_a__5",
+   "start": [
+    4.1884,
+    6.828,
+    0.9661,
+    -0.0009,
+    -0.0026,
+    0.7864,
+    -0.6177
+   ],
+   "end": [
+    4.1881,
+    6.828,
+    0.9661,
+    -0.0028,
+    -0.0008,
+    0.7865,
+    -0.6176
+   ]
+  },
+  {
+   "name": "cup__4",
+   "start": [
+    7.9627,
+    8.4208,
+    0.4881,
+    0.3785,
+    -0.5635,
+    0.6115,
+    0.4065
+   ],
+   "end": [
+    7.9627,
+    8.4205,
+    0.4881,
+    0.3785,
+    -0.5635,
+    0.6115,
+    0.4064
+   ]
+  },
+  {
+   "name": "cup2__4",
+   "start": [
+    8.3474,
+    8.4364,
+    0.4881,
+    0.6792,
+    0.0284,
+    0.5398,
+    0.4965
+   ],
+   "end": [
+    8.3465,
+    8.4214,
+    0.4881,
+    0.6774,
+    -0.0574,
+    0.473,
+    0.5605
+   ]
+  }
+ ]
+}

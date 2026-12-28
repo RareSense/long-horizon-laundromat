@@ -1,0 +1,117 @@
+{
+ "task": 30,
+ "title": "Warm up dryer 5 for the evening guests: look inside, shut it, start it",
+ "goal": "door shut, dryer 5 running",
+ "start_frame": 204825,
+ "end_frame": 208624,
+ "start_time": 6144.75,
+ "end_time": 6258.72,
+ "frames": 3799,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 204825,
+   "end_frame": 207194,
+   "start_time": 6144.75,
+   "end_time": 6215.82,
+   "seconds": 71.07,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "open the door of dryer 5",
+   "start_frame": 207194,
+   "end_frame": 207627,
+   "start_time": 6215.82,
+   "end_time": 6228.81,
+   "seconds": 12.99,
+   "folder": "steps/002_open_the_door_of_dryer_5"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 207627,
+   "end_frame": 208069,
+   "start_time": 6228.81,
+   "end_time": 6242.07,
+   "seconds": 13.26,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "close the door of dryer 5",
+   "start_frame": 208069,
+   "end_frame": 208329,
+   "start_time": 6242.07,
+   "end_time": 6249.87,
+   "seconds": 7.8,
+   "folder": "steps/004_close_the_door_of_dryer_5"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 208329,
+   "end_frame": 208514,
+   "start_time": 6249.87,
+   "end_time": 6255.42,
+   "seconds": 5.55,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "press the start button of dryer 5",
+   "start_frame": 208514,
+   "end_frame": 208624,
+   "start_time": 6255.42,
+   "end_time": 6258.72,
+   "seconds": 3.3,
+   "folder": "steps/006_press_the_start_button_of_dryer_5"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "dryer_btn_W105",
+   "start": [
+    -2.5,
+    10.415,
+    0.0,
+    -0.0,
+    -0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    -2.5,
+    10.415,
+    0.0,
+    -0.0,
+    -0.0,
+    0.7071,
+    0.7071
+   ]
+  },
+  {
+   "name": "dryer_door_W105",
+   "start": [
+    -2.5006,
+    10.4147,
+    -0.0,
+    0.0,
+    0.0,
+    0.7074,
+    0.7068
+   ],
+   "end": [
+    -2.5024,
+    10.4135,
+    -0.0,
+    0.0,
+    -0.0,
+    0.7085,
+    0.7057
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "task": 79,
+ "title": "Two clean face cloths for the window seats: one onto the first and one onto the middle window table",
+ "goal": "one cloth at each table",
+ "start_frame": 518040,
+ "end_frame": 521690,
+ "start_time": 15541.2,
+ "end_time": 15650.7,
+ "frames": 3650,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 518040,
+   "end_frame": 518545,
+   "start_time": 15541.2,
+   "end_time": 15556.35,
+   "seconds": 15.15,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up face cloth from the table",
+   "start_frame": 518545,
+   "end_frame": 518694,
+   "start_time": 15556.35,
+   "end_time": 15560.82,
+   "seconds": 4.47,
+   "folder": "steps/002_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 518694,
+   "end_frame": 519560,
+   "start_time": 15560.82,
+   "end_time": 15586.8,
+   "seconds": 25.98,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "put face cloth on the table",
+   "start_frame": 519560,
+   "end_frame": 519711,
+   "start_time": 15586.8,
+   "end_time": 15591.33,
+   "seconds": 4.53,
+   "folder": "steps/004_put_face_cloth_on_the_table"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 519711,
+   "end_frame": 520578,
+   "start_time": 15591.33,
+   "end_time": 15617.34,
+   "seconds": 26.01,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "pick up face cloth from the table",
+   "start_frame": 520578,
+   "end_frame": 520716,
+   "start_time": 15617.34,
+   "end_time": 15621.48,
+   "seconds": 4.14,
+   "folder": "steps/006_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 520716,
+   "end_frame": 521582,
+   "start_time": 15621.48,
+   "end_time": 15647.46,
+   "seconds": 25.98,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "put face cloth on the table",
+   "start_frame": 521582,
+   "end_frame": 521690,
+   "start_time": 15647.46,
+   "end_time": 15650.7,
+   "seconds": 3.24,
+   "folder": "steps/008_put_face_cloth_on_the_table"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "cloth_a__32",
+   "start": [
+    4.1376,
+    5.0397,
+    0.942,
+    0.6619,
+    -0.2488,
+    -0.2488,
+    0.6619
+   ],
+   "end": [
+    4.261,
+    10.2711,
+    0.942,
+    0.5254,
+    -0.4732,
+    -0.4732,
+    0.5254
+   ]
+  },
+  {
+   "name": "cloth_c__99",
+   "start": [
+    4.1937,
+    4.8693,
+    0.942,
+    -0.0304,
+    -0.7065,
+    0.7065,
+    0.0304
+   ],
+   "end": [
+    3.0714,
+    10.2662,
+    0.942,
+    -0.5301,
+    -0.4679,
+    0.4679,
+    0.5301
+   ]
+  }
+ ]
+}

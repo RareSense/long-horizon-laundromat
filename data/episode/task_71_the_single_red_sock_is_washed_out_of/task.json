@@ -1,0 +1,219 @@
+{
+ "task": 71,
+ "title": "The single red sock is washed: out of big washer 6 and onto the second corner table; the other socks stay in for the next wash",
+ "goal": "red sock on the table, washer 6 shut",
+ "start_frame": 451872,
+ "end_frame": 457787,
+ "start_time": 13556.16,
+ "end_time": 13733.61,
+ "frames": 5915,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 451872,
+   "end_frame": 452162,
+   "start_time": 13556.16,
+   "end_time": 13564.86,
+   "seconds": 8.7,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "open the door of big washer 6",
+   "start_frame": 452162,
+   "end_frame": 452375,
+   "start_time": 13564.86,
+   "end_time": 13571.25,
+   "seconds": 6.39,
+   "folder": "steps/002_open_the_door_of_big_washer_6"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 452375,
+   "end_frame": 452408,
+   "start_time": 13571.25,
+   "end_time": 13572.24,
+   "seconds": 0.99,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "open the door of big washer 6",
+   "start_frame": 452408,
+   "end_frame": 452674,
+   "start_time": 13572.24,
+   "end_time": 13580.22,
+   "seconds": 7.98,
+   "folder": "steps/004_open_the_door_of_big_washer_6"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 452674,
+   "end_frame": 453112,
+   "start_time": 13580.22,
+   "end_time": 13593.36,
+   "seconds": 13.14,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "take red sock out of big washer 6",
+   "start_frame": 453112,
+   "end_frame": 453366,
+   "start_time": 13593.36,
+   "end_time": 13600.98,
+   "seconds": 7.62,
+   "folder": "steps/006_take_red_sock_out_of_big_washer_6"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 453366,
+   "end_frame": 455478,
+   "start_time": 13600.98,
+   "end_time": 13664.34,
+   "seconds": 63.36,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "put red sock on the table",
+   "start_frame": 455478,
+   "end_frame": 455694,
+   "start_time": 13664.34,
+   "end_time": 13670.82,
+   "seconds": 6.48,
+   "folder": "steps/008_put_red_sock_on_the_table"
+  },
+  {
+   "step": 9,
+   "action": "walk",
+   "start_frame": 455694,
+   "end_frame": 457388,
+   "start_time": 13670.82,
+   "end_time": 13721.64,
+   "seconds": 50.82,
+   "folder": "steps/009_walk"
+  },
+  {
+   "step": 10,
+   "action": "close the door of big washer 6",
+   "start_frame": 457388,
+   "end_frame": 457611,
+   "start_time": 13721.64,
+   "end_time": 13728.33,
+   "seconds": 6.69,
+   "folder": "steps/010_close_the_door_of_big_washer_6"
+  },
+  {
+   "step": 11,
+   "action": "walk",
+   "start_frame": 457611,
+   "end_frame": 457753,
+   "start_time": 13728.33,
+   "end_time": 13732.59,
+   "seconds": 4.26,
+   "folder": "steps/011_walk"
+  },
+  {
+   "step": 12,
+   "action": "close the door of big washer 6",
+   "start_frame": 457753,
+   "end_frame": 457787,
+   "start_time": 13732.59,
+   "end_time": 13733.61,
+   "seconds": 1.02,
+   "folder": "steps/012_close_the_door_of_big_washer_6"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "bigwash_door_1MN06",
+   "start": [
+    -1.2397,
+    -2.3895,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    0.0006
+   ],
+   "end": [
+    -1.2398,
+    -2.3896,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0005
+   ]
+  },
+  {
+   "name": "socks_mint__81",
+   "start": [
+    -0.9523,
+    -2.3642,
+    0.3934,
+    0.5491,
+    -0.4407,
+    0.7043,
+    -0.0908
+   ],
+   "end": [
+    -0.9682,
+    -2.3761,
+    0.3753,
+    0.214,
+    -0.6272,
+    0.6903,
+    -0.2905
+   ]
+  },
+  {
+   "name": "socks_red__81",
+   "start": [
+    -1.0152,
+    -2.3887,
+    0.3716,
+    0.0313,
+    -0.0583,
+    0.9643,
+    -0.2565
+   ],
+   "end": [
+    4.1964,
+    5.7698,
+    0.9328,
+    -0.0006,
+    -0.0009,
+    0.8662,
+    -0.4997
+   ]
+  },
+  {
+   "name": "socks_red__86",
+   "start": [
+    -0.9397,
+    -2.4268,
+    0.3774,
+    -0.3933,
+    0.6106,
+    0.5492,
+    -0.4134
+   ],
+   "end": [
+    -0.9402,
+    -2.4282,
+    0.3778,
+    -0.3857,
+    0.6401,
+    0.5373,
+    -0.3909
+   ]
+  }
+ ]
+}

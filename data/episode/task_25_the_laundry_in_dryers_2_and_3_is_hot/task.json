@@ -1,0 +1,97 @@
+{
+ "task": 25,
+ "title": "The laundry in dryers 2 and 3 is hot: open both doors and let them air",
+ "goal": "both doors wide open",
+ "start_frame": 173428,
+ "end_frame": 175308,
+ "start_time": 5202.84,
+ "end_time": 5259.24,
+ "frames": 1880,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 173428,
+   "end_frame": 174199,
+   "start_time": 5202.84,
+   "end_time": 5225.97,
+   "seconds": 23.13,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "open the door of dryer 3",
+   "start_frame": 174199,
+   "end_frame": 174630,
+   "start_time": 5225.97,
+   "end_time": 5238.9,
+   "seconds": 12.93,
+   "folder": "steps/002_open_the_door_of_dryer_3"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 174630,
+   "end_frame": 174962,
+   "start_time": 5238.9,
+   "end_time": 5248.86,
+   "seconds": 9.96,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "open the door of dryer 2",
+   "start_frame": 174962,
+   "end_frame": 175308,
+   "start_time": 5248.86,
+   "end_time": 5259.24,
+   "seconds": 10.38,
+   "folder": "steps/004_open_the_door_of_dryer_2"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "dryer_door_W102",
+   "start": [
+    -4.9006,
+    10.4147,
+    -0.0,
+    -0.0,
+    0.0,
+    0.7074,
+    0.7068
+   ],
+   "end": [
+    -5.1016,
+    9.3682,
+    -0.0,
+    -0.0,
+    0.0,
+    0.9989,
+    -0.0476
+   ]
+  },
+  {
+   "name": "dryer_door_W103",
+   "start": [
+    -4.1006,
+    10.4147,
+    -0.0,
+    -0.0,
+    0.0,
+    0.7074,
+    0.7068
+   ],
+   "end": [
+    -4.2524,
+    9.3094,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.9949,
+    -0.1007
+   ]
+  }
+ ]
+}

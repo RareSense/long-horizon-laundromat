@@ -1,0 +1,209 @@
+{
+ "task": 51,
+ "title": "Order 8: carry the light half to the last window table and build a tower: two towels below, the mint sock on top",
+ "goal": "tower of three at the window: two towels, the sock on top",
+ "start_frame": 297676,
+ "end_frame": 302977,
+ "start_time": 8930.28,
+ "end_time": 9089.31,
+ "frames": 5301,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 297676,
+   "end_frame": 298386,
+   "start_time": 8930.28,
+   "end_time": 8951.58,
+   "seconds": 21.3,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up white towel from the table",
+   "start_frame": 298386,
+   "end_frame": 298523,
+   "start_time": 8951.58,
+   "end_time": 8955.69,
+   "seconds": 4.11,
+   "folder": "steps/002_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up sand towel from the table",
+   "start_frame": 298523,
+   "end_frame": 298658,
+   "start_time": 8955.69,
+   "end_time": 8959.74,
+   "seconds": 4.05,
+   "folder": "steps/003_pick_up_sand_towel_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 298658,
+   "end_frame": 299763,
+   "start_time": 8959.74,
+   "end_time": 8992.89,
+   "seconds": 33.15,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put white towel on the table",
+   "start_frame": 299763,
+   "end_frame": 299948,
+   "start_time": 8992.89,
+   "end_time": 8998.44,
+   "seconds": 5.55,
+   "folder": "steps/005_put_white_towel_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put sand towel on the table",
+   "start_frame": 299948,
+   "end_frame": 300087,
+   "start_time": 8998.44,
+   "end_time": 9002.61,
+   "seconds": 4.17,
+   "folder": "steps/006_put_sand_towel_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 300087,
+   "end_frame": 300990,
+   "start_time": 9002.61,
+   "end_time": 9029.7,
+   "seconds": 27.09,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up mint sock from the table",
+   "start_frame": 300990,
+   "end_frame": 301127,
+   "start_time": 9029.7,
+   "end_time": 9033.81,
+   "seconds": 4.11,
+   "folder": "steps/008_pick_up_mint_sock_from_the_table"
+  },
+  {
+   "step": 9,
+   "action": "walk",
+   "start_frame": 301127,
+   "end_frame": 302214,
+   "start_time": 9033.81,
+   "end_time": 9066.42,
+   "seconds": 32.61,
+   "folder": "steps/009_walk"
+  },
+  {
+   "step": 10,
+   "action": "put mint sock on the table",
+   "start_frame": 302214,
+   "end_frame": 302355,
+   "start_time": 9066.42,
+   "end_time": 9070.65,
+   "seconds": 4.23,
+   "folder": "steps/010_put_mint_sock_on_the_table"
+  },
+  {
+   "step": 11,
+   "action": "build a tower",
+   "start_frame": 302355,
+   "end_frame": 302977,
+   "start_time": 9070.65,
+   "end_time": 9089.31,
+   "seconds": 18.66,
+   "folder": "steps/011_build_a_tower"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "towel_white__81",
+   "start": [
+    9.5874,
+    5.1498,
+    0.9328,
+    -0.0,
+    0.0,
+    0.9999,
+    -0.0156
+   ],
+   "end": [
+    6.8928,
+    10.2895,
+    0.9328,
+    -0.0003,
+    -0.0003,
+    0.7011,
+    0.7131
+   ]
+  },
+  {
+   "name": "towel_sand__81",
+   "start": [
+    9.5824,
+    5.2549,
+    0.9328,
+    0.0,
+    -0.0004,
+    0.9996,
+    -0.0283
+   ],
+   "end": [
+    6.9362,
+    10.2859,
+    0.9806,
+    0.0152,
+    -0.0502,
+    0.9969,
+    0.058
+   ]
+  },
+  {
+   "name": "socks_mint__81",
+   "start": [
+    9.5862,
+    5.3449,
+    0.9322,
+    0.0101,
+    -0.0371,
+    0.9991,
+    -0.0154
+   ],
+   "end": [
+    6.9775,
+    10.3004,
+    0.9322,
+    -0.0194,
+    -0.0332,
+    0.7101,
+    0.7031
+   ]
+  },
+  {
+   "name": "towel_white__c1",
+   "start": [
+    13.6197,
+    6.2,
+    0.9685,
+    0.5373,
+    0.4807,
+    -0.5179,
+    0.4605
+   ],
+   "end": [
+    13.6197,
+    6.2023,
+    0.9675,
+    0.5278,
+    0.4706,
+    -0.5278,
+    0.4706
+   ]
+  }
+ ]
+}

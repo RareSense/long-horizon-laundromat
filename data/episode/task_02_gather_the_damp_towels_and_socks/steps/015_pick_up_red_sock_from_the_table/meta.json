@@ -1,0 +1,9 @@
+{
+ "step": 15,
+ "action": "pick up red sock from the table",
+ "start_frame": 31111,
+ "end_frame": 31211,
+ "start_time": 933.33,
+ "end_time": 936.33,
+ "seconds": 3.0
+}

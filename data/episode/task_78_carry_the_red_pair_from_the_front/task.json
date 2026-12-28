@@ -1,0 +1,148 @@
+{
+ "task": 78,
+ "title": "Order 10 looks for a third red sock: carry the red pair from the front table beside the washed one, three in line",
+ "goal": "three red socks in line",
+ "start_frame": 514239,
+ "end_frame": 518040,
+ "start_time": 15427.17,
+ "end_time": 15541.2,
+ "frames": 3801,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 514239,
+   "end_frame": 515376,
+   "start_time": 15427.17,
+   "end_time": 15461.28,
+   "seconds": 34.11,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up red sock from the table",
+   "start_frame": 515376,
+   "end_frame": 515531,
+   "start_time": 15461.28,
+   "end_time": 15465.93,
+   "seconds": 4.65,
+   "folder": "steps/002_pick_up_red_sock_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up red sock from the table",
+   "start_frame": 515531,
+   "end_frame": 515618,
+   "start_time": 15465.93,
+   "end_time": 15468.54,
+   "seconds": 2.61,
+   "folder": "steps/003_pick_up_red_sock_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 515618,
+   "end_frame": 517441,
+   "start_time": 15468.54,
+   "end_time": 15523.23,
+   "seconds": 54.69,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put red sock on the table",
+   "start_frame": 517441,
+   "end_frame": 517543,
+   "start_time": 15523.23,
+   "end_time": 15526.29,
+   "seconds": 3.06,
+   "folder": "steps/005_put_red_sock_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put red sock on the table",
+   "start_frame": 517543,
+   "end_frame": 517647,
+   "start_time": 15526.29,
+   "end_time": 15529.41,
+   "seconds": 3.12,
+   "folder": "steps/006_put_red_sock_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "line the pieces up in a row",
+   "start_frame": 517647,
+   "end_frame": 518040,
+   "start_time": 15529.41,
+   "end_time": 15541.2,
+   "seconds": 11.79,
+   "folder": "steps/007_line_the_pieces_up_in_a_row"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_red__81",
+   "start": [
+    4.1964,
+    5.7698,
+    0.9328,
+    -0.0006,
+    -0.0009,
+    0.8662,
+    -0.4997
+   ],
+   "end": [
+    4.1791,
+    5.7748,
+    0.9327,
+    -0.0009,
+    -0.0003,
+    0.9999,
+    -0.0117
+   ]
+  },
+  {
+   "name": "socks_red__b1",
+   "start": [
+    -5.6014,
+    6.9901,
+    0.9327,
+    0.0009,
+    -0.0005,
+    -0.667,
+    -0.745
+   ],
+   "end": [
+    4.1787,
+    5.8637,
+    0.9327,
+    0.0009,
+    0.0003,
+    -0.9996,
+    0.0273
+   ]
+  },
+  {
+   "name": "socks_red__b2",
+   "start": [
+    -5.6926,
+    7.0015,
+    0.9327,
+    -0.0009,
+    0.0005,
+    0.6668,
+    0.7453
+   ],
+   "end": [
+    4.1782,
+    5.6844,
+    0.9327,
+    -0.0009,
+    -0.0003,
+    1.0,
+    0.0007
+   ]
+  }
+ ]
+}

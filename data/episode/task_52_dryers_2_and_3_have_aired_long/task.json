@@ -1,0 +1,200 @@
+{
+ "task": 52,
+ "title": "Dryers 2 and 3 have aired long enough: shut both doors and warm them up for the evening",
+ "goal": "both doors shut, both dryers running",
+ "start_frame": 302977,
+ "end_frame": 306436,
+ "start_time": 9089.31,
+ "end_time": 9193.08,
+ "frames": 3459,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 302977,
+   "end_frame": 304620,
+   "start_time": 9089.31,
+   "end_time": 9138.6,
+   "seconds": 49.29,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "close the door of dryer 3",
+   "start_frame": 304620,
+   "end_frame": 304879,
+   "start_time": 9138.6,
+   "end_time": 9146.37,
+   "seconds": 7.77,
+   "folder": "steps/002_close_the_door_of_dryer_3"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 304879,
+   "end_frame": 305064,
+   "start_time": 9146.37,
+   "end_time": 9151.92,
+   "seconds": 5.55,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "press the start button of dryer 3",
+   "start_frame": 305064,
+   "end_frame": 305230,
+   "start_time": 9151.92,
+   "end_time": 9156.9,
+   "seconds": 4.98,
+   "folder": "steps/004_press_the_start_button_of_dryer_3"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 305230,
+   "end_frame": 305764,
+   "start_time": 9156.9,
+   "end_time": 9172.92,
+   "seconds": 16.02,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "close the door of dryer 2",
+   "start_frame": 305764,
+   "end_frame": 306165,
+   "start_time": 9172.92,
+   "end_time": 9184.95,
+   "seconds": 12.03,
+   "folder": "steps/006_close_the_door_of_dryer_2"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 306165,
+   "end_frame": 306331,
+   "start_time": 9184.95,
+   "end_time": 9189.93,
+   "seconds": 4.98,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "press the start button of dryer 2",
+   "start_frame": 306331,
+   "end_frame": 306436,
+   "start_time": 9189.93,
+   "end_time": 9193.08,
+   "seconds": 3.15,
+   "folder": "steps/008_press_the_start_button_of_dryer_2"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "dryer_btn_W102",
+   "start": [
+    -4.9,
+    10.415,
+    0.0,
+    -0.0,
+    -0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    -4.9,
+    10.415,
+    0.0,
+    -0.0,
+    -0.0,
+    0.7071,
+    0.7071
+   ]
+  },
+  {
+   "name": "dryer_door_W102",
+   "start": [
+    -5.0333,
+    9.2896,
+    -0.0,
+    -0.0,
+    0.0,
+    0.9928,
+    -0.1197
+   ],
+   "end": [
+    -4.9045,
+    10.4122,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.7097,
+    0.7045
+   ]
+  },
+  {
+   "name": "dryer_btn_W103",
+   "start": [
+    -4.1,
+    10.415,
+    0.0,
+    -0.0,
+    -0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    -4.1,
+    10.415,
+    0.0,
+    -0.0,
+    -0.0,
+    0.7071,
+    0.7071
+   ]
+  },
+  {
+   "name": "dryer_door_W103",
+   "start": [
+    -4.2524,
+    9.3094,
+    -0.0,
+    -0.0,
+    0.0,
+    0.9949,
+    -0.1006
+   ],
+   "end": [
+    -4.1023,
+    10.4136,
+    -0.0,
+    0.0,
+    -0.0,
+    0.7084,
+    0.7058
+   ]
+  },
+  {
+   "name": "towel_sand__81",
+   "start": [
+    6.9362,
+    10.2859,
+    0.9806,
+    0.0152,
+    -0.0498,
+    0.997,
+    0.058
+   ],
+   "end": [
+    6.9362,
+    10.287,
+    0.9806,
+    0.0135,
+    -0.0253,
+    0.9979,
+    0.0577
+   ]
+  }
+ ]
+}

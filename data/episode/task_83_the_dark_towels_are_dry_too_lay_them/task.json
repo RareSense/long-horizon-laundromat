@@ -1,0 +1,180 @@
+{
+ "task": 83,
+ "title": "Order 8: the dark towels are dry too: lay them in the trolley with the light ones",
+ "goal": "four towels in the trolley",
+ "start_frame": 535860,
+ "end_frame": 539015,
+ "start_time": 16075.8,
+ "end_time": 16170.45,
+ "frames": 3155,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 535860,
+   "end_frame": 537128,
+   "start_time": 16075.8,
+   "end_time": 16113.84,
+   "seconds": 38.04,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up blue towel from the table",
+   "start_frame": 537128,
+   "end_frame": 537242,
+   "start_time": 16113.84,
+   "end_time": 16117.26,
+   "seconds": 3.42,
+   "folder": "steps/002_pick_up_blue_towel_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up grey towel from the table",
+   "start_frame": 537242,
+   "end_frame": 537358,
+   "start_time": 16117.26,
+   "end_time": 16120.74,
+   "seconds": 3.48,
+   "folder": "steps/003_pick_up_grey_towel_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 537358,
+   "end_frame": 538850,
+   "start_time": 16120.74,
+   "end_time": 16165.5,
+   "seconds": 44.76,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put blue towel into the trolley",
+   "start_frame": 538850,
+   "end_frame": 538951,
+   "start_time": 16165.5,
+   "end_time": 16168.53,
+   "seconds": 3.03,
+   "folder": "steps/005_put_blue_towel_into_the_trolley"
+  },
+  {
+   "step": 6,
+   "action": "put grey towel into the trolley",
+   "start_frame": 538951,
+   "end_frame": 539015,
+   "start_time": 16168.53,
+   "end_time": 16170.45,
+   "seconds": 1.92,
+   "folder": "steps/006_put_grey_towel_into_the_trolley"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "towel_blue__81",
+   "start": [
+    2.8368,
+    5.4038,
+    0.9675,
+    -0.6851,
+    -0.1749,
+    0.6851,
+    -0.1749
+   ],
+   "end": [
+    9.1648,
+    8.4281,
+    0.5246,
+    -0.7656,
+    -0.1185,
+    -0.1131,
+    -0.6222
+   ]
+  },
+  {
+   "name": "towel_white__81",
+   "start": [
+    9.2361,
+    8.482,
+    0.4907,
+    -0.6969,
+    -0.6802,
+    0.1589,
+    0.1628
+   ],
+   "end": [
+    9.2464,
+    8.4825,
+    0.491,
+    -0.6469,
+    -0.6615,
+    0.2713,
+    0.2654
+   ]
+  },
+  {
+   "name": "towel_grey__81",
+   "start": [
+    2.8026,
+    5.3249,
+    0.9675,
+    0.5046,
+    0.4954,
+    -0.5046,
+    0.4954
+   ],
+   "end": [
+    9.6085,
+    8.4801,
+    0.5232,
+    0.1071,
+    0.6894,
+    -0.1186,
+    0.7065
+   ]
+  },
+  {
+   "name": "cup2__4",
+   "start": [
+    9.6504,
+    8.4209,
+    0.4881,
+    0.6777,
+    -0.0532,
+    0.4764,
+    0.5576
+   ],
+   "end": [
+    9.6521,
+    8.4203,
+    0.4881,
+    0.6769,
+    -0.0632,
+    0.4682,
+    0.5645
+   ]
+  },
+  {
+   "name": "can_a__6",
+   "start": [
+    9.1538,
+    8.507,
+    0.492,
+    -0.6655,
+    -0.2497,
+    0.2472,
+    0.6586
+   ],
+   "end": [
+    9.1556,
+    8.5084,
+    0.4922,
+    -0.6749,
+    -0.2147,
+    0.2748,
+    0.6503
+   ]
+  }
+ ]
+}

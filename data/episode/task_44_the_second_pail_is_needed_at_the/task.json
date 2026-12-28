@@ -1,0 +1,76 @@
+{
+ "task": 44,
+ "title": "The second pail is needed at the third table: carry the empty pail over from the corner table",
+ "goal": "pail upright on the third table",
+ "start_frame": 269817,
+ "end_frame": 271753,
+ "start_time": 8094.51,
+ "end_time": 8152.59,
+ "frames": 1936,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 269817,
+   "end_frame": 270633,
+   "start_time": 8094.51,
+   "end_time": 8118.99,
+   "seconds": 24.48,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "take the pail with both hands",
+   "start_frame": 270633,
+   "end_frame": 270734,
+   "start_time": 8118.99,
+   "end_time": 8122.02,
+   "seconds": 3.03,
+   "folder": "steps/002_take_the_pail_with_both_hands"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 270734,
+   "end_frame": 271453,
+   "start_time": 8122.02,
+   "end_time": 8143.59,
+   "seconds": 21.57,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "put the pail down with both hands",
+   "start_frame": 271453,
+   "end_frame": 271753,
+   "start_time": 8143.59,
+   "end_time": 8152.59,
+   "seconds": 9.0,
+   "folder": "steps/004_put_the_pail_down_with_both_hands"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "pail__5",
+   "start": [
+    4.15,
+    5.187,
+    0.91,
+    0.0,
+    0.0,
+    1.0,
+    -0.0002
+   ],
+   "end": [
+    8.1861,
+    5.7298,
+    0.91,
+    0.0,
+    -0.0,
+    0.0081,
+    1.0
+   ]
+  }
+ ]
+}

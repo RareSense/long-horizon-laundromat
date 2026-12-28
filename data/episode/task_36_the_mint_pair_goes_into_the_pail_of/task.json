@@ -1,0 +1,222 @@
+{
+ "task": 36,
+ "title": "Order 10: the mint pair goes into the pail of matched socks on the second long table",
+ "goal": "mint pair in the pail",
+ "start_frame": 231893,
+ "end_frame": 235575,
+ "start_time": 6956.79,
+ "end_time": 7067.25,
+ "frames": 3682,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 231893,
+   "end_frame": 232842,
+   "start_time": 6956.79,
+   "end_time": 6985.26,
+   "seconds": 28.47,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up mint sock from the table",
+   "start_frame": 232842,
+   "end_frame": 233054,
+   "start_time": 6985.26,
+   "end_time": 6991.62,
+   "seconds": 6.36,
+   "folder": "steps/002_pick_up_mint_sock_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up mint sock from the table",
+   "start_frame": 233054,
+   "end_frame": 233376,
+   "start_time": 6991.62,
+   "end_time": 7001.28,
+   "seconds": 9.66,
+   "folder": "steps/003_pick_up_mint_sock_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 233376,
+   "end_frame": 235368,
+   "start_time": 7001.28,
+   "end_time": 7061.04,
+   "seconds": 59.76,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put mint sock into the pail",
+   "start_frame": 235368,
+   "end_frame": 235475,
+   "start_time": 7061.04,
+   "end_time": 7064.25,
+   "seconds": 3.21,
+   "folder": "steps/005_put_mint_sock_into_the_pail"
+  },
+  {
+   "step": 6,
+   "action": "put mint sock into the pail",
+   "start_frame": 235475,
+   "end_frame": 235575,
+   "start_time": 7064.25,
+   "end_time": 7067.25,
+   "seconds": 3.0,
+   "folder": "steps/006_put_mint_sock_into_the_pail"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_charcoal__71",
+   "start": [
+    -6.1209,
+    -17.442,
+    0.959,
+    0.6569,
+    0.2193,
+    -0.6794,
+    0.2427
+   ],
+   "end": [
+    -6.1233,
+    -17.4481,
+    0.96,
+    0.6999,
+    0.2602,
+    -0.634,
+    0.2014
+   ]
+  },
+  {
+   "name": "socks_red__71",
+   "start": [
+    -6.0776,
+    -17.4169,
+    0.9801,
+    0.31,
+    -0.1024,
+    0.2954,
+    -0.8979
+   ],
+   "end": [
+    -6.0824,
+    -17.4228,
+    0.9762,
+    0.2206,
+    -0.1384,
+    0.3614,
+    -0.8953
+   ]
+  },
+  {
+   "name": "socks_charcoal__72",
+   "start": [
+    -6.0616,
+    -17.3982,
+    0.9384,
+    -0.4582,
+    0.133,
+    -0.2489,
+    0.8429
+   ],
+   "end": [
+    -6.063,
+    -17.3999,
+    0.9381,
+    -0.4147,
+    0.1051,
+    -0.2586,
+    0.8661
+   ]
+  },
+  {
+   "name": "socks_red__72",
+   "start": [
+    -6.0953,
+    -17.4844,
+    0.9386,
+    -0.6895,
+    -0.1597,
+    -0.1082,
+    -0.6982
+   ],
+   "end": [
+    -6.0946,
+    -17.4874,
+    0.9389,
+    -0.7264,
+    -0.1483,
+    -0.1045,
+    -0.6628
+   ]
+  },
+  {
+   "name": "socks_navy__b1",
+   "start": [
+    -15.8252,
+    -15.2936,
+    0.9537,
+    -0.6099,
+    0.2449,
+    0.7125,
+    0.2458
+   ],
+   "end": [
+    -15.8236,
+    -15.2942,
+    0.9536,
+    -0.5955,
+    0.2444,
+    0.7248,
+    0.2455
+   ]
+  },
+  {
+   "name": "socks_mint__b1",
+   "start": [
+    -15.582,
+    -15.2269,
+    0.954,
+    -0.6795,
+    0.1405,
+    0.7124,
+    0.1048
+   ],
+   "end": [
+    -6.0308,
+    -17.3625,
+    0.9729,
+    -0.4668,
+    0.8635,
+    -0.0983,
+    -0.1637
+   ]
+  },
+  {
+   "name": "socks_mint__b2",
+   "start": [
+    -15.7566,
+    -15.3238,
+    0.9322,
+    0.033,
+    -0.0198,
+    0.7104,
+    -0.7027
+   ],
+   "end": [
+    -6.1029,
+    -17.4856,
+    1.0085,
+    -0.4647,
+    -0.2841,
+    0.3875,
+    -0.7438
+   ]
+  }
+ ]
+}

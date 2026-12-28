@@ -1,0 +1,219 @@
+{
+ "task": 33,
+ "title": "Order 3: bring the four face cloths from two window tables together on the first window table",
+ "goal": "four cloths at one place",
+ "start_frame": 217458,
+ "end_frame": 222203,
+ "start_time": 6523.74,
+ "end_time": 6666.09,
+ "frames": 4745,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 217458,
+   "end_frame": 218654,
+   "start_time": 6523.74,
+   "end_time": 6559.62,
+   "seconds": 35.88,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up face cloth from the table",
+   "start_frame": 218654,
+   "end_frame": 218823,
+   "start_time": 6559.62,
+   "end_time": 6564.69,
+   "seconds": 5.07,
+   "folder": "steps/002_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up face cloth from the table",
+   "start_frame": 218823,
+   "end_frame": 218984,
+   "start_time": 6564.69,
+   "end_time": 6569.52,
+   "seconds": 4.83,
+   "folder": "steps/003_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 218984,
+   "end_frame": 219813,
+   "start_time": 6569.52,
+   "end_time": 6594.39,
+   "seconds": 24.87,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put face cloth on the table",
+   "start_frame": 219813,
+   "end_frame": 219937,
+   "start_time": 6594.39,
+   "end_time": 6598.11,
+   "seconds": 3.72,
+   "folder": "steps/005_put_face_cloth_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put face cloth on the table",
+   "start_frame": 219937,
+   "end_frame": 220079,
+   "start_time": 6598.11,
+   "end_time": 6602.37,
+   "seconds": 4.26,
+   "folder": "steps/006_put_face_cloth_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 220079,
+   "end_frame": 220559,
+   "start_time": 6602.37,
+   "end_time": 6616.77,
+   "seconds": 14.4,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up face cloth from the table",
+   "start_frame": 220559,
+   "end_frame": 220727,
+   "start_time": 6616.77,
+   "end_time": 6621.81,
+   "seconds": 5.04,
+   "folder": "steps/008_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 9,
+   "action": "pick up face cloth from the table",
+   "start_frame": 220727,
+   "end_frame": 221438,
+   "start_time": 6621.81,
+   "end_time": 6643.14,
+   "seconds": 21.33,
+   "folder": "steps/009_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 10,
+   "action": "walk",
+   "start_frame": 221438,
+   "end_frame": 221991,
+   "start_time": 6643.14,
+   "end_time": 6659.73,
+   "seconds": 16.59,
+   "folder": "steps/010_walk"
+  },
+  {
+   "step": 11,
+   "action": "put face cloth on the table",
+   "start_frame": 221991,
+   "end_frame": 222107,
+   "start_time": 6659.73,
+   "end_time": 6663.21,
+   "seconds": 3.48,
+   "folder": "steps/011_put_face_cloth_on_the_table"
+  },
+  {
+   "step": 12,
+   "action": "put face cloth on the table",
+   "start_frame": 222107,
+   "end_frame": 222203,
+   "start_time": 6663.21,
+   "end_time": 6666.09,
+   "seconds": 2.88,
+   "folder": "steps/012_put_face_cloth_on_the_table"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "cloth_a__31",
+   "start": [
+    2.506,
+    10.28,
+    0.925,
+    -0.0,
+    0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    1.7784,
+    10.2903,
+    0.925,
+    -0.0,
+    0.0,
+    0.7588,
+    0.6513
+   ]
+  },
+  {
+   "name": "cloth_b__31",
+   "start": [
+    2.372,
+    10.2842,
+    0.925,
+    -0.0,
+    0.0,
+    0.7074,
+    0.7068
+   ],
+   "end": [
+    1.3856,
+    10.291,
+    0.925,
+    -0.0,
+    0.0,
+    0.6799,
+    0.7334
+   ]
+  },
+  {
+   "name": "cloth_c__31",
+   "start": [
+    5.038,
+    10.28,
+    0.925,
+    -0.0,
+    0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    1.5232,
+    10.2835,
+    0.925,
+    -0.0,
+    0.0,
+    0.661,
+    0.7504
+   ]
+  },
+  {
+   "name": "cloth_d__31",
+   "start": [
+    5.306,
+    10.2842,
+    0.925,
+    -0.0,
+    0.0,
+    0.7074,
+    0.7068
+   ],
+   "end": [
+    1.8863,
+    10.2672,
+    0.925,
+    -0.0,
+    0.0,
+    0.7407,
+    0.6718
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "task": 5,
+ "title": "Set the drinks out for the waiting customers: cups and can from the end of the middle window table to its front end, in a row",
+ "goal": "three drinks upright in a row",
+ "start_frame": 40351,
+ "end_frame": 44147,
+ "start_time": 1210.53,
+ "end_time": 1324.41,
+ "frames": 3796,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 40351,
+   "end_frame": 41746,
+   "start_time": 1210.53,
+   "end_time": 1252.38,
+   "seconds": 41.85,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up cup from the table",
+   "start_frame": 41746,
+   "end_frame": 41873,
+   "start_time": 1252.38,
+   "end_time": 1256.19,
+   "seconds": 3.81,
+   "folder": "steps/002_pick_up_cup_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 41873,
+   "end_frame": 42426,
+   "start_time": 1256.19,
+   "end_time": 1272.78,
+   "seconds": 16.59,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "put cup on the table",
+   "start_frame": 42426,
+   "end_frame": 42546,
+   "start_time": 1272.78,
+   "end_time": 1276.38,
+   "seconds": 3.6,
+   "folder": "steps/004_put_cup_on_the_table"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 42546,
+   "end_frame": 43081,
+   "start_time": 1276.38,
+   "end_time": 1292.43,
+   "seconds": 16.05,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "pick up cup from the table",
+   "start_frame": 43081,
+   "end_frame": 43140,
+   "start_time": 1292.43,
+   "end_time": 1294.2,
+   "seconds": 1.77,
+   "folder": "steps/006_pick_up_cup_from_the_table"
+  },
+  {
+   "step": 7,
+   "action": "pick up can from the table",
+   "start_frame": 43140,
+   "end_frame": 43220,
+   "start_time": 1294.2,
+   "end_time": 1296.6,
+   "seconds": 2.4,
+   "folder": "steps/007_pick_up_can_from_the_table"
+  },
+  {
+   "step": 8,
+   "action": "walk",
+   "start_frame": 43220,
+   "end_frame": 43847,
+   "start_time": 1296.6,
+   "end_time": 1315.41,
+   "seconds": 18.81,
+   "folder": "steps/008_walk"
+  },
+  {
+   "step": 9,
+   "action": "put cup on the table",
+   "start_frame": 43847,
+   "end_frame": 43901,
+   "start_time": 1315.41,
+   "end_time": 1317.03,
+   "seconds": 1.62,
+   "folder": "steps/009_put_cup_on_the_table"
+  },
+  {
+   "step": 10,
+   "action": "put can on the table",
+   "start_frame": 43901,
+   "end_frame": 43972,
+   "start_time": 1317.03,
+   "end_time": 1319.16,
+   "seconds": 2.13,
+   "folder": "steps/010_put_can_on_the_table"
+  },
+  {
+   "step": 11,
+   "action": "line the pieces up in a row",
+   "start_frame": 43972,
+   "end_frame": 44147,
+   "start_time": 1319.16,
+   "end_time": 1324.41,
+   "seconds": 5.25,
+   "folder": "steps/011_line_the_pieces_up_in_a_row"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "cup__4",
+   "start": [
+    5.851,
+    10.28,
+    0.946,
+    -0.0,
+    -0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    4.2443,
+    10.2786,
+    0.946,
+    -0.0,
+    0.0,
+    0.9581,
+    0.2863
+   ]
+  },
+  {
+   "name": "cup2__4",
+   "start": [
+    6.119,
+    10.28,
+    0.946,
+    -0.0,
+    0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    4.3359,
+    10.2817,
+    0.946,
+    -0.0,
+    0.0,
+    0.7799,
+    0.6259
+   ]
+  },
+  {
+   "name": "can_a__6",
+   "start": [
+    5.583,
+    10.28,
+    0.966,
+    0.0,
+    0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    4.1284,
+    10.2804,
+    0.9663,
+    -0.0052,
+    0.0043,
+    0.3473,
+    0.9377
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "task": 4,
+ "title": "Collect the socks lost on the floor between the tables and bring them to the lost property table",
+ "goal": "six socks on the front table",
+ "start_frame": 34625,
+ "end_frame": 40351,
+ "start_time": 1038.75,
+ "end_time": 1210.53,
+ "frames": 5726,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 34625,
+   "end_frame": 35708,
+   "start_time": 1038.75,
+   "end_time": 1071.24,
+   "seconds": 32.49,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up mint sock from the floor",
+   "start_frame": 35708,
+   "end_frame": 35942,
+   "start_time": 1071.24,
+   "end_time": 1078.26,
+   "seconds": 7.02,
+   "folder": "steps/002_pick_up_mint_sock_from_the_floor"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 35942,
+   "end_frame": 36256,
+   "start_time": 1078.26,
+   "end_time": 1087.68,
+   "seconds": 9.42,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "pick up charcoal sock from the floor",
+   "start_frame": 36256,
+   "end_frame": 36414,
+   "start_time": 1087.68,
+   "end_time": 1092.42,
+   "seconds": 4.74,
+   "folder": "steps/004_pick_up_charcoal_sock_from_the_floor"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 36414,
+   "end_frame": 37022,
+   "start_time": 1092.42,
+   "end_time": 1110.66,
+   "seconds": 18.24,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "put mint sock on the table",
+   "start_frame": 37022,
+   "end_frame": 37138,
+   "start_time": 1110.66,
+   "end_time": 1114.14,
+   "seconds": 3.48,
+   "folder": "steps/006_put_mint_sock_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "put charcoal sock on the table",
+   "start_frame": 37138,
+   "end_frame": 37339,
+   "start_time": 1114.14,
+   "end_time": 1120.17,
+   "seconds": 6.03,
+   "folder": "steps/007_put_charcoal_sock_on_the_table"
+  },
+  {
+   "step": 8,
+   "action": "walk",
+   "start_frame": 37339,
+   "end_frame": 38683,
+   "start_time": 1120.17,
+   "end_time": 1160.49,
+   "seconds": 40.32,
+   "folder": "steps/008_walk"
+  },
+  {
+   "step": 9,
+   "action": "pick up red sock from the floor",
+   "start_frame": 38683,
+   "end_frame": 38937,
+   "start_time": 1160.49,
+   "end_time": 1168.11,
+   "seconds": 7.62,
+   "folder": "steps/009_pick_up_red_sock_from_the_floor"
+  },
+  {
+   "step": 10,
+   "action": "walk",
+   "start_frame": 38937,
+   "end_frame": 40236,
+   "start_time": 1168.11,
+   "end_time": 1207.08,
+   "seconds": 38.97,
+   "folder": "steps/010_walk"
+  },
+  {
+   "step": 11,
+   "action": "put red sock on the table",
+   "start_frame": 40236,
+   "end_frame": 40351,
+   "start_time": 1207.08,
+   "end_time": 1210.53,
+   "seconds": 3.45,
+   "folder": "steps/011_put_red_sock_on_the_table"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_red__91",
+   "start": [
+    4.25,
+    3.55,
+    0.0227,
+    -0.0003,
+    0.0009,
+    -0.0,
+    1.0
+   ],
+   "end": [
+    -4.6944,
+    7.0786,
+    0.9327,
+    -0.0008,
+    0.0006,
+    0.5714,
+    0.8207
+   ]
+  },
+  {
+   "name": "socks_charcoal__91",
+   "start": [
+    -7.0501,
+    4.9494,
+    0.0226,
+    0.0129,
+    -0.0022,
+    0.0,
+    0.9999
+   ],
+   "end": [
+    -4.6329,
+    6.9897,
+    0.9326,
+    0.0036,
+    -0.0126,
+    -0.9033,
+    0.4288
+   ]
+  },
+  {
+   "name": "socks_mint__91",
+   "start": [
+    -6.5504,
+    5.3517,
+    0.0222,
+    -0.0372,
+    -0.0095,
+    -0.0001,
+    0.9993
+   ],
+   "end": [
+    -4.917,
+    7.0066,
+    0.9322,
+    -0.0323,
+    0.0208,
+    -0.7325,
+    0.6797
+   ]
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "task": 39,
+ "title": "Deposit cans go back: pack four cans into the empty pail and set it at the window for the driver",
+ "goal": "four cans in the pail, the pail at the window",
+ "start_frame": 243317,
+ "end_frame": 248151,
+ "start_time": 7299.51,
+ "end_time": 7444.53,
+ "frames": 4834,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 243317,
+   "end_frame": 244077,
+   "start_time": 7299.51,
+   "end_time": 7322.31,
+   "seconds": 22.8,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up can from the table",
+   "start_frame": 244077,
+   "end_frame": 244340,
+   "start_time": 7322.31,
+   "end_time": 7330.2,
+   "seconds": 7.89,
+   "folder": "steps/002_pick_up_can_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up can from the table",
+   "start_frame": 244340,
+   "end_frame": 244415,
+   "start_time": 7330.2,
+   "end_time": 7332.45,
+   "seconds": 2.25,
+   "folder": "steps/003_pick_up_can_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 244415,
+   "end_frame": 245097,
+   "start_time": 7332.45,
+   "end_time": 7352.91,
+   "seconds": 20.46,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put can into the pail",
+   "start_frame": 245097,
+   "end_frame": 245209,
+   "start_time": 7352.91,
+   "end_time": 7356.27,
+   "seconds": 3.36,
+   "folder": "steps/005_put_can_into_the_pail"
+  },
+  {
+   "step": 6,
+   "action": "put can into the pail",
+   "start_frame": 245209,
+   "end_frame": 245315,
+   "start_time": 7356.27,
+   "end_time": 7359.45,
+   "seconds": 3.18,
+   "folder": "steps/006_put_can_into_the_pail"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 245315,
+   "end_frame": 245905,
+   "start_time": 7359.45,
+   "end_time": 7377.15,
+   "seconds": 17.7,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up can from the table",
+   "start_frame": 245905,
+   "end_frame": 246069,
+   "start_time": 7377.15,
+   "end_time": 7382.07,
+   "seconds": 4.92,
+   "folder": "steps/008_pick_up_can_from_the_table"
+  },
+  {
+   "step": 9,
+   "action": "pick up can from the table",
+   "start_frame": 246069,
+   "end_frame": 246147,
+   "start_time": 7382.07,
+   "end_time": 7384.41,
+   "seconds": 2.34,
+   "folder": "steps/009_pick_up_can_from_the_table"
+  },
+  {
+   "step": 10,
+   "action": "walk",
+   "start_frame": 246147,
+   "end_frame": 246860,
+   "start_time": 7384.41,
+   "end_time": 7405.8,
+   "seconds": 21.39,
+   "folder": "steps/010_walk"
+  },
+  {
+   "step": 11,
+   "action": "put can into the pail",
+   "start_frame": 246860,
+   "end_frame": 246948,
+   "start_time": 7405.8,
+   "end_time": 7408.44,
+   "seconds": 2.64,
+   "folder": "steps/011_put_can_into_the_pail"
+  },
+  {
+   "step": 12,
+   "action": "put can into the pail",
+   "start_frame": 246948,
+   "end_frame": 247029,
+   "start_time": 7408.44,
+   "end_time": 7410.87,
+   "seconds": 2.43,
+   "folder": "steps/012_put_can_into_the_pail"
+  },
+  {
+   "step": 13,
+   "action": "take the pail with both hands",
+   "start_frame": 247029,
+   "end_frame": 247143,
+   "start_time": 7410.87,
+   "end_time": 7414.29,
+   "seconds": 3.42,
+   "folder": "steps/013_take_the_pail_with_both_hands"
+  },
+  {
+   "step": 14,
+   "action": "walk",
+   "start_frame": 247143,
+   "end_frame": 248046,
+   "start_time": 7414.29,
+   "end_time": 7441.38,
+   "seconds": 27.09,
+   "folder": "steps/014_walk"
+  },
+  {
+   "step": 15,
+   "action": "put the pail down with both hands",
+   "start_frame": 248046,
+   "end_frame": 248151,
+   "start_time": 7441.38,
+   "end_time": 7444.53,
+   "seconds": 3.15,
+   "folder": "steps/015_put_the_pail_down_with_both_hands"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "can_a__4",
+   "start": [
+    4.1873,
+    6.9312,
+    0.966,
+    -0.0,
+    -0.0,
+    0.945,
+    -0.3271
+   ],
+   "end": [
+    5.9366,
+    10.3817,
+    0.9574,
+    -0.299,
+    -0.4622,
+    -0.686,
+    -0.4758
+   ]
+  },
+  {
+   "name": "can_b__4",
+   "start": [
+    4.1893,
+    7.0429,
+    0.966,
+    -0.0,
+    -0.0,
+    0.9999,
+    -0.012
+   ],
+   "end": [
+    5.9594,
+    10.2811,
+    0.941,
+    -0.4099,
+    0.5717,
+    -0.5495,
+    -0.4508
+   ]
+  },
+  {
+   "name": "can_a__5",
+   "start": [
+    4.1881,
+    6.828,
+    0.9661,
+    -0.0028,
+    -0.0008,
+    0.7865,
+    -0.6176
+   ],
+   "end": [
+    5.8704,
+    10.2876,
+    0.941,
+    -0.0384,
+    0.7024,
+    -0.6956,
+    -0.1462
+   ]
+  },
+  {
+   "name": "can_a__8",
+   "start": [
+    4.1899,
+    7.1477,
+    0.966,
+    -0.0,
+    -0.0,
+    0.8672,
+    0.4979
+   ],
+   "end": [
+    5.8916,
+    10.2761,
+    0.99,
+    -0.119,
+    0.5666,
+    -0.4028,
+    -0.7089
+   ]
+  },
+  {
+   "name": "pail__3",
+   "start": [
+    8.249,
+    5.1554,
+    0.91,
+    -0.0,
+    -0.0,
+    0.0142,
+    -0.9999
+   ],
+   "end": [
+    5.9157,
+    10.3246,
+    0.91,
+    0.0,
+    0.0,
+    -0.6834,
+    -0.73
+   ]
+  }
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "task": 0,
+ "title": "Sorting work at one table",
+ "goal": "the pieces of the table sorted, packed and washed",
+ "start_frame": 0,
+ "end_frame": 17693,
+ "start_time": 0.0,
+ "end_time": 530.79,
+ "frames": 17693,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "sort the laundry by kind into two bins, both hands",
+   "start_frame": 0,
+   "end_frame": 491,
+   "start_time": 0.0,
+   "end_time": 14.73,
+   "seconds": 14.73,
+   "folder": "steps/001_sort_the_laundry_by_kind_into_two_bins"
+  },
+  {
+   "step": 2,
+   "action": "stand the stain remover ready on top of the washing machine",
+   "start_frame": 491,
+   "end_frame": 692,
+   "start_time": 14.73,
+   "end_time": 20.76,
+   "seconds": 6.03,
+   "folder": "steps/002_stand_the_stain_remover_ready_on_top_of"
+  },
+  {
+   "step": 3,
+   "action": "take the socks out of the sorting bin and lay them out on the table",
+   "start_frame": 692,
+   "end_frame": 1113,
+   "start_time": 20.76,
+   "end_time": 33.39,
+   "seconds": 12.63,
+   "folder": "steps/003_take_the_socks_out_of_the_sorting_bin"
+  },
+  {
+   "step": 4,
+   "action": "pack the finished rolls into the delivery basket",
+   "start_frame": 1113,
+   "end_frame": 1444,
+   "start_time": 33.39,
+   "end_time": 43.32,
+   "seconds": 9.93,
+   "folder": "steps/004_pack_the_finished_rolls_into_the"
+  },
+  {
+   "step": 5,
+   "action": "carry the serving tray back onto the order box",
+   "start_frame": 1444,
+   "end_frame": 1691,
+   "start_time": 43.32,
+   "end_time": 50.73,
+   "seconds": 7.41,
+   "folder": "steps/005_carry_the_serving_tray_back_onto_the"
+  },
+  {
+   "step": 6,
+   "action": "bring the full basket to the middle of the table",
+   "start_frame": 1691,
+   "end_frame": 1905,
+   "start_time": 50.73,
+   "end_time": 57.15,
+   "seconds": 6.42,
+   "folder": "steps/006_bring_the_full_basket_to_the_middle_of"
+  },
+  {
+   "step": 7,
+   "action": "tip the basket out / put the empty basket back",
+   "start_frame": 1905,
+   "end_frame": 2203,
+   "start_time": 57.15,
+   "end_time": 66.09,
+   "seconds": 8.94,
+   "folder": "steps/007_tip_the_basket_out_put_the_empty_basket"
+  },
+  {
+   "step": 8,
+   "action": "hand a pair of socks from the right hand over to the left and lay it into the laundry basket",
+   "start_frame": 2203,
+   "end_frame": 2484,
+   "start_time": 66.09,
+   "end_time": 74.52,
+   "seconds": 8.43,
+   "folder": "steps/008_hand_a_pair_of_socks_from_the_right_hand"
+  },
+  {
+   "step": 9,
+   "action": "carry the loaded serving tray over with two hands",
+   "start_frame": 2484,
+   "end_frame": 2711,
+   "start_time": 74.52,
+   "end_time": 81.33,
+   "seconds": 6.81,
+   "folder": "steps/009_carry_the_loaded_serving_tray_over_with"
+  },
+  {
+   "step": 10,
+   "action": "empty the laundry basket by hand, piece by piece",
+   "start_frame": 2711,
+   "end_frame": 2863,
+   "start_time": 81.33,
+   "end_time": 85.89,
+   "seconds": 4.56,
+   "folder": "steps/010_empty_the_laundry_basket_by_hand_piece"
+  },
+  {
+   "step": 11,
+   "action": "take the stain remover down from the machine, back to its place",
+   "start_frame": 2863,
+   "end_frame": 3030,
+   "start_time": 85.89,
+   "end_time": 90.9,
+   "seconds": 5.01,
+   "folder": "steps/011_take_the_stain_remover_down_from_the"
+  },
+  {
+   "step": 12,
+   "action": "shake the stain remover before use and stand it back",
+   "start_frame": 3030,
+   "end_frame": 3276,
+   "start_time": 90.9,
+   "end_time": 98.28,
+   "seconds": 7.38,
+   "folder": "steps/012_shake_the_stain_remover_before_use_and"
+  },
+  {
+   "step": 13,
+   "action": "clear up with both hands at once: the left packs a roll into the basket, the right stands the bottle on the machine",
+   "start_frame": 3276,
+   "end_frame": 3490,
+   "start_time": 98.28,
+   "end_time": 104.7,
+   "seconds": 6.42,
+   "folder": "steps/013_clear_up_with_both_hands_at_once_the"
+  },
+  {
+   "step": 14,
+   "action": "load the washing machine: open the door, put a pair of socks into the drum",
+   "start_frame": 3490,
+   "end_frame": 3980,
+   "start_time": 104.7,
+   "end_time": 119.4,
+   "seconds": 14.7,
+   "folder": "steps/014_load_the_washing_machine_open_the_door"
+  },
+  {
+   "step": 15,
+   "action": "shut the washing machine and start it with its button",
+   "start_frame": 3980,
+   "end_frame": 4288,
+   "start_time": 119.4,
+   "end_time": 128.64,
+   "seconds": 9.24,
+   "folder": "steps/015_shut_the_washing_machine_and_start_it"
+  },
+  {
+   "step": 16,
+   "action": "take the stain remover down from the machine, back to its place",
+   "start_frame": 4288,
+   "end_frame": 4489,
+   "start_time": 128.64,
+   "end_time": 134.67,
+   "seconds": 6.03,
+   "folder": "steps/016_take_the_stain_remover_down_from_the"
+  },
+  {
+   "step": 17,
+   "action": "lay the used bottle into the empty sorting bin",
+   "start_frame": 4489,
+   "end_frame": 4672,
+   "start_time": 134.67,
+   "end_time": 140.16,
+   "seconds": 5.49,
+   "folder": "steps/017_lay_the_used_bottle_into_the_empty"
+  },
+  {
+   "step": 18,
+   "action": "carry the serving tray back onto the order box",
+   "start_frame": 4672,
+   "end_frame": 4847,
+   "start_time": 140.16,
+   "end_time": 145.41,
+   "seconds": 5.25,
+   "folder": "steps/018_carry_the_serving_tray_back_onto_the"
+  },
+  {
+   "step": 19,
+   "action": "pick the cleaning cloth out of the laundry and lay it ready on the drawer unit",
+   "start_frame": 4847,
+   "end_frame": 4970,
+   "start_time": 145.41,
+   "end_time": 149.1,
+   "seconds": 3.69,
+   "folder": "steps/019_pick_the_cleaning_cloth_out_of_the"
+  },
+  {
+   "step": 20,
+   "action": "take the fallen bottle out of the sorting bin and stand it up",
+   "start_frame": 4970,
+   "end_frame": 5243,
+   "start_time": 149.1,
+   "end_time": 157.29,
+   "seconds": 8.19,
+   "folder": "steps/020_take_the_fallen_bottle_out_of_the"
+  },
+  {
+   "step": 21,
+   "action": "stand the stain remover ready on top of the washing machine",
+   "start_frame": 5243,
+   "end_frame": 5439,
+   "start_time": 157.29,
+   "end_time": 163.17,
+   "seconds": 5.88,
+   "folder": "steps/021_stand_the_stain_remover_ready_on_top_of"
+  },
+  {
+   "step": 22,
+   "action": "empty the washing machine: open, take the washed socks out, lay them on the table, shut the door",
+   "start_frame": 5439,
+   "end_frame": 6144,
+   "start_time": 163.17,
+   "end_time": 184.32,
+   "seconds": 21.15,
+   "folder": "steps/022_empty_the_washing_machine_open_take_the"
+  },
+  {
+   "step": 23,
+   "action": "pack the finished rolls into the delivery basket",
+   "start_frame": 6144,
+   "end_frame": 6437,
+   "start_time": 184.32,
+   "end_time": 193.11,
+   "seconds": 8.79,
+   "folder": "steps/023_pack_the_finished_rolls_into_the"
+  },
+  {
+   "step": 24,
+   "action": "bring the full basket to the middle of the table",
+   "start_frame": 6437,
+   "end_frame": 6611,
+   "start_time": 193.11,
+   "end_time": 198.33,
+   "seconds": 5.22,
+   "folder": "steps/024_bring_the_full_basket_to_the_middle_of"
+  },
+  {
+   "step": 25,
+   "action": "tip the basket out / put the empty basket back",
+   "start_frame": 6611,
+   "end_frame": 6895,
+   "start_time": 198.33,
+   "end_time": 206.85,
+   "seconds": 8.52,
+   "folder": "steps/025_tip_the_basket_out_put_the_empty_basket"
+  },
+  {
+   "step": 26,
+   "action": "take the stain remover down from the machine, back to its place",
+   "start_frame": 6895,
+   "end_frame": 7090,
+   "start_time": 206.85,
+   "end_time": 212.7,
+   "seconds": 5.85,
+   "folder": "steps/026_take_the_stain_remover_down_from_the"
+  },
+  {
+   "step": 27,
+   "action": "shake the stain remover before use and stand it back",
+   "start_frame": 7090,
+   "end_frame": 7398,
+   "start_time": 212.7,
+   "end_time": 221.94,
+   "seconds": 9.24,
+   "folder": "steps/027_shake_the_stain_remover_before_use_and"
+  },
+  {
+   "step": 28,
+   "action": "put the finished pairs of socks up on top of the washing machine",
+   "start_frame": 7398,
+   "end_frame": 7840,
+   "start_time": 221.94,
+   "end_time": 235.2,
+   "seconds": 13.26,
+   "folder": "steps/028_put_the_finished_pairs_of_socks_up_on"
+  },
+  {
+   "step": 29,
+   "action": "treat a stain: tip the stain remover over a finished roll, move it along and stand it back",
+   "start_frame": 7840,
+   "end_frame": 8215,
+   "start_time": 235.2,
+   "end_time": 246.45,
+   "seconds": 11.25,
+   "folder": "steps/029_treat_a_stain_tip_the_stain_remover_over"
+  },
+  {
+   "step": 30,
+   "action": "bring the socks down from the machine and lay them out on the table",
+   "start_frame": 8215,
+   "end_frame": 8690,
+   "start_time": 246.45,
+   "end_time": 260.7,
+   "seconds": 14.25,
+   "folder": "steps/030_bring_the_socks_down_from_the_machine"
+  },
+  {
+   "step": 31,
+   "action": "spread the heaped laundry out so that every piece lies free",
+   "start_frame": 8690,
+   "end_frame": 8851,
+   "start_time": 260.7,
+   "end_time": 265.53,
+   "seconds": 4.83,
+   "folder": "steps/031_spread_the_heaped_laundry_out_so_that"
+  },
+  {
+   "step": 32,
+   "action": "clear up with both hands at once: the left packs a roll into the basket, the right stands the bottle on the machine",
+   "start_frame": 8851,
+   "end_frame": 9065,
+   "start_time": 265.53,
+   "end_time": 271.95,
+   "seconds": 6.42,
+   "folder": "steps/032_clear_up_with_both_hands_at_once_the"
+  },
+  {
+   "step": 33,
+   "action": "empty the laundry basket by hand, piece by piece",
+   "start_frame": 9065,
+   "end_frame": 9241,
+   "start_time": 271.95,
+   "end_time": 277.23,
+   "seconds": 5.28,
+   "folder": "steps/033_empty_the_laundry_basket_by_hand_piece"
+  },
+  {
+   "step": 34,
+   "action": "load the washing machine: open the door, put a pair of socks into the drum",
+   "start_frame": 9241,
+   "end_frame": 9770,
+   "start_time": 277.23,
+   "end_time": 293.1,
+   "seconds": 15.87,
+   "folder": "steps/034_load_the_washing_machine_open_the_door"
+  },
+  {
+   "step": 35,
+   "action": "shut the washing machine and start it with its button",
+   "start_frame": 9770,
+   "end_frame": 10043,
+   "start_time": 293.1,
+   "end_time": 301.29,
+   "seconds": 8.19,
+   "folder": "steps/035_shut_the_washing_machine_and_start_it"
+  },
+  {
+   "step": 36,
+   "action": "take the stain remover down from the machine, back to its place",
+   "start_frame": 10043,
+   "end_frame": 10226,
+   "start_time": 301.29,
+   "end_time": 306.78,
+   "seconds": 5.49,
+   "folder": "steps/036_take_the_stain_remover_down_from_the"
+  },
+  {
+   "step": 37,
+   "action": "lay the used bottle into the empty sorting bin",
+   "start_frame": 10226,
+   "end_frame": 10452,
+   "start_time": 306.78,
+   "end_time": 313.56,
+   "seconds": 6.78,
+   "folder": "steps/037_lay_the_used_bottle_into_the_empty"
+  },
+  {
+   "step": 38,
+   "action": "pack the washed socks straight from the machine into the laundry basket, one hand packs while the other shuts the machine",
+   "start_frame": 10452,
+   "end_frame": 11309,
+   "start_time": 313.56,
+   "end_time": 339.27,
+   "seconds": 25.71,
+   "folder": "steps/038_pack_the_washed_socks_straight_from_the"
+  },
+  {
+   "step": 39,
+   "action": "pack the finished rolls into the delivery basket",
+   "start_frame": 11309,
+   "end_frame": 11589,
+   "start_time": 339.27,
+   "end_time": 347.67,
+   "seconds": 8.4,
+   "folder": "steps/039_pack_the_finished_rolls_into_the"
+  },
+  {
+   "step": 40,
+   "action": "take the fallen bottle out of the sorting bin and stand it up",
+   "start_frame": 11589,
+   "end_frame": 11815,
+   "start_time": 347.67,
+   "end_time": 354.45,
+   "seconds": 6.78,
+   "folder": "steps/040_take_the_fallen_bottle_out_of_the"
+  },
+  {
+   "step": 41,
+   "action": "stand the stain remover ready on top of the washing machine",
+   "start_frame": 11815,
+   "end_frame": 12014,
+   "start_time": 354.45,
+   "end_time": 360.42,
+   "seconds": 5.97,
+   "folder": "steps/041_stand_the_stain_remover_ready_on_top_of"
+  },
+  {
+   "step": 42,
+   "action": "bring the full basket to the middle of the table",
+   "start_frame": 12014,
+   "end_frame": 12216,
+   "start_time": 360.42,
+   "end_time": 366.48,
+   "seconds": 6.06,
+   "folder": "steps/042_bring_the_full_basket_to_the_middle_of"
+  },
+  {
+   "step": 43,
+   "action": "tip the basket out / put the empty basket back",
+   "start_frame": 12216,
+   "end_frame": 12480,
+   "start_time": 366.48,
+   "end_time": 374.4,
+   "seconds": 7.92,
+   "folder": "steps/043_tip_the_basket_out_put_the_empty_basket"
+  },
+  {
+   "step": 44,
+   "action": "take the stain remover down from the machine, back to its place",
+   "start_frame": 12480,
+   "end_frame": 12704,
+   "start_time": 374.4,
+   "end_time": 381.12,
+   "seconds": 6.72,
+   "folder": "steps/044_take_the_stain_remover_down_from_the"
+  },
+  {
+   "step": 45,
+   "action": "shake the stain remover before use and stand it back",
+   "start_frame": 12704,
+   "end_frame": 12952,
+   "start_time": 381.12,
+   "end_time": 388.56,
+   "seconds": 7.44,
+   "folder": "steps/045_shake_the_stain_remover_before_use_and"
+  },
+  {
+   "step": 46,
+   "action": "lay the rolls out in a neat row",
+   "start_frame": 12952,
+   "end_frame": 13264,
+   "start_time": 388.56,
+   "end_time": 397.92,
+   "seconds": 9.36,
+   "folder": "steps/046_lay_the_rolls_out_in_a_neat_row"
+  },
+  {
+   "step": 47,
+   "action": "clear up with both hands at once: the left packs a roll into the basket, the right stands the bottle on the machine",
+   "start_frame": 13264,
+   "end_frame": 13452,
+   "start_time": 397.92,
+   "end_time": 403.56,
+   "seconds": 5.64,
+   "folder": "steps/047_clear_up_with_both_hands_at_once_the"
+  },
+  {
+   "step": 48,
+   "action": "empty the laundry basket by hand, piece by piece",
+   "start_frame": 13452,
+   "end_frame": 13655,
+   "start_time": 403.56,
+   "end_time": 409.65,
+   "seconds": 6.09,
+   "folder": "steps/048_empty_the_laundry_basket_by_hand_piece"
+  },
+  {
+   "step": 49,
+   "action": "load the washing machine: open the door, put a pair of socks into the drum",
+   "start_frame": 13655,
+   "end_frame": 14273,
+   "start_time": 409.65,
+   "end_time": 428.19,
+   "seconds": 18.54,
+   "folder": "steps/049_load_the_washing_machine_open_the_door"
+  },
+  {
+   "step": 50,
+   "action": "shut the washing machine and start it with its button",
+   "start_frame": 14273,
+   "end_frame": 14537,
+   "start_time": 428.19,
+   "end_time": 436.11,
+   "seconds": 7.92,
+   "folder": "steps/050_shut_the_washing_machine_and_start_it"
+  },
+  {
+   "step": 51,
+   "action": "take the stain remover down from the machine, back to its place",
+   "start_frame": 14537,
+   "end_frame": 14756,
+   "start_time": 436.11,
+   "end_time": 442.68,
+   "seconds": 6.57,
+   "folder": "steps/051_take_the_stain_remover_down_from_the"
+  },
+  {
+   "step": 52,
+   "action": "lay the used bottle into the empty sorting bin",
+   "start_frame": 14756,
+   "end_frame": 14948,
+   "start_time": 442.68,
+   "end_time": 448.44,
+   "seconds": 5.76,
+   "folder": "steps/052_lay_the_used_bottle_into_the_empty"
+  },
+  {
+   "step": 53,
+   "action": "empty the washing machine: open, take the washed socks out, lay them on the table, shut the door",
+   "start_frame": 14948,
+   "end_frame": 15727,
+   "start_time": 448.44,
+   "end_time": 471.81,
+   "seconds": 23.37,
+   "folder": "steps/053_empty_the_washing_machine_open_take_the"
+  },
+  {
+   "step": 54,
+   "action": "stand the finished rolls up on end, side by side",
+   "start_frame": 15727,
+   "end_frame": 16500,
+   "start_time": 471.81,
+   "end_time": 495.0,
+   "seconds": 23.19,
+   "folder": "steps/054_stand_the_finished_rolls_up_on_end_side"
+  },
+  {
+   "step": 55,
+   "action": "pack the finished rolls into the delivery basket",
+   "start_frame": 16500,
+   "end_frame": 16993,
+   "start_time": 495.0,
+   "end_time": 509.79,
+   "seconds": 14.79,
+   "folder": "steps/055_pack_the_finished_rolls_into_the"
+  },
+  {
+   "step": 56,
+   "action": "take the fallen bottle out of the sorting bin and stand it up",
+   "start_frame": 16993,
+   "end_frame": 17225,
+   "start_time": 509.79,
+   "end_time": 516.75,
+   "seconds": 6.96,
+   "folder": "steps/056_take_the_fallen_bottle_out_of_the"
+  },
+  {
+   "step": 57,
+   "action": "wipe the table with the cloth",
+   "start_frame": 17225,
+   "end_frame": 17526,
+   "start_time": 516.75,
+   "end_time": 525.78,
+   "seconds": 9.03,
+   "folder": "steps/057_wipe_the_table_with_the_cloth"
+  },
+  {
+   "step": 58,
+   "action": "bring the full basket to the middle of the table",
+   "start_frame": 17526,
+   "end_frame": 17693,
+   "start_time": 525.78,
+   "end_time": 530.79,
+   "seconds": 5.01,
+   "folder": "steps/058_bring_the_full_basket_to_the_middle_of"
+  }
+ ],
+ "moved_objects": []
+}

@@ -1,0 +1,251 @@
+{
+ "task": 14,
+ "title": "Deposit cans: fetch the cans from the third table and the floor of the second aisle to the others and close them up to one row of six",
+ "goal": "six cans upright in a row",
+ "start_frame": 98367,
+ "end_frame": 103069,
+ "start_time": 2951.01,
+ "end_time": 3092.07,
+ "frames": 4702,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 98367,
+   "end_frame": 99236,
+   "start_time": 2951.01,
+   "end_time": 2977.08,
+   "seconds": 26.07,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up can from the table",
+   "start_frame": 99236,
+   "end_frame": 99355,
+   "start_time": 2977.08,
+   "end_time": 2980.65,
+   "seconds": 3.57,
+   "folder": "steps/002_pick_up_can_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up can from the table",
+   "start_frame": 99355,
+   "end_frame": 99439,
+   "start_time": 2980.65,
+   "end_time": 2983.17,
+   "seconds": 2.52,
+   "folder": "steps/003_pick_up_can_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 99439,
+   "end_frame": 100507,
+   "start_time": 2983.17,
+   "end_time": 3015.21,
+   "seconds": 32.04,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put can on the table",
+   "start_frame": 100507,
+   "end_frame": 100631,
+   "start_time": 3015.21,
+   "end_time": 3018.93,
+   "seconds": 3.72,
+   "folder": "steps/005_put_can_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put can on the table",
+   "start_frame": 100631,
+   "end_frame": 100728,
+   "start_time": 3018.93,
+   "end_time": 3021.84,
+   "seconds": 2.91,
+   "folder": "steps/006_put_can_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 100728,
+   "end_frame": 101354,
+   "start_time": 3021.84,
+   "end_time": 3040.62,
+   "seconds": 18.78,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up can from the floor",
+   "start_frame": 101354,
+   "end_frame": 101578,
+   "start_time": 3040.62,
+   "end_time": 3047.34,
+   "seconds": 6.72,
+   "folder": "steps/008_pick_up_can_from_the_floor"
+  },
+  {
+   "step": 9,
+   "action": "walk",
+   "start_frame": 101578,
+   "end_frame": 102293,
+   "start_time": 3047.34,
+   "end_time": 3068.79,
+   "seconds": 21.45,
+   "folder": "steps/009_walk"
+  },
+  {
+   "step": 10,
+   "action": "put can on the table",
+   "start_frame": 102293,
+   "end_frame": 102418,
+   "start_time": 3068.79,
+   "end_time": 3072.54,
+   "seconds": 3.75,
+   "folder": "steps/010_put_can_on_the_table"
+  },
+  {
+   "step": 11,
+   "action": "line the pieces up in a row",
+   "start_frame": 102418,
+   "end_frame": 103069,
+   "start_time": 3072.54,
+   "end_time": 3092.07,
+   "seconds": 19.53,
+   "folder": "steps/011_line_the_pieces_up_in_a_row"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "can_a__3",
+   "start": [
+    6.65,
+    3.55,
+    0.056,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "end": [
+    4.1932,
+    6.7158,
+    0.966,
+    0.0,
+    0.0,
+    -0.7495,
+    0.662
+   ]
+  },
+  {
+   "name": "can_a__4",
+   "start": [
+    4.1973,
+    6.9823,
+    0.966,
+    0.0,
+    -0.0,
+    0.9939,
+    -0.1104
+   ],
+   "end": [
+    4.1873,
+    6.9312,
+    0.966,
+    0.0,
+    0.0,
+    0.945,
+    -0.3271
+   ]
+  },
+  {
+   "name": "can_b__4",
+   "start": [
+    4.1989,
+    7.0905,
+    0.966,
+    -0.0,
+    -0.0,
+    0.9765,
+    0.2157
+   ],
+   "end": [
+    4.1893,
+    7.0429,
+    0.966,
+    0.0,
+    0.0,
+    0.9999,
+    -0.012
+   ]
+  },
+  {
+   "name": "can_a__5",
+   "start": [
+    4.1978,
+    6.8834,
+    0.966,
+    0.0,
+    -0.0,
+    0.8616,
+    -0.5075
+   ],
+   "end": [
+    4.1872,
+    6.8274,
+    0.9665,
+    -0.0111,
+    0.0027,
+    0.8043,
+    -0.5941
+   ]
+  },
+  {
+   "name": "can_b__8",
+   "start": [
+    9.59,
+    6.751,
+    0.966,
+    0.0,
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "end": [
+    4.1895,
+    6.6234,
+    0.966,
+    0.0,
+    -0.0,
+    0.8123,
+    -0.5832
+   ]
+  },
+  {
+   "name": "can_a__8",
+   "start": [
+    9.59,
+    6.885,
+    0.966,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0
+   ],
+   "end": [
+    4.1899,
+    7.1477,
+    0.966,
+    0.0,
+    0.0,
+    0.8672,
+    0.4979
+   ]
+  }
+ ]
+}

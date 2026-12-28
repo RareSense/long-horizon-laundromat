@@ -1,0 +1,319 @@
+{
+ "task": 72,
+ "title": "Order 5: big washer 3 is done: a forgotten face cloth comes out first, then the two dark towels, on end on the third table to cool",
+ "goal": "two towels on end, door shut",
+ "start_frame": 457787,
+ "end_frame": 474998,
+ "start_time": 13733.61,
+ "end_time": 14249.94,
+ "frames": 17211,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 457787,
+   "end_frame": 458426,
+   "start_time": 13733.61,
+   "end_time": 13752.78,
+   "seconds": 19.17,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "open the door of big washer 3",
+   "start_frame": 458426,
+   "end_frame": 458601,
+   "start_time": 13752.78,
+   "end_time": 13758.03,
+   "seconds": 5.25,
+   "folder": "steps/002_open_the_door_of_big_washer_3"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 458601,
+   "end_frame": 458762,
+   "start_time": 13758.03,
+   "end_time": 13762.86,
+   "seconds": 4.83,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "open the door of big washer 3",
+   "start_frame": 458762,
+   "end_frame": 459062,
+   "start_time": 13762.86,
+   "end_time": 13771.86,
+   "seconds": 9.0,
+   "folder": "steps/004_open_the_door_of_big_washer_3"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 459062,
+   "end_frame": 459315,
+   "start_time": 13771.86,
+   "end_time": 13779.45,
+   "seconds": 7.59,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "take face cloth out of big washer 3",
+   "start_frame": 459315,
+   "end_frame": 459600,
+   "start_time": 13779.45,
+   "end_time": 13788.0,
+   "seconds": 8.55,
+   "folder": "steps/006_take_face_cloth_out_of_big_washer_3"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 459600,
+   "end_frame": 461197,
+   "start_time": 13788.0,
+   "end_time": 13835.91,
+   "seconds": 47.91,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "put face cloth on the table",
+   "start_frame": 461197,
+   "end_frame": 461316,
+   "start_time": 13835.91,
+   "end_time": 13839.48,
+   "seconds": 3.57,
+   "folder": "steps/008_put_face_cloth_on_the_table"
+  },
+  {
+   "step": 9,
+   "action": "walk",
+   "start_frame": 461316,
+   "end_frame": 462549,
+   "start_time": 13839.48,
+   "end_time": 13876.47,
+   "seconds": 36.99,
+   "folder": "steps/009_walk"
+  },
+  {
+   "step": 10,
+   "action": "take blue towel out of big washer 3",
+   "start_frame": 462549,
+   "end_frame": 462832,
+   "start_time": 13876.47,
+   "end_time": 13884.96,
+   "seconds": 8.49,
+   "folder": "steps/010_take_blue_towel_out_of_big_washer_3"
+  },
+  {
+   "step": 11,
+   "action": "walk",
+   "start_frame": 462832,
+   "end_frame": 465313,
+   "start_time": 13884.96,
+   "end_time": 13959.39,
+   "seconds": 74.43,
+   "folder": "steps/011_walk"
+  },
+  {
+   "step": 12,
+   "action": "put blue towel on the table",
+   "start_frame": 465313,
+   "end_frame": 465404,
+   "start_time": 13959.39,
+   "end_time": 13962.12,
+   "seconds": 2.73,
+   "folder": "steps/012_put_blue_towel_on_the_table"
+  },
+  {
+   "step": 13,
+   "action": "walk",
+   "start_frame": 465404,
+   "end_frame": 467134,
+   "start_time": 13962.12,
+   "end_time": 14014.02,
+   "seconds": 51.9,
+   "folder": "steps/013_walk"
+  },
+  {
+   "step": 14,
+   "action": "take grey towel out of big washer 3",
+   "start_frame": 467134,
+   "end_frame": 467400,
+   "start_time": 14014.02,
+   "end_time": 14022.0,
+   "seconds": 7.98,
+   "folder": "steps/014_take_grey_towel_out_of_big_washer_3"
+  },
+  {
+   "step": 15,
+   "action": "walk",
+   "start_frame": 467400,
+   "end_frame": 469863,
+   "start_time": 14022.0,
+   "end_time": 14095.89,
+   "seconds": 73.89,
+   "folder": "steps/015_walk"
+  },
+  {
+   "step": 16,
+   "action": "put grey towel on the table",
+   "start_frame": 469863,
+   "end_frame": 469969,
+   "start_time": 14095.89,
+   "end_time": 14099.07,
+   "seconds": 3.18,
+   "folder": "steps/016_put_grey_towel_on_the_table"
+  },
+  {
+   "step": 17,
+   "action": "walk",
+   "start_frame": 469969,
+   "end_frame": 471718,
+   "start_time": 14099.07,
+   "end_time": 14151.54,
+   "seconds": 52.47,
+   "folder": "steps/017_walk"
+  },
+  {
+   "step": 18,
+   "action": "close the door of big washer 3",
+   "start_frame": 471718,
+   "end_frame": 471973,
+   "start_time": 14151.54,
+   "end_time": 14159.19,
+   "seconds": 7.65,
+   "folder": "steps/018_close_the_door_of_big_washer_3"
+  },
+  {
+   "step": 19,
+   "action": "walk",
+   "start_frame": 471973,
+   "end_frame": 472052,
+   "start_time": 14159.19,
+   "end_time": 14161.56,
+   "seconds": 2.37,
+   "folder": "steps/019_walk"
+  },
+  {
+   "step": 20,
+   "action": "close the door of big washer 3",
+   "start_frame": 472052,
+   "end_frame": 472086,
+   "start_time": 14161.56,
+   "end_time": 14162.58,
+   "seconds": 1.02,
+   "folder": "steps/020_close_the_door_of_big_washer_3"
+  },
+  {
+   "step": 21,
+   "action": "walk",
+   "start_frame": 472086,
+   "end_frame": 474290,
+   "start_time": 14162.58,
+   "end_time": 14228.7,
+   "seconds": 66.12,
+   "folder": "steps/021_walk"
+  },
+  {
+   "step": 22,
+   "action": "stand the pieces on end",
+   "start_frame": 474290,
+   "end_frame": 474998,
+   "start_time": 14228.7,
+   "end_time": 14249.94,
+   "seconds": 21.24,
+   "folder": "steps/022_stand_the_pieces_on_end"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "bigwash_door_1MN03",
+   "start": [
+    -1.239,
+    -0.3782,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.002
+   ],
+   "end": [
+    -1.2398,
+    -0.3796,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    0.0005
+   ]
+  },
+  {
+   "name": "cloth_a__32",
+   "start": [
+    -0.9908,
+    -0.4205,
+    0.3854,
+    0.6494,
+    0.0069,
+    0.0059,
+    0.7604
+   ],
+   "end": [
+    4.1376,
+    5.0397,
+    0.942,
+    0.6619,
+    -0.2488,
+    -0.2488,
+    0.6619
+   ]
+  },
+  {
+   "name": "towel_blue__51",
+   "start": [
+    -1.0393,
+    -0.4619,
+    0.3885,
+    0.0079,
+    -0.4825,
+    0.8758,
+    -0.0054
+   ],
+   "end": [
+    9.5907,
+    6.5268,
+    0.9675,
+    -0.174,
+    0.6854,
+    0.174,
+    0.6854
+   ]
+  },
+  {
+   "name": "towel_grey__51",
+   "start": [
+    -0.9966,
+    -0.3522,
+    0.3778,
+    -0.2979,
+    0.9433,
+    -0.1212,
+    0.082
+   ],
+   "end": [
+    9.598,
+    6.6816,
+    0.9675,
+    0.5766,
+    -0.4093,
+    -0.5766,
+    -0.4093
+   ]
+  }
+ ]
+}

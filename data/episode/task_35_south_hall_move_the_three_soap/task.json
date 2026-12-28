@@ -1,0 +1,178 @@
+{
+ "task": 35,
+ "title": "South hall: move the three soap bottles to the third long table for the big order",
+ "goal": "three bottles upright on the third table",
+ "start_frame": 228568,
+ "end_frame": 231893,
+ "start_time": 6857.04,
+ "end_time": 6956.79,
+ "frames": 3325,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 228568,
+   "end_frame": 229272,
+   "start_time": 6857.04,
+   "end_time": 6878.16,
+   "seconds": 21.12,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up stain remover from the table",
+   "start_frame": 229272,
+   "end_frame": 229352,
+   "start_time": 6878.16,
+   "end_time": 6880.56,
+   "seconds": 2.4,
+   "folder": "steps/002_pick_up_stain_remover_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up softener bottle from the table",
+   "start_frame": 229352,
+   "end_frame": 229474,
+   "start_time": 6880.56,
+   "end_time": 6884.22,
+   "seconds": 3.66,
+   "folder": "steps/003_pick_up_softener_bottle_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 229474,
+   "end_frame": 230174,
+   "start_time": 6884.22,
+   "end_time": 6905.22,
+   "seconds": 21.0,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put stain remover on the table",
+   "start_frame": 230174,
+   "end_frame": 230252,
+   "start_time": 6905.22,
+   "end_time": 6907.56,
+   "seconds": 2.34,
+   "folder": "steps/005_put_stain_remover_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put softener bottle on the table",
+   "start_frame": 230252,
+   "end_frame": 230361,
+   "start_time": 6907.56,
+   "end_time": 6910.83,
+   "seconds": 3.27,
+   "folder": "steps/006_put_softener_bottle_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 230361,
+   "end_frame": 230951,
+   "start_time": 6910.83,
+   "end_time": 6928.53,
+   "seconds": 17.7,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up detergent from the table",
+   "start_frame": 230951,
+   "end_frame": 231087,
+   "start_time": 6928.53,
+   "end_time": 6932.61,
+   "seconds": 4.08,
+   "folder": "steps/008_pick_up_detergent_from_the_table"
+  },
+  {
+   "step": 9,
+   "action": "walk",
+   "start_frame": 231087,
+   "end_frame": 231780,
+   "start_time": 6932.61,
+   "end_time": 6953.4,
+   "seconds": 20.79,
+   "folder": "steps/009_walk"
+  },
+  {
+   "step": 10,
+   "action": "put detergent on the table",
+   "start_frame": 231780,
+   "end_frame": 231893,
+   "start_time": 6953.4,
+   "end_time": 6956.79,
+   "seconds": 3.39,
+   "folder": "steps/010_put_detergent_on_the_table"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "detergent__9",
+   "start": [
+    -7.1744,
+    -15.2794,
+    1.005,
+    -0.0006,
+    0.0002,
+    -0.7781,
+    0.6282
+   ],
+   "end": [
+    -9.3885,
+    -15.2903,
+    1.005,
+    -0.0,
+    -0.0,
+    -0.9898,
+    0.1423
+   ]
+  },
+  {
+   "name": "softener__9",
+   "start": [
+    -6.9517,
+    -15.2799,
+    1.005,
+    -0.0,
+    -0.0,
+    -0.9973,
+    -0.0735
+   ],
+   "end": [
+    -9.0121,
+    -15.2664,
+    1.005,
+    0.0002,
+    0.0007,
+    -0.9179,
+    0.3969
+   ]
+  },
+  {
+   "name": "stain_remover__9",
+   "start": [
+    -7.0697,
+    -15.2779,
+    1.0051,
+    -0.0015,
+    -0.0002,
+    -0.1516,
+    0.9884
+   ],
+   "end": [
+    -9.4759,
+    -15.2752,
+    1.005,
+    0.0,
+    0.0,
+    -0.0525,
+    0.9986
+   ]
+  }
+ ]
+}

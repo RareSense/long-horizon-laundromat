@@ -1,0 +1,178 @@
+{
+ "task": 92,
+ "title": "Order 12: the clean white towel is still damp: from the third table into dryer 5 and start it",
+ "goal": "towel in dryer 5, dryer running",
+ "start_frame": 595629,
+ "end_frame": 602637,
+ "start_time": 17868.87,
+ "end_time": 18079.11,
+ "frames": 7008,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 595629,
+   "end_frame": 597152,
+   "start_time": 17868.87,
+   "end_time": 17914.56,
+   "seconds": 45.69,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "open the door of dryer 5",
+   "start_frame": 597152,
+   "end_frame": 597565,
+   "start_time": 17914.56,
+   "end_time": 17926.95,
+   "seconds": 12.39,
+   "folder": "steps/002_open_the_door_of_dryer_5"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 597565,
+   "end_frame": 599278,
+   "start_time": 17926.95,
+   "end_time": 17978.34,
+   "seconds": 51.39,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "pick up white towel from the table",
+   "start_frame": 599278,
+   "end_frame": 599429,
+   "start_time": 17978.34,
+   "end_time": 17982.87,
+   "seconds": 4.53,
+   "folder": "steps/004_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 599429,
+   "end_frame": 601381,
+   "start_time": 17982.87,
+   "end_time": 18041.43,
+   "seconds": 58.56,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "put white towel into dryer 5",
+   "start_frame": 601381,
+   "end_frame": 601661,
+   "start_time": 18041.43,
+   "end_time": 18049.83,
+   "seconds": 8.4,
+   "folder": "steps/006_put_white_towel_into_dryer_5"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 601661,
+   "end_frame": 602085,
+   "start_time": 18049.83,
+   "end_time": 18062.55,
+   "seconds": 12.72,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "close the door of dryer 5",
+   "start_frame": 602085,
+   "end_frame": 602340,
+   "start_time": 18062.55,
+   "end_time": 18070.2,
+   "seconds": 7.65,
+   "folder": "steps/008_close_the_door_of_dryer_5"
+  },
+  {
+   "step": 9,
+   "action": "walk",
+   "start_frame": 602340,
+   "end_frame": 602543,
+   "start_time": 18070.2,
+   "end_time": 18076.29,
+   "seconds": 6.09,
+   "folder": "steps/009_walk"
+  },
+  {
+   "step": 10,
+   "action": "press the start button of dryer 5",
+   "start_frame": 602543,
+   "end_frame": 602637,
+   "start_time": 18076.29,
+   "end_time": 18079.11,
+   "seconds": 2.82,
+   "folder": "steps/010_press_the_start_button_of_dryer_5"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "dryer_btn_W105",
+   "start": [
+    -2.5,
+    10.415,
+    0.0,
+    -0.0,
+    -0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    -2.5,
+    10.415,
+    0.0,
+    -0.0,
+    -0.0,
+    0.7071,
+    0.7071
+   ]
+  },
+  {
+   "name": "dryer_door_W105",
+   "start": [
+    -2.5024,
+    10.4135,
+    -0.0,
+    0.0,
+    0.0,
+    0.7085,
+    0.7057
+   ],
+   "end": [
+    -2.5034,
+    10.4129,
+    -0.0,
+    0.0,
+    -0.0,
+    0.7091,
+    0.7051
+   ]
+  },
+  {
+   "name": "towel_white__c1",
+   "start": [
+    9.6253,
+    5.8377,
+    0.9356,
+    0.9534,
+    -0.2915,
+    -0.0228,
+    0.0746
+   ],
+   "end": [
+    -2.5003,
+    10.0173,
+    0.1947,
+    -0.0172,
+    -0.0214,
+    0.718,
+    0.6955
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "step": 20,
+ "action": "close the door of big washer 2",
+ "start_frame": 363651,
+ "end_frame": 363872,
+ "start_time": 10909.53,
+ "end_time": 10916.16,
+ "seconds": 6.63
+}

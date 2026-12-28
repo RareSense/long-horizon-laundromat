@@ -1,0 +1,117 @@
+{
+ "task": 48,
+ "title": "Soap for the early customers: carry two bottles to the very first long table",
+ "goal": "two bottles upright at the first table",
+ "start_frame": 284666,
+ "end_frame": 288962,
+ "start_time": 8539.98,
+ "end_time": 8668.86,
+ "frames": 4296,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 284666,
+   "end_frame": 287430,
+   "start_time": 8539.98,
+   "end_time": 8622.9,
+   "seconds": 82.92,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up detergent from the table",
+   "start_frame": 287430,
+   "end_frame": 287639,
+   "start_time": 8622.9,
+   "end_time": 8629.17,
+   "seconds": 6.27,
+   "folder": "steps/002_pick_up_detergent_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up softener bottle from the table",
+   "start_frame": 287639,
+   "end_frame": 287770,
+   "start_time": 8629.17,
+   "end_time": 8633.1,
+   "seconds": 3.93,
+   "folder": "steps/003_pick_up_softener_bottle_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 287770,
+   "end_frame": 288765,
+   "start_time": 8633.1,
+   "end_time": 8662.95,
+   "seconds": 29.85,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put detergent on the table",
+   "start_frame": 288765,
+   "end_frame": 288850,
+   "start_time": 8662.95,
+   "end_time": 8665.5,
+   "seconds": 2.55,
+   "folder": "steps/005_put_detergent_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put softener bottle on the table",
+   "start_frame": 288850,
+   "end_frame": 288962,
+   "start_time": 8665.5,
+   "end_time": 8668.86,
+   "seconds": 3.36,
+   "folder": "steps/006_put_softener_bottle_on_the_table"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "detergent__9",
+   "start": [
+    -9.3885,
+    -15.2903,
+    1.005,
+    -0.0,
+    -0.0,
+    -0.9898,
+    0.1423
+   ],
+   "end": [
+    -15.3725,
+    -15.2801,
+    1.005,
+    -0.0,
+    -0.0,
+    -0.9648,
+    0.2631
+   ]
+  },
+  {
+   "name": "softener__9",
+   "start": [
+    -9.0121,
+    -15.2664,
+    1.005,
+    0.0002,
+    0.0007,
+    -0.9179,
+    0.3969
+   ],
+   "end": [
+    -14.9465,
+    -15.2772,
+    1.005,
+    -0.0006,
+    0.0006,
+    -0.9877,
+    0.1564
+   ]
+  }
+ ]
+}

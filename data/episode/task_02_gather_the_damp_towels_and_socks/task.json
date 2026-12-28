@@ -1,0 +1,468 @@
+{
+ "task": 2,
+ "title": "Order 2: gather the damp towels and socks from the window tables into the laundry basket",
+ "goal": "six pieces in the basket, the table places free",
+ "start_frame": 25158,
+ "end_frame": 32342,
+ "start_time": 754.74,
+ "end_time": 970.26,
+ "frames": 7184,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 25158,
+   "end_frame": 26128,
+   "start_time": 754.74,
+   "end_time": 783.84,
+   "seconds": 29.1,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up grey towel from the table",
+   "start_frame": 26128,
+   "end_frame": 26248,
+   "start_time": 783.84,
+   "end_time": 787.44,
+   "seconds": 3.6,
+   "folder": "steps/002_pick_up_grey_towel_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up white towel from the table",
+   "start_frame": 26248,
+   "end_frame": 26743,
+   "start_time": 787.44,
+   "end_time": 802.29,
+   "seconds": 14.85,
+   "folder": "steps/003_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 26743,
+   "end_frame": 27591,
+   "start_time": 802.29,
+   "end_time": 827.73,
+   "seconds": 25.44,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put grey towel into the laundry basket",
+   "start_frame": 27591,
+   "end_frame": 27697,
+   "start_time": 827.73,
+   "end_time": 830.91,
+   "seconds": 3.18,
+   "folder": "steps/005_put_grey_towel_into_the_laundry_basket"
+  },
+  {
+   "step": 6,
+   "action": "put white towel into the laundry basket",
+   "start_frame": 27697,
+   "end_frame": 27891,
+   "start_time": 830.91,
+   "end_time": 836.73,
+   "seconds": 5.82,
+   "folder": "steps/006_put_white_towel_into_the_laundry_basket"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 27891,
+   "end_frame": 28555,
+   "start_time": 836.73,
+   "end_time": 856.65,
+   "seconds": 19.92,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up sand towel from the table",
+   "start_frame": 28555,
+   "end_frame": 28696,
+   "start_time": 856.65,
+   "end_time": 860.88,
+   "seconds": 4.23,
+   "folder": "steps/008_pick_up_sand_towel_from_the_table"
+  },
+  {
+   "step": 9,
+   "action": "pick up blue towel from the table",
+   "start_frame": 28696,
+   "end_frame": 29123,
+   "start_time": 860.88,
+   "end_time": 873.69,
+   "seconds": 12.81,
+   "folder": "steps/009_pick_up_blue_towel_from_the_table"
+  },
+  {
+   "step": 10,
+   "action": "walk",
+   "start_frame": 29123,
+   "end_frame": 29971,
+   "start_time": 873.69,
+   "end_time": 899.13,
+   "seconds": 25.44,
+   "folder": "steps/010_walk"
+  },
+  {
+   "step": 11,
+   "action": "put sand towel into the laundry basket",
+   "start_frame": 29971,
+   "end_frame": 30077,
+   "start_time": 899.13,
+   "end_time": 902.31,
+   "seconds": 3.18,
+   "folder": "steps/011_put_sand_towel_into_the_laundry_basket"
+  },
+  {
+   "step": 12,
+   "action": "put blue towel into the laundry basket",
+   "start_frame": 30077,
+   "end_frame": 30253,
+   "start_time": 902.31,
+   "end_time": 907.59,
+   "seconds": 5.28,
+   "folder": "steps/012_put_blue_towel_into_the_laundry_basket"
+  },
+  {
+   "step": 13,
+   "action": "walk",
+   "start_frame": 30253,
+   "end_frame": 30991,
+   "start_time": 907.59,
+   "end_time": 929.73,
+   "seconds": 22.14,
+   "folder": "steps/013_walk"
+  },
+  {
+   "step": 14,
+   "action": "pick up red sock from the table",
+   "start_frame": 30991,
+   "end_frame": 31111,
+   "start_time": 929.73,
+   "end_time": 933.33,
+   "seconds": 3.6,
+   "folder": "steps/014_pick_up_red_sock_from_the_table"
+  },
+  {
+   "step": 15,
+   "action": "pick up red sock from the table",
+   "start_frame": 31111,
+   "end_frame": 31211,
+   "start_time": 933.33,
+   "end_time": 936.33,
+   "seconds": 3.0,
+   "folder": "steps/015_pick_up_red_sock_from_the_table"
+  },
+  {
+   "step": 16,
+   "action": "walk",
+   "start_frame": 31211,
+   "end_frame": 32114,
+   "start_time": 936.33,
+   "end_time": 963.42,
+   "seconds": 27.09,
+   "folder": "steps/016_walk"
+  },
+  {
+   "step": 17,
+   "action": "put red sock into the laundry basket",
+   "start_frame": 32114,
+   "end_frame": 32226,
+   "start_time": 963.42,
+   "end_time": 966.78,
+   "seconds": 3.36,
+   "folder": "steps/017_put_red_sock_into_the_laundry_basket"
+  },
+  {
+   "step": 18,
+   "action": "put red sock into the laundry basket",
+   "start_frame": 32226,
+   "end_frame": 32342,
+   "start_time": 966.78,
+   "end_time": 970.26,
+   "seconds": 3.48,
+   "folder": "steps/018_put_red_sock_into_the_laundry_basket"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "towel_grey__21",
+   "start": [
+    1.643,
+    10.28,
+    0.9328,
+    0.0,
+    0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    -0.3575,
+    8.5364,
+    0.0326,
+    0.0608,
+    0.5874,
+    -0.8027,
+    -0.0831
+   ]
+  },
+  {
+   "name": "towel_white__21",
+   "start": [
+    1.375,
+    10.28,
+    0.9328,
+    0.0,
+    0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    -0.3303,
+    8.3264,
+    0.0288,
+    -0.0,
+    -0.0,
+    -0.9985,
+    -0.0549
+   ]
+  },
+  {
+   "name": "towel_sand__21",
+   "start": [
+    3.335,
+    10.28,
+    0.9328,
+    0.0,
+    0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    -0.3591,
+    8.4438,
+    0.032,
+    0.0994,
+    0.3543,
+    0.8952,
+    0.2513
+   ]
+  },
+  {
+   "name": "towel_blue__21",
+   "start": [
+    3.603,
+    10.28,
+    0.9328,
+    0.0,
+    0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    -0.2953,
+    8.4465,
+    0.0702,
+    0.6519,
+    -0.6409,
+    0.3071,
+    0.2644
+   ]
+  },
+  {
+   "name": "socks_red__21",
+   "start": [
+    4.225,
+    10.2802,
+    0.9327,
+    -0.0009,
+    0.0005,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    -0.5,
+    8.2827,
+    0.0302,
+    -0.9203,
+    -0.3359,
+    -0.0357,
+    -0.1975
+   ]
+  },
+  {
+   "name": "socks_red__22",
+   "start": [
+    4.493,
+    10.28,
+    0.9327,
+    -0.0009,
+    0.0005,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    -0.3892,
+    8.6109,
+    0.0302,
+    0.228,
+    0.8139,
+    0.5221,
+    0.1143
+   ]
+  },
+  {
+   "name": "litter_0__1",
+   "start": [
+    1.9887,
+    1.9077,
+    0.0252,
+    0.0114,
+    -0.2882,
+    -0.6883,
+    -0.6656
+   ],
+   "end": [
+    1.9889,
+    1.9079,
+    0.0252,
+    0.0114,
+    -0.2882,
+    -0.6883,
+    -0.6656
+   ]
+  },
+  {
+   "name": "can_a__1",
+   "start": [
+    1.8579,
+    1.9748,
+    0.06,
+    0.0,
+    0.0,
+    0.299,
+    0.9542
+   ],
+   "end": [
+    1.8574,
+    1.9749,
+    0.0603,
+    0.0002,
+    -0.0069,
+    0.2985,
+    0.9544
+   ]
+  },
+  {
+   "name": "litter_1__1",
+   "start": [
+    1.9442,
+    1.7972,
+    0.0265,
+    -0.2594,
+    -0.5476,
+    0.3688,
+    -0.7049
+   ],
+   "end": [
+    1.9444,
+    1.7974,
+    0.0265,
+    -0.2593,
+    -0.5476,
+    0.3687,
+    -0.7049
+   ]
+  },
+  {
+   "name": "litter_2__1",
+   "start": [
+    1.9193,
+    1.9239,
+    0.0258,
+    -0.8134,
+    0.5643,
+    -0.1045,
+    0.095
+   ],
+   "end": [
+    1.9195,
+    1.9242,
+    0.0258,
+    -0.8134,
+    0.5643,
+    -0.1047,
+    0.0944
+   ]
+  },
+  {
+   "name": "can_b__1",
+   "start": [
+    1.8939,
+    1.8289,
+    0.0303,
+    0.7066,
+    0.1052,
+    -0.3396,
+    0.6119
+   ],
+   "end": [
+    1.8941,
+    1.8292,
+    0.0303,
+    0.7066,
+    0.1052,
+    -0.3396,
+    0.6118
+   ]
+  },
+  {
+   "name": "bigbasket__2",
+   "start": [
+    -0.55,
+    8.45,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "end": [
+    -0.5637,
+    8.4465,
+    0.0,
+    0.0,
+    0.0,
+    -0.0075,
+    1.0
+   ]
+  },
+  {
+   "name": "trash",
+   "start": [
+    1.9568,
+    1.8931,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0291,
+    0.9996
+   ],
+   "end": [
+    1.957,
+    1.8934,
+    -0.0,
+    0.0,
+    -0.0,
+    0.029,
+    0.9996
+   ]
+  }
+ ]
+}

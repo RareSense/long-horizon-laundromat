@@ -1,0 +1,486 @@
+{
+ "task": 13,
+ "title": "Second aisle: gather the rubbish of floor and third table in the pail, carry the pail to the big bin, tip it out and bring it back",
+ "goal": "six pieces of rubbish in the big bin, the empty pail at its place",
+ "start_frame": 88558,
+ "end_frame": 98367,
+ "start_time": 2656.74,
+ "end_time": 2951.01,
+ "frames": 9809,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 88558,
+   "end_frame": 89060,
+   "start_time": 2656.74,
+   "end_time": 2671.8,
+   "seconds": 15.06,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up piece of rubbish from the floor",
+   "start_frame": 89060,
+   "end_frame": 89293,
+   "start_time": 2671.8,
+   "end_time": 2678.79,
+   "seconds": 6.99,
+   "folder": "steps/002_pick_up_piece_of_rubbish_from_the_floor"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 89293,
+   "end_frame": 89772,
+   "start_time": 2678.79,
+   "end_time": 2693.16,
+   "seconds": 14.37,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "pick up piece of rubbish from the floor",
+   "start_frame": 89772,
+   "end_frame": 89942,
+   "start_time": 2693.16,
+   "end_time": 2698.26,
+   "seconds": 5.1,
+   "folder": "steps/004_pick_up_piece_of_rubbish_from_the_floor"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 89942,
+   "end_frame": 90458,
+   "start_time": 2698.26,
+   "end_time": 2713.74,
+   "seconds": 15.48,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "put piece of rubbish into the pail",
+   "start_frame": 90458,
+   "end_frame": 90548,
+   "start_time": 2713.74,
+   "end_time": 2716.44,
+   "seconds": 2.7,
+   "folder": "steps/006_put_piece_of_rubbish_into_the_pail"
+  },
+  {
+   "step": 7,
+   "action": "put piece of rubbish into the pail",
+   "start_frame": 90548,
+   "end_frame": 90654,
+   "start_time": 2716.44,
+   "end_time": 2719.62,
+   "seconds": 3.18,
+   "folder": "steps/007_put_piece_of_rubbish_into_the_pail"
+  },
+  {
+   "step": 8,
+   "action": "walk",
+   "start_frame": 90654,
+   "end_frame": 91373,
+   "start_time": 2719.62,
+   "end_time": 2741.19,
+   "seconds": 21.57,
+   "folder": "steps/008_walk"
+  },
+  {
+   "step": 9,
+   "action": "pick up cup from the table",
+   "start_frame": 91373,
+   "end_frame": 91459,
+   "start_time": 2741.19,
+   "end_time": 2743.77,
+   "seconds": 2.58,
+   "folder": "steps/009_pick_up_cup_from_the_table"
+  },
+  {
+   "step": 10,
+   "action": "pick up piece of rubbish from the table",
+   "start_frame": 91459,
+   "end_frame": 91565,
+   "start_time": 2743.77,
+   "end_time": 2746.95,
+   "seconds": 3.18,
+   "folder": "steps/010_pick_up_piece_of_rubbish_from_the_table"
+  },
+  {
+   "step": 11,
+   "action": "walk",
+   "start_frame": 91565,
+   "end_frame": 92449,
+   "start_time": 2746.95,
+   "end_time": 2773.47,
+   "seconds": 26.52,
+   "folder": "steps/011_walk"
+  },
+  {
+   "step": 12,
+   "action": "put cup into the pail",
+   "start_frame": 92449,
+   "end_frame": 92537,
+   "start_time": 2773.47,
+   "end_time": 2776.11,
+   "seconds": 2.64,
+   "folder": "steps/012_put_cup_into_the_pail"
+  },
+  {
+   "step": 13,
+   "action": "put piece of rubbish into the pail",
+   "start_frame": 92537,
+   "end_frame": 92674,
+   "start_time": 2776.11,
+   "end_time": 2780.22,
+   "seconds": 4.11,
+   "folder": "steps/013_put_piece_of_rubbish_into_the_pail"
+  },
+  {
+   "step": 14,
+   "action": "walk",
+   "start_frame": 92674,
+   "end_frame": 93393,
+   "start_time": 2780.22,
+   "end_time": 2801.79,
+   "seconds": 21.57,
+   "folder": "steps/014_walk"
+  },
+  {
+   "step": 15,
+   "action": "pick up can from the table",
+   "start_frame": 93393,
+   "end_frame": 93520,
+   "start_time": 2801.79,
+   "end_time": 2805.6,
+   "seconds": 3.81,
+   "folder": "steps/015_pick_up_can_from_the_table"
+  },
+  {
+   "step": 16,
+   "action": "pick up can from the table",
+   "start_frame": 93520,
+   "end_frame": 93626,
+   "start_time": 2805.6,
+   "end_time": 2808.78,
+   "seconds": 3.18,
+   "folder": "steps/016_pick_up_can_from_the_table"
+  },
+  {
+   "step": 17,
+   "action": "walk",
+   "start_frame": 93626,
+   "end_frame": 94547,
+   "start_time": 2808.78,
+   "end_time": 2836.41,
+   "seconds": 27.63,
+   "folder": "steps/017_walk"
+  },
+  {
+   "step": 18,
+   "action": "put can into the pail",
+   "start_frame": 94547,
+   "end_frame": 94650,
+   "start_time": 2836.41,
+   "end_time": 2839.5,
+   "seconds": 3.09,
+   "folder": "steps/018_put_can_into_the_pail"
+  },
+  {
+   "step": 19,
+   "action": "put can into the pail",
+   "start_frame": 94650,
+   "end_frame": 94750,
+   "start_time": 2839.5,
+   "end_time": 2842.5,
+   "seconds": 3.0,
+   "folder": "steps/019_put_can_into_the_pail"
+  },
+  {
+   "step": 20,
+   "action": "take the pail with both hands",
+   "start_frame": 94750,
+   "end_frame": 94896,
+   "start_time": 2842.5,
+   "end_time": 2846.88,
+   "seconds": 4.38,
+   "folder": "steps/020_take_the_pail_with_both_hands"
+  },
+  {
+   "step": 21,
+   "action": "walk",
+   "start_frame": 94896,
+   "end_frame": 96480,
+   "start_time": 2846.88,
+   "end_time": 2894.4,
+   "seconds": 47.52,
+   "folder": "steps/021_walk"
+  },
+  {
+   "step": 22,
+   "action": "tip the pail out into the big bin",
+   "start_frame": 96480,
+   "end_frame": 96717,
+   "start_time": 2894.4,
+   "end_time": 2901.51,
+   "seconds": 7.11,
+   "folder": "steps/022_tip_the_pail_out_into_the_big_bin"
+  },
+  {
+   "step": 23,
+   "action": "walk",
+   "start_frame": 96717,
+   "end_frame": 98245,
+   "start_time": 2901.51,
+   "end_time": 2947.35,
+   "seconds": 45.84,
+   "folder": "steps/023_walk"
+  },
+  {
+   "step": 24,
+   "action": "put the pail down with both hands",
+   "start_frame": 98245,
+   "end_frame": 98367,
+   "start_time": 2947.35,
+   "end_time": 2951.01,
+   "seconds": 3.66,
+   "folder": "steps/024_put_the_pail_down_with_both_hands"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "litter_2__2",
+   "start": [
+    -3.5191,
+    4.7108,
+    0.0455,
+    0.484,
+    -0.0645,
+    -0.8228,
+    0.2908
+   ],
+   "end": [
+    -3.5836,
+    4.7245,
+    0.0463,
+    0.3924,
+    -0.8591,
+    -0.1196,
+    -0.3059
+   ]
+  },
+  {
+   "name": "can_b__2",
+   "start": [
+    -3.5659,
+    4.9383,
+    0.0513,
+    0.6774,
+    0.2268,
+    0.3068,
+    0.6289
+   ],
+   "end": [
+    -3.5665,
+    4.9393,
+    0.0513,
+    0.6758,
+    0.2315,
+    0.3113,
+    0.6267
+   ]
+  },
+  {
+   "name": "litter_0__3",
+   "start": [
+    5.05,
+    3.55,
+    0.021,
+    -0.0379,
+    0.0884,
+    -0.0009,
+    0.9954
+   ],
+   "end": [
+    -3.5095,
+    4.8328,
+    0.0492,
+    -0.4236,
+    -0.5229,
+    0.7008,
+    0.2367
+   ]
+  },
+  {
+   "name": "litter_1__3",
+   "start": [
+    7.25,
+    3.55,
+    0.0211,
+    0.1745,
+    -0.1815,
+    -0.0008,
+    0.9678
+   ],
+   "end": [
+    -3.5922,
+    4.8321,
+    0.0465,
+    -0.1425,
+    -0.4772,
+    0.7735,
+    -0.392
+   ]
+  },
+  {
+   "name": "can_a__7",
+   "start": [
+    9.59,
+    5.259,
+    0.966,
+    0.0,
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "end": [
+    -3.3619,
+    4.841,
+    0.078,
+    0.8886,
+    0.1596,
+    -0.3002,
+    0.3078
+   ]
+  },
+  {
+   "name": "can_b__7",
+   "start": [
+    9.59,
+    5.527,
+    0.966,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "end": [
+    -3.4658,
+    4.8635,
+    0.0522,
+    0.2377,
+    -0.668,
+    0.7003,
+    0.0828
+   ]
+  },
+  {
+   "name": "cup__7",
+   "start": [
+    9.59,
+    5.125,
+    0.946,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "end": [
+    -3.367,
+    4.7668,
+    0.0665,
+    0.611,
+    -0.6269,
+    0.0535,
+    0.4804
+   ]
+  },
+  {
+   "name": "litter_2__7",
+   "start": [
+    9.59,
+    5.393,
+    0.9311,
+    -0.1533,
+    0.5155,
+    0.8431,
+    0.0
+   ],
+   "end": [
+    -3.628,
+    4.776,
+    0.0463,
+    0.4531,
+    -0.8287,
+    -0.1412,
+    -0.2965
+   ]
+  },
+  {
+   "name": "cup2__3",
+   "start": [
+    -3.4072,
+    4.8774,
+    0.0482,
+    0.6722,
+    -0.0933,
+    0.1722,
+    0.714
+   ],
+   "end": [
+    -3.4093,
+    4.8853,
+    0.0481,
+    0.6675,
+    -0.1234,
+    0.1531,
+    0.7181
+   ]
+  },
+  {
+   "name": "can_b__5",
+   "start": [
+    -3.6461,
+    4.8625,
+    0.0513,
+    0.6894,
+    0.1872,
+    -0.2657,
+    0.6474
+   ],
+   "end": [
+    -3.6462,
+    4.8628,
+    0.0513,
+    0.6894,
+    0.1873,
+    -0.2655,
+    0.6474
+   ]
+  },
+  {
+   "name": "pail__3",
+   "start": [
+    8.25,
+    5.187,
+    0.91,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "end": [
+    8.249,
+    5.1554,
+    0.91,
+    -0.0,
+    0.0,
+    0.0142,
+    -0.9999
+   ]
+  }
+ ]
+}

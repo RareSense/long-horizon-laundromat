@@ -1,0 +1,249 @@
+{
+ "task": 62,
+ "title": "Order 7 leaves the south hall: carry the four towels to the last window table and build a tower of three, the fourth stays beside it",
+ "goal": "tower of three towels, one beside it",
+ "start_frame": 364264,
+ "end_frame": 380763,
+ "start_time": 10927.92,
+ "end_time": 11422.89,
+ "frames": 16499,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 364264,
+   "end_frame": 366893,
+   "start_time": 10927.92,
+   "end_time": 11006.79,
+   "seconds": 78.87,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up grey towel from the table",
+   "start_frame": 366893,
+   "end_frame": 367087,
+   "start_time": 11006.79,
+   "end_time": 11012.61,
+   "seconds": 5.82,
+   "folder": "steps/002_pick_up_grey_towel_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 367087,
+   "end_frame": 367622,
+   "start_time": 11012.61,
+   "end_time": 11028.66,
+   "seconds": 16.05,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "pick up grey towel from the table",
+   "start_frame": 367622,
+   "end_frame": 367777,
+   "start_time": 11028.66,
+   "end_time": 11033.31,
+   "seconds": 4.65,
+   "folder": "steps/004_pick_up_grey_towel_from_the_table"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 367777,
+   "end_frame": 371715,
+   "start_time": 11033.31,
+   "end_time": 11151.45,
+   "seconds": 118.14,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "put grey towel on the table",
+   "start_frame": 371715,
+   "end_frame": 371835,
+   "start_time": 11151.45,
+   "end_time": 11155.05,
+   "seconds": 3.6,
+   "folder": "steps/006_put_grey_towel_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "put grey towel on the table",
+   "start_frame": 371835,
+   "end_frame": 372044,
+   "start_time": 11155.05,
+   "end_time": 11161.32,
+   "seconds": 6.27,
+   "folder": "steps/007_put_grey_towel_on_the_table"
+  },
+  {
+   "step": 8,
+   "action": "walk",
+   "start_frame": 372044,
+   "end_frame": 375430,
+   "start_time": 11161.32,
+   "end_time": 11262.9,
+   "seconds": 101.58,
+   "folder": "steps/008_walk"
+  },
+  {
+   "step": 9,
+   "action": "pick up sand towel from the table",
+   "start_frame": 375430,
+   "end_frame": 375607,
+   "start_time": 11262.9,
+   "end_time": 11268.21,
+   "seconds": 5.31,
+   "folder": "steps/009_pick_up_sand_towel_from_the_table"
+  },
+  {
+   "step": 10,
+   "action": "walk",
+   "start_frame": 375607,
+   "end_frame": 376142,
+   "start_time": 11268.21,
+   "end_time": 11284.26,
+   "seconds": 16.05,
+   "folder": "steps/010_walk"
+  },
+  {
+   "step": 11,
+   "action": "pick up sand towel from the table",
+   "start_frame": 376142,
+   "end_frame": 376262,
+   "start_time": 11284.26,
+   "end_time": 11287.86,
+   "seconds": 3.6,
+   "folder": "steps/011_pick_up_sand_towel_from_the_table"
+  },
+  {
+   "step": 12,
+   "action": "walk",
+   "start_frame": 376262,
+   "end_frame": 380201,
+   "start_time": 11287.86,
+   "end_time": 11406.03,
+   "seconds": 118.17,
+   "folder": "steps/012_walk"
+  },
+  {
+   "step": 13,
+   "action": "put sand towel on the table",
+   "start_frame": 380201,
+   "end_frame": 380286,
+   "start_time": 11406.03,
+   "end_time": 11408.58,
+   "seconds": 2.55,
+   "folder": "steps/013_put_sand_towel_on_the_table"
+  },
+  {
+   "step": 14,
+   "action": "put sand towel on the table",
+   "start_frame": 380286,
+   "end_frame": 380360,
+   "start_time": 11408.58,
+   "end_time": 11410.8,
+   "seconds": 2.22,
+   "folder": "steps/014_put_sand_towel_on_the_table"
+  },
+  {
+   "step": 15,
+   "action": "build a tower",
+   "start_frame": 380360,
+   "end_frame": 380763,
+   "start_time": 11410.8,
+   "end_time": 11422.89,
+   "seconds": 12.09,
+   "folder": "steps/015_build_a_tower"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "towel_grey__71",
+   "start": [
+    -5.196,
+    -17.3992,
+    0.9357,
+    0.6624,
+    -0.7138,
+    -0.1668,
+    0.1548
+   ],
+   "end": [
+    6.8516,
+    10.2611,
+    0.9356,
+    0.7156,
+    0.6945,
+    0.0519,
+    0.0535
+   ]
+  },
+  {
+   "name": "towel_grey__72",
+   "start": [
+    -4.4049,
+    -17.3921,
+    0.9676,
+    0.6958,
+    -0.1151,
+    -0.6993,
+    -0.1168
+   ],
+   "end": [
+    6.8073,
+    10.2629,
+    0.9818,
+    0.0001,
+    -0.0037,
+    -0.0279,
+    0.9996
+   ]
+  },
+  {
+   "name": "towel_sand__71",
+   "start": [
+    -5.121,
+    -17.388,
+    0.9328,
+    0.0,
+    -0.0,
+    -0.7176,
+    0.6965
+   ],
+   "end": [
+    6.7622,
+    10.2603,
+    0.9328,
+    -0.0,
+    0.0,
+    0.708,
+    0.7062
+   ]
+  },
+  {
+   "name": "towel_sand__72",
+   "start": [
+    -4.579,
+    -17.3943,
+    0.9677,
+    -0.6639,
+    0.2485,
+    0.6628,
+    0.2413
+   ],
+   "end": [
+    7.1595,
+    10.2621,
+    0.9681,
+    -0.4191,
+    -0.5634,
+    0.4131,
+    -0.5798
+   ]
+  }
+ ]
+}

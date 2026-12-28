@@ -1,0 +1,138 @@
+{
+ "task": 31,
+ "title": "Order 6: the red pair is paid: pack it into the pail at the window",
+ "goal": "red pair in the pail",
+ "start_frame": 208624,
+ "end_frame": 211020,
+ "start_time": 6258.72,
+ "end_time": 6330.6,
+ "frames": 2396,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 208624,
+   "end_frame": 209726,
+   "start_time": 6258.72,
+   "end_time": 6291.78,
+   "seconds": 33.06,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up red sock from the table",
+   "start_frame": 209726,
+   "end_frame": 209878,
+   "start_time": 6291.78,
+   "end_time": 6296.34,
+   "seconds": 4.56,
+   "folder": "steps/002_pick_up_red_sock_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up red sock from the table",
+   "start_frame": 209878,
+   "end_frame": 209999,
+   "start_time": 6296.34,
+   "end_time": 6299.97,
+   "seconds": 3.63,
+   "folder": "steps/003_pick_up_red_sock_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 209999,
+   "end_frame": 210791,
+   "start_time": 6299.97,
+   "end_time": 6323.73,
+   "seconds": 23.76,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put red sock into the pail",
+   "start_frame": 210791,
+   "end_frame": 210910,
+   "start_time": 6323.73,
+   "end_time": 6327.3,
+   "seconds": 3.57,
+   "folder": "steps/005_put_red_sock_into_the_pail"
+  },
+  {
+   "step": 6,
+   "action": "put red sock into the pail",
+   "start_frame": 210910,
+   "end_frame": 211020,
+   "start_time": 6327.3,
+   "end_time": 6330.6,
+   "seconds": 3.3,
+   "folder": "steps/006_put_red_sock_into_the_pail"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_red__61",
+   "start": [
+    8.2714,
+    6.7777,
+    0.9327,
+    -0.0003,
+    0.001,
+    -0.0501,
+    0.9987
+   ],
+   "end": [
+    7.7078,
+    10.3237,
+    0.9367,
+    -0.0008,
+    0.0006,
+    0.5805,
+    0.8143
+   ]
+  },
+  {
+   "name": "socks_red__62",
+   "start": [
+    8.2652,
+    6.7002,
+    0.9327,
+    -0.0003,
+    0.001,
+    -0.0335,
+    0.9994
+   ],
+   "end": [
+    7.7508,
+    10.3112,
+    0.9565,
+    0.582,
+    0.2427,
+    0.6246,
+    0.4608
+   ]
+  },
+  {
+   "name": "pail__1",
+   "start": [
+    7.7,
+    10.32,
+    0.91,
+    0.0,
+    0.0,
+    0.7071,
+    0.7071
+   ],
+   "end": [
+    7.7002,
+    10.32,
+    0.91,
+    -0.0,
+    -0.0,
+    0.7073,
+    0.7069
+   ]
+  }
+ ]
+}

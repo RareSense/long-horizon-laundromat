@@ -1,0 +1,376 @@
+{
+ "task": 23,
+ "title": "Before the evening guests: paper and cup from the third table, then the two papers by the entrance into the big bin",
+ "goal": "four pieces in the big bin",
+ "start_frame": 161245,
+ "end_frame": 171424,
+ "start_time": 4837.35,
+ "end_time": 5142.72,
+ "frames": 10179,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 161245,
+   "end_frame": 165903,
+   "start_time": 4837.35,
+   "end_time": 4977.09,
+   "seconds": 139.74,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up piece of rubbish from the table",
+   "start_frame": 165903,
+   "end_frame": 165992,
+   "start_time": 4977.09,
+   "end_time": 4979.76,
+   "seconds": 2.67,
+   "folder": "steps/002_pick_up_piece_of_rubbish_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up cup from the table",
+   "start_frame": 165992,
+   "end_frame": 166088,
+   "start_time": 4979.76,
+   "end_time": 4982.64,
+   "seconds": 2.88,
+   "folder": "steps/003_pick_up_cup_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 166088,
+   "end_frame": 169052,
+   "start_time": 4982.64,
+   "end_time": 5071.56,
+   "seconds": 88.92,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put piece of rubbish into the big bin",
+   "start_frame": 169052,
+   "end_frame": 169152,
+   "start_time": 5071.56,
+   "end_time": 5074.56,
+   "seconds": 3.0,
+   "folder": "steps/005_put_piece_of_rubbish_into_the_big_bin"
+  },
+  {
+   "step": 6,
+   "action": "put cup into the big bin",
+   "start_frame": 169152,
+   "end_frame": 169237,
+   "start_time": 5074.56,
+   "end_time": 5077.11,
+   "seconds": 2.55,
+   "folder": "steps/006_put_cup_into_the_big_bin"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 169237,
+   "end_frame": 169918,
+   "start_time": 5077.11,
+   "end_time": 5097.54,
+   "seconds": 20.43,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up piece of rubbish from the floor",
+   "start_frame": 169918,
+   "end_frame": 170156,
+   "start_time": 5097.54,
+   "end_time": 5104.68,
+   "seconds": 7.14,
+   "folder": "steps/008_pick_up_piece_of_rubbish_from_the_floor"
+  },
+  {
+   "step": 9,
+   "action": "walk",
+   "start_frame": 170156,
+   "end_frame": 170451,
+   "start_time": 5104.68,
+   "end_time": 5113.53,
+   "seconds": 8.85,
+   "folder": "steps/009_walk"
+  },
+  {
+   "step": 10,
+   "action": "pick up piece of rubbish from the floor",
+   "start_frame": 170451,
+   "end_frame": 170629,
+   "start_time": 5113.53,
+   "end_time": 5118.87,
+   "seconds": 5.34,
+   "folder": "steps/010_pick_up_piece_of_rubbish_from_the_floor"
+  },
+  {
+   "step": 11,
+   "action": "walk",
+   "start_frame": 170629,
+   "end_frame": 171274,
+   "start_time": 5118.87,
+   "end_time": 5138.22,
+   "seconds": 19.35,
+   "folder": "steps/011_walk"
+  },
+  {
+   "step": 12,
+   "action": "put piece of rubbish into the big bin",
+   "start_frame": 171274,
+   "end_frame": 171360,
+   "start_time": 5138.22,
+   "end_time": 5140.8,
+   "seconds": 2.58,
+   "folder": "steps/012_put_piece_of_rubbish_into_the_big_bin"
+  },
+  {
+   "step": 13,
+   "action": "put piece of rubbish into the big bin",
+   "start_frame": 171360,
+   "end_frame": 171424,
+   "start_time": 5140.8,
+   "end_time": 5142.72,
+   "seconds": 1.92,
+   "folder": "steps/013_put_piece_of_rubbish_into_the_big_bin"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "litter_1__2",
+   "start": [
+    -7.15,
+    7.25,
+    0.0211,
+    0.1747,
+    -0.1813,
+    -0.0,
+    0.9678
+   ],
+   "end": [
+    -3.6316,
+    4.9408,
+    0.0702,
+    0.126,
+    -0.3287,
+    -0.9277,
+    -0.1241
+   ]
+  },
+  {
+   "name": "litter_0__2",
+   "start": [
+    -6.35,
+    7.25,
+    0.021,
+    -0.0379,
+    0.0884,
+    -0.0009,
+    0.9954
+   ],
+   "end": [
+    -3.6144,
+    4.7422,
+    0.0477,
+    0.4942,
+    0.3613,
+    -0.3985,
+    0.6829
+   ]
+  },
+  {
+   "name": "can_a__2",
+   "start": [
+    -3.5023,
+    4.9786,
+    0.079,
+    0.0625,
+    0.4103,
+    0.8474,
+    -0.3313
+   ],
+   "end": [
+    -3.5022,
+    4.9786,
+    0.0789,
+    0.063,
+    0.4112,
+    0.8467,
+    -0.3318
+   ]
+  },
+  {
+   "name": "litter_2__2",
+   "start": [
+    -3.5836,
+    4.7245,
+    0.0463,
+    0.3924,
+    -0.8591,
+    -0.1196,
+    -0.3059
+   ],
+   "end": [
+    -3.5446,
+    4.7286,
+    0.0469,
+    -0.0098,
+    -0.7168,
+    -0.0038,
+    -0.6972
+   ]
+  },
+  {
+   "name": "can_b__2",
+   "start": [
+    -3.5665,
+    4.9393,
+    0.0513,
+    0.6758,
+    0.2315,
+    0.3113,
+    0.6267
+   ],
+   "end": [
+    -3.5665,
+    4.9393,
+    0.0513,
+    0.6752,
+    0.233,
+    0.3099,
+    0.6276
+   ]
+  },
+  {
+   "name": "litter_0__3",
+   "start": [
+    -3.5095,
+    4.8328,
+    0.0492,
+    -0.4236,
+    -0.5229,
+    0.7008,
+    0.2367
+   ],
+   "end": [
+    -3.5094,
+    4.8329,
+    0.0492,
+    -0.4183,
+    -0.5229,
+    0.7047,
+    0.2347
+   ]
+  },
+  {
+   "name": "litter_1__3",
+   "start": [
+    -3.5922,
+    4.8321,
+    0.0465,
+    -0.1425,
+    -0.4772,
+    0.7735,
+    -0.392
+   ],
+   "end": [
+    -3.5679,
+    4.8321,
+    0.0445,
+    0.3041,
+    -0.612,
+    0.7218,
+    -0.1093
+   ]
+  },
+  {
+   "name": "litter_2__7",
+   "start": [
+    -3.628,
+    4.776,
+    0.0463,
+    0.4531,
+    -0.8287,
+    -0.1412,
+    -0.2965
+   ],
+   "end": [
+    -3.6422,
+    4.7839,
+    0.0478,
+    0.4818,
+    -0.7947,
+    0.1733,
+    -0.326
+   ]
+  },
+  {
+   "name": "can_b__5",
+   "start": [
+    -3.6462,
+    4.8628,
+    0.0513,
+    0.6894,
+    0.1873,
+    -0.2655,
+    0.6474
+   ],
+   "end": [
+    -3.6466,
+    4.8625,
+    0.0513,
+    0.6892,
+    0.1881,
+    -0.2648,
+    0.6478
+   ]
+  },
+  {
+   "name": "cup2__8",
+   "start": [
+    9.59,
+    7.019,
+    0.946,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "end": [
+    -3.5979,
+    4.802,
+    0.0635,
+    -0.4207,
+    -0.0743,
+    0.2616,
+    0.8655
+   ]
+  },
+  {
+   "name": "litter_0__8",
+   "start": [
+    9.59,
+    6.483,
+    0.931,
+    -0.0884,
+    -0.038,
+    0.9954,
+    0.0
+   ],
+   "end": [
+    -3.5171,
+    4.6954,
+    0.0481,
+    -0.4117,
+    0.4018,
+    -0.5324,
+    0.621
+   ]
+  }
+ ]
+}

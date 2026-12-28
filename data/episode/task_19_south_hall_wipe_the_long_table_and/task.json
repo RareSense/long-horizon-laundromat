@@ -1,0 +1,199 @@
+{
+ "task": 19,
+ "title": "South hall: wipe the long table and put the three soap bottles back in line",
+ "goal": "three table places wiped, bottles in a row",
+ "start_frame": 135486,
+ "end_frame": 140226,
+ "start_time": 4064.58,
+ "end_time": 4206.78,
+ "frames": 4740,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 135486,
+   "end_frame": 136005,
+   "start_time": 4064.58,
+   "end_time": 4080.15,
+   "seconds": 15.57,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up face cloth from the table",
+   "start_frame": 136005,
+   "end_frame": 136227,
+   "start_time": 4080.15,
+   "end_time": 4086.81,
+   "seconds": 6.66,
+   "folder": "steps/002_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "wipe the table",
+   "start_frame": 136227,
+   "end_frame": 136677,
+   "start_time": 4086.81,
+   "end_time": 4100.31,
+   "seconds": 13.5,
+   "folder": "steps/003_wipe_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 136677,
+   "end_frame": 137261,
+   "start_time": 4100.31,
+   "end_time": 4117.83,
+   "seconds": 17.52,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "line the pieces up in a row",
+   "start_frame": 137261,
+   "end_frame": 137728,
+   "start_time": 4117.83,
+   "end_time": 4131.84,
+   "seconds": 14.01,
+   "folder": "steps/005_line_the_pieces_up_in_a_row"
+  },
+  {
+   "step": 6,
+   "action": "wipe the table",
+   "start_frame": 137728,
+   "end_frame": 139041,
+   "start_time": 4131.84,
+   "end_time": 4171.23,
+   "seconds": 39.39,
+   "folder": "steps/006_wipe_the_table"
+  },
+  {
+   "step": 7,
+   "action": "line the pieces up in a row",
+   "start_frame": 139041,
+   "end_frame": 139156,
+   "start_time": 4171.23,
+   "end_time": 4174.68,
+   "seconds": 3.45,
+   "folder": "steps/007_line_the_pieces_up_in_a_row"
+  },
+  {
+   "step": 8,
+   "action": "walk",
+   "start_frame": 139156,
+   "end_frame": 139691,
+   "start_time": 4174.68,
+   "end_time": 4190.73,
+   "seconds": 16.05,
+   "folder": "steps/008_walk"
+  },
+  {
+   "step": 9,
+   "action": "wipe the table",
+   "start_frame": 139691,
+   "end_frame": 140081,
+   "start_time": 4190.73,
+   "end_time": 4202.43,
+   "seconds": 11.7,
+   "folder": "steps/009_wipe_the_table"
+  },
+  {
+   "step": 10,
+   "action": "put face cloth on the table",
+   "start_frame": 140081,
+   "end_frame": 140226,
+   "start_time": 4202.43,
+   "end_time": 4206.78,
+   "seconds": 4.35,
+   "folder": "steps/010_put_face_cloth_on_the_table"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "cloth_a__98",
+   "start": [
+    -5.877,
+    -15.28,
+    0.925,
+    0.0,
+    0.0,
+    -0.7071,
+    0.7071
+   ],
+   "end": [
+    -7.6608,
+    -15.2789,
+    0.925,
+    0.0,
+    0.0,
+    -0.6695,
+    0.7428
+   ]
+  },
+  {
+   "name": "detergent__9",
+   "start": [
+    -6.937,
+    -15.28,
+    1.005,
+    -0.0,
+    0.0,
+    -0.7071,
+    0.7071
+   ],
+   "end": [
+    -7.1746,
+    -15.2796,
+    1.005,
+    0.0008,
+    0.0001,
+    -0.7781,
+    0.6282
+   ]
+  },
+  {
+   "name": "softener__9",
+   "start": [
+    -6.669,
+    -15.28,
+    1.005,
+    -0.0,
+    0.0,
+    -0.7071,
+    0.7071
+   ],
+   "end": [
+    -6.9517,
+    -15.2799,
+    1.005,
+    -0.0,
+    -0.0,
+    -0.9973,
+    -0.0735
+   ]
+  },
+  {
+   "name": "stain_remover__9",
+   "start": [
+    -6.803,
+    -15.28,
+    1.005,
+    -0.0,
+    0.0,
+    -0.7071,
+    0.7071
+   ],
+   "end": [
+    -7.0697,
+    -15.2779,
+    1.0051,
+    -0.0015,
+    -0.0002,
+    -0.1516,
+    0.9884
+   ]
+  }
+ ]
+}

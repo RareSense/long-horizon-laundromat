@@ -1,0 +1,189 @@
+{
+ "task": 56,
+ "title": "Order 6: it takes too much room: towels on end on the next window table, navy socks side by side as a pair",
+ "goal": "two towels on end, one matched pair",
+ "start_frame": 320842,
+ "end_frame": 323874,
+ "start_time": 9625.26,
+ "end_time": 9716.22,
+ "frames": 3032,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 320842,
+   "end_frame": 321296,
+   "start_time": 9625.26,
+   "end_time": 9638.88,
+   "seconds": 13.62,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up white towel from the table",
+   "start_frame": 321296,
+   "end_frame": 321418,
+   "start_time": 9638.88,
+   "end_time": 9642.54,
+   "seconds": 3.66,
+   "folder": "steps/002_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up blue towel from the table",
+   "start_frame": 321418,
+   "end_frame": 321520,
+   "start_time": 9642.54,
+   "end_time": 9645.6,
+   "seconds": 3.06,
+   "folder": "steps/003_pick_up_blue_towel_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 321520,
+   "end_frame": 322423,
+   "start_time": 9645.6,
+   "end_time": 9672.69,
+   "seconds": 27.09,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put white towel on the table",
+   "start_frame": 322423,
+   "end_frame": 322539,
+   "start_time": 9672.69,
+   "end_time": 9676.17,
+   "seconds": 3.48,
+   "folder": "steps/005_put_white_towel_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put blue towel on the table",
+   "start_frame": 322539,
+   "end_frame": 322623,
+   "start_time": 9676.17,
+   "end_time": 9678.69,
+   "seconds": 2.52,
+   "folder": "steps/006_put_blue_towel_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "stand the pieces on end",
+   "start_frame": 322623,
+   "end_frame": 322669,
+   "start_time": 9678.69,
+   "end_time": 9680.07,
+   "seconds": 1.38,
+   "folder": "steps/007_stand_the_pieces_on_end"
+  },
+  {
+   "step": 8,
+   "action": "walk",
+   "start_frame": 322669,
+   "end_frame": 323443,
+   "start_time": 9680.07,
+   "end_time": 9703.29,
+   "seconds": 23.22,
+   "folder": "steps/008_walk"
+  },
+  {
+   "step": 9,
+   "action": "lay the matching pairs together",
+   "start_frame": 323443,
+   "end_frame": 323874,
+   "start_time": 9703.29,
+   "end_time": 9716.22,
+   "seconds": 12.93,
+   "folder": "steps/009_lay_the_matching_pairs_together"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "towel_white__61",
+   "start": [
+    8.4603,
+    10.2709,
+    0.9675,
+    0.1072,
+    0.6989,
+    -0.1072,
+    0.6989
+   ],
+   "end": [
+    4.1955,
+    10.2874,
+    0.9679,
+    -0.1122,
+    0.6989,
+    0.1227,
+    0.6957
+   ]
+  },
+  {
+   "name": "socks_navy__61",
+   "start": [
+    8.2825,
+    10.2688,
+    0.9336,
+    -0.6047,
+    0.487,
+    0.3572,
+    -0.5192
+   ],
+   "end": [
+    8.4935,
+    10.2589,
+    0.9336,
+    -0.5262,
+    0.5709,
+    0.4299,
+    -0.4609
+   ]
+  },
+  {
+   "name": "towel_blue__61",
+   "start": [
+    8.7507,
+    10.2783,
+    0.9675,
+    0.241,
+    0.6648,
+    -0.241,
+    0.6648
+   ],
+   "end": [
+    4.5675,
+    10.2872,
+    0.9675,
+    0.3883,
+    0.591,
+    -0.3883,
+    0.591
+   ]
+  },
+  {
+   "name": "socks_navy__62",
+   "start": [
+    8.8764,
+    10.2865,
+    0.9339,
+    -0.3205,
+    -0.2804,
+    -0.6558,
+    -0.6234
+   ],
+   "end": [
+    8.5701,
+    10.2458,
+    0.9339,
+    -0.3271,
+    -0.2727,
+    -0.6407,
+    -0.6389
+   ]
+  }
+ ]
+}

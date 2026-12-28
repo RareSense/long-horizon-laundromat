@@ -1,0 +1,171 @@
+{
+ "task": 16,
+ "title": "Order 10: the sock customer: match six socks of three colours on the first long table and set one of each pair on end to show the colours",
+ "goal": "three pairs of one colour each, one sock of each on end",
+ "start_frame": 113678,
+ "end_frame": 117044,
+ "start_time": 3410.34,
+ "end_time": 3511.32,
+ "frames": 3366,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 113678,
+   "end_frame": 115374,
+   "start_time": 3410.34,
+   "end_time": 3461.22,
+   "seconds": 50.88,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "lay the matching pairs together",
+   "start_frame": 115374,
+   "end_frame": 116287,
+   "start_time": 3461.22,
+   "end_time": 3488.61,
+   "seconds": 27.39,
+   "folder": "steps/002_lay_the_matching_pairs_together"
+  },
+  {
+   "step": 3,
+   "action": "stand the pieces on end",
+   "start_frame": 116287,
+   "end_frame": 117044,
+   "start_time": 3488.61,
+   "end_time": 3511.32,
+   "seconds": 22.71,
+   "folder": "steps/003_stand_the_pieces_on_end"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_navy__b1",
+   "start": [
+    -15.9238,
+    -15.3397,
+    0.9322,
+    -0.0342,
+    0.019,
+    -0.6997,
+    0.7133
+   ],
+   "end": [
+    -15.8252,
+    -15.2936,
+    0.9537,
+    -0.6099,
+    0.2449,
+    0.7125,
+    0.2458
+   ]
+  },
+  {
+   "name": "socks_red__b1",
+   "start": [
+    -15.9592,
+    -15.2412,
+    0.9347,
+    -0.9686,
+    -0.0488,
+    0.0003,
+    0.2436
+   ],
+   "end": [
+    -16.0296,
+    -15.2338,
+    0.9544,
+    -0.6412,
+    0.2294,
+    0.6836,
+    0.2626
+   ]
+  },
+  {
+   "name": "socks_mint__b1",
+   "start": [
+    -15.8489,
+    -15.3253,
+    0.9323,
+    -0.0263,
+    0.0166,
+    -0.703,
+    0.7105
+   ],
+   "end": [
+    -15.582,
+    -15.2269,
+    0.954,
+    -0.6795,
+    0.1405,
+    0.7124,
+    0.1048
+   ]
+  },
+  {
+   "name": "socks_navy__b2",
+   "start": [
+    -16.0046,
+    -15.3376,
+    0.9322,
+    0.033,
+    -0.0211,
+    0.7428,
+    -0.6684
+   ],
+   "end": [
+    -16.0053,
+    -15.3412,
+    0.9322,
+    0.0343,
+    -0.0189,
+    0.6985,
+    -0.7146
+   ]
+  },
+  {
+   "name": "socks_red__b2",
+   "start": [
+    -15.8107,
+    -15.3407,
+    0.9779,
+    0.0453,
+    -0.0414,
+    0.0154,
+    0.998
+   ],
+   "end": [
+    -16.1982,
+    -15.2763,
+    0.9327,
+    0.0005,
+    0.0009,
+    -0.6942,
+    0.7198
+   ]
+  },
+  {
+   "name": "socks_mint__b2",
+   "start": [
+    -15.7708,
+    -15.3163,
+    0.9322,
+    0.0322,
+    -0.0211,
+    0.7373,
+    -0.6745
+   ],
+   "end": [
+    -15.7566,
+    -15.3238,
+    0.9322,
+    0.033,
+    -0.0198,
+    0.7104,
+    -0.7027
+   ]
+  }
+ ]
+}

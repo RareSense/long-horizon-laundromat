@@ -1,0 +1,229 @@
+{
+ "task": 54,
+ "title": "Order 6 is collected at the window: bring both towels and the navy socks over and set the towels on end",
+ "goal": "two towels on end, two socks beside them",
+ "start_frame": 310158,
+ "end_frame": 317511,
+ "start_time": 9304.74,
+ "end_time": 9525.33,
+ "frames": 7353,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 310158,
+   "end_frame": 313344,
+   "start_time": 9304.74,
+   "end_time": 9400.32,
+   "seconds": 95.58,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up white towel from the table",
+   "start_frame": 313344,
+   "end_frame": 313540,
+   "start_time": 9400.32,
+   "end_time": 9406.2,
+   "seconds": 5.88,
+   "folder": "steps/002_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up blue towel from the table",
+   "start_frame": 313540,
+   "end_frame": 313694,
+   "start_time": 9406.2,
+   "end_time": 9410.82,
+   "seconds": 4.62,
+   "folder": "steps/003_pick_up_blue_towel_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 313694,
+   "end_frame": 314619,
+   "start_time": 9410.82,
+   "end_time": 9438.57,
+   "seconds": 27.75,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put white towel on the table",
+   "start_frame": 314619,
+   "end_frame": 314741,
+   "start_time": 9438.57,
+   "end_time": 9442.23,
+   "seconds": 3.66,
+   "folder": "steps/005_put_white_towel_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put blue towel on the table",
+   "start_frame": 314741,
+   "end_frame": 314824,
+   "start_time": 9442.23,
+   "end_time": 9444.72,
+   "seconds": 2.49,
+   "folder": "steps/006_put_blue_towel_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 314824,
+   "end_frame": 315598,
+   "start_time": 9444.72,
+   "end_time": 9467.94,
+   "seconds": 23.22,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up navy sock from the table",
+   "start_frame": 315598,
+   "end_frame": 315767,
+   "start_time": 9467.94,
+   "end_time": 9473.01,
+   "seconds": 5.07,
+   "folder": "steps/008_pick_up_navy_sock_from_the_table"
+  },
+  {
+   "step": 9,
+   "action": "pick up navy sock from the table",
+   "start_frame": 315767,
+   "end_frame": 315899,
+   "start_time": 9473.01,
+   "end_time": 9476.97,
+   "seconds": 3.96,
+   "folder": "steps/009_pick_up_navy_sock_from_the_table"
+  },
+  {
+   "step": 10,
+   "action": "walk",
+   "start_frame": 315899,
+   "end_frame": 316894,
+   "start_time": 9476.97,
+   "end_time": 9506.82,
+   "seconds": 29.85,
+   "folder": "steps/010_walk"
+  },
+  {
+   "step": 11,
+   "action": "put navy sock on the table",
+   "start_frame": 316894,
+   "end_frame": 316986,
+   "start_time": 9506.82,
+   "end_time": 9509.58,
+   "seconds": 2.76,
+   "folder": "steps/011_put_navy_sock_on_the_table"
+  },
+  {
+   "step": 12,
+   "action": "put navy sock on the table",
+   "start_frame": 316986,
+   "end_frame": 317058,
+   "start_time": 9509.58,
+   "end_time": 9511.74,
+   "seconds": 2.16,
+   "folder": "steps/012_put_navy_sock_on_the_table"
+  },
+  {
+   "step": 13,
+   "action": "stand the pieces on end",
+   "start_frame": 317058,
+   "end_frame": 317511,
+   "start_time": 9511.74,
+   "end_time": 9525.33,
+   "seconds": 13.59,
+   "folder": "steps/013_stand_the_pieces_on_end"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "towel_white__61",
+   "start": [
+    8.2098,
+    6.0977,
+    0.9328,
+    0.0,
+    0.0,
+    0.0191,
+    0.9998
+   ],
+   "end": [
+    8.4603,
+    10.2709,
+    0.9675,
+    0.1072,
+    0.6989,
+    -0.1072,
+    0.6989
+   ]
+  },
+  {
+   "name": "socks_navy__61",
+   "start": [
+    8.2132,
+    6.1977,
+    0.9336,
+    0.0192,
+    0.7762,
+    0.6294,
+    -0.032
+   ],
+   "end": [
+    8.2825,
+    10.2688,
+    0.9336,
+    -0.6047,
+    0.487,
+    0.3572,
+    -0.5192
+   ]
+  },
+  {
+   "name": "towel_blue__61",
+   "start": [
+    8.2187,
+    5.8942,
+    0.9328,
+    0.0,
+    0.0,
+    0.0119,
+    0.9999
+   ],
+   "end": [
+    8.7507,
+    10.2783,
+    0.9675,
+    0.241,
+    0.6648,
+    -0.241,
+    0.6648
+   ]
+  },
+  {
+   "name": "socks_navy__62",
+   "start": [
+    8.2126,
+    6.001,
+    0.9339,
+    -0.4248,
+    0.0294,
+    -0.0208,
+    -0.9046
+   ],
+   "end": [
+    8.8764,
+    10.2865,
+    0.9339,
+    -0.3205,
+    -0.2804,
+    -0.6558,
+    -0.6234
+   ]
+  }
+ ]
+}

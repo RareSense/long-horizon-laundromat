@@ -1,0 +1,9 @@
+{
+ "step": 15,
+ "action": "shut the washing machine and start it with its button",
+ "start_frame": 3980,
+ "end_frame": 4288,
+ "start_time": 119.4,
+ "end_time": 128.64,
+ "seconds": 9.24
+}

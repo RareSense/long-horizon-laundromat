@@ -1,0 +1,305 @@
+{
+ "task": 40,
+ "title": "Order 12 is taken apart again: the mint socks off the tower into the pail, both white towels on end",
+ "goal": "socks in the pail, two towels on end",
+ "start_frame": 248151,
+ "end_frame": 254239,
+ "start_time": 7444.53,
+ "end_time": 7627.17,
+ "frames": 6088,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 248151,
+   "end_frame": 250788,
+   "start_time": 7444.53,
+   "end_time": 7523.64,
+   "seconds": 79.11,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up mint sock from the table",
+   "start_frame": 250788,
+   "end_frame": 250911,
+   "start_time": 7523.64,
+   "end_time": 7527.33,
+   "seconds": 3.69,
+   "folder": "steps/002_pick_up_mint_sock_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up mint sock from the table",
+   "start_frame": 250911,
+   "end_frame": 251050,
+   "start_time": 7527.33,
+   "end_time": 7531.5,
+   "seconds": 4.17,
+   "folder": "steps/003_pick_up_mint_sock_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 251050,
+   "end_frame": 252376,
+   "start_time": 7531.5,
+   "end_time": 7571.28,
+   "seconds": 39.78,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put mint sock into the pail",
+   "start_frame": 252376,
+   "end_frame": 252469,
+   "start_time": 7571.28,
+   "end_time": 7574.07,
+   "seconds": 2.79,
+   "folder": "steps/005_put_mint_sock_into_the_pail"
+  },
+  {
+   "step": 6,
+   "action": "put mint sock into the pail",
+   "start_frame": 252469,
+   "end_frame": 252596,
+   "start_time": 7574.07,
+   "end_time": 7577.88,
+   "seconds": 3.81,
+   "folder": "steps/006_put_mint_sock_into_the_pail"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 252596,
+   "end_frame": 253720,
+   "start_time": 7577.88,
+   "end_time": 7611.6,
+   "seconds": 33.72,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "stand the pieces on end",
+   "start_frame": 253720,
+   "end_frame": 254239,
+   "start_time": 7611.6,
+   "end_time": 7627.17,
+   "seconds": 15.57,
+   "folder": "steps/008_stand_the_pieces_on_end"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_mint__61",
+   "start": [
+    -8.4809,
+    -15.3198,
+    0.9755,
+    0.0121,
+    -0.0222,
+    -0.0866,
+    0.9959
+   ],
+   "end": [
+    -6.0659,
+    -17.4107,
+    1.0195,
+    -0.5186,
+    0.3335,
+    -0.4825,
+    0.6221
+   ]
+  },
+  {
+   "name": "socks_mint__62",
+   "start": [
+    -8.4763,
+    -15.2376,
+    0.9757,
+    -0.0569,
+    0.0158,
+    -0.9979,
+    0.0266
+   ],
+   "end": [
+    -6.0351,
+    -17.4816,
+    1.025,
+    0.0358,
+    0.6648,
+    -0.6694,
+    0.3296
+   ]
+  },
+  {
+   "name": "socks_charcoal__71",
+   "start": [
+    -6.1233,
+    -17.4481,
+    0.96,
+    0.6999,
+    0.2602,
+    -0.634,
+    0.2014
+   ],
+   "end": [
+    -6.1233,
+    -17.4479,
+    0.9601,
+    0.7009,
+    0.2732,
+    -0.6258,
+    0.2062
+   ]
+  },
+  {
+   "name": "socks_red__71",
+   "start": [
+    -6.0824,
+    -17.4228,
+    0.9762,
+    0.2206,
+    -0.1384,
+    0.3614,
+    -0.8953
+   ],
+   "end": [
+    -6.0832,
+    -17.4224,
+    0.9759,
+    0.2207,
+    -0.1342,
+    0.3766,
+    -0.8896
+   ]
+  },
+  {
+   "name": "socks_charcoal__72",
+   "start": [
+    -6.063,
+    -17.3999,
+    0.9381,
+    -0.4147,
+    0.1051,
+    -0.2586,
+    0.8661
+   ],
+   "end": [
+    -6.0631,
+    -17.3999,
+    0.9382,
+    -0.4135,
+    0.1023,
+    -0.261,
+    0.8663
+   ]
+  },
+  {
+   "name": "socks_red__72",
+   "start": [
+    -6.0946,
+    -17.4874,
+    0.9389,
+    -0.7264,
+    -0.1483,
+    -0.1045,
+    -0.6628
+   ],
+   "end": [
+    -6.0944,
+    -17.4876,
+    0.9389,
+    -0.7207,
+    -0.1403,
+    -0.0953,
+    -0.6722
+   ]
+  },
+  {
+   "name": "towel_white__83",
+   "start": [
+    -8.5233,
+    -15.2747,
+    0.9328,
+    -0.0001,
+    0.0001,
+    0.7184,
+    -0.6956
+   ],
+   "end": [
+    -8.5448,
+    -15.2895,
+    0.9675,
+    -0.6546,
+    0.2673,
+    0.6546,
+    0.2673
+   ]
+  },
+  {
+   "name": "socks_mint__b1",
+   "start": [
+    -6.0308,
+    -17.3625,
+    0.9729,
+    -0.4668,
+    0.8635,
+    -0.0983,
+    -0.1637
+   ],
+   "end": [
+    -6.0309,
+    -17.3624,
+    0.972,
+    -0.4643,
+    0.8607,
+    -0.1099,
+    -0.1775
+   ]
+  },
+  {
+   "name": "socks_mint__b2",
+   "start": [
+    -6.1029,
+    -17.4856,
+    1.0085,
+    -0.4647,
+    -0.2841,
+    0.3875,
+    -0.7438
+   ],
+   "end": [
+    -6.1096,
+    -17.4905,
+    1.0062,
+    -0.6213,
+    -0.1864,
+    0.3696,
+    -0.6653
+   ]
+  },
+  {
+   "name": "towel_white__c1",
+   "start": [
+    -8.4281,
+    -15.2812,
+    0.9328,
+    -0.0,
+    0.0,
+    -0.7321,
+    0.6812
+   ],
+   "end": [
+    -8.3332,
+    -15.2195,
+    0.9675,
+    0.6609,
+    -0.2514,
+    -0.6609,
+    -0.2514
+   ]
+  }
+ ]
+}

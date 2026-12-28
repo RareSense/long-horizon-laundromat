@@ -1,0 +1,127 @@
+{
+ "task": 57,
+ "title": "Order 6 is collected at the front: carry its two towels over from the window and set them on end",
+ "goal": "two towels on end on the front table",
+ "start_frame": 323874,
+ "end_frame": 326913,
+ "start_time": 9716.22,
+ "end_time": 9807.39,
+ "frames": 3039,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 323874,
+   "end_frame": 324671,
+   "start_time": 9716.22,
+   "end_time": 9740.13,
+   "seconds": 23.91,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up white towel from the table",
+   "start_frame": 324671,
+   "end_frame": 324769,
+   "start_time": 9740.13,
+   "end_time": 9743.07,
+   "seconds": 2.94,
+   "folder": "steps/002_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up blue towel from the table",
+   "start_frame": 324769,
+   "end_frame": 324878,
+   "start_time": 9743.07,
+   "end_time": 9746.34,
+   "seconds": 3.27,
+   "folder": "steps/003_pick_up_blue_towel_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 324878,
+   "end_frame": 326627,
+   "start_time": 9746.34,
+   "end_time": 9798.81,
+   "seconds": 52.47,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put white towel on the table",
+   "start_frame": 326627,
+   "end_frame": 326731,
+   "start_time": 9798.81,
+   "end_time": 9801.93,
+   "seconds": 3.12,
+   "folder": "steps/005_put_white_towel_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put blue towel on the table",
+   "start_frame": 326731,
+   "end_frame": 326872,
+   "start_time": 9801.93,
+   "end_time": 9806.16,
+   "seconds": 4.23,
+   "folder": "steps/006_put_blue_towel_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "stand the pieces on end",
+   "start_frame": 326872,
+   "end_frame": 326913,
+   "start_time": 9806.16,
+   "end_time": 9807.39,
+   "seconds": 1.23,
+   "folder": "steps/007_stand_the_pieces_on_end"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "towel_white__61",
+   "start": [
+    4.1955,
+    10.2874,
+    0.9679,
+    -0.1122,
+    0.6989,
+    0.1227,
+    0.6957
+   ],
+   "end": [
+    -4.809,
+    6.9865,
+    0.9676,
+    -0.3655,
+    0.606,
+    0.3629,
+    0.6062
+   ]
+  },
+  {
+   "name": "towel_blue__61",
+   "start": [
+    4.5675,
+    10.2872,
+    0.9675,
+    0.3883,
+    0.591,
+    -0.3883,
+    0.591
+   ],
+   "end": [
+    -4.4441,
+    6.9907,
+    0.9675,
+    0.4153,
+    0.5723,
+    -0.4153,
+    0.5723
+   ]
+  }
+ ]
+}

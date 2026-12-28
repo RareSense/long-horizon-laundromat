@@ -1,0 +1,66 @@
+{
+ "task": 94,
+ "title": "(the films end during this task)",
+ "goal": "towel in dryer 4, dryer running",
+ "start_frame": 608138,
+ "end_frame": 610497,
+ "start_time": 18244.14,
+ "end_time": 18314.91,
+ "frames": 2359,
+ "complete": false,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 608138,
+   "end_frame": 609275,
+   "start_time": 18244.14,
+   "end_time": 18278.25,
+   "seconds": 34.11,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "open the door of dryer 4",
+   "start_frame": 609275,
+   "end_frame": 609704,
+   "start_time": 18278.25,
+   "end_time": 18291.12,
+   "seconds": 12.87,
+   "folder": "steps/002_open_the_door_of_dryer_4"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 609704,
+   "end_frame": 610497,
+   "start_time": 18291.12,
+   "end_time": 18314.91,
+   "seconds": 23.79,
+   "folder": "steps/003_walk"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "dryer_door_W104",
+   "start": [
+    -3.3006,
+    10.4147,
+    -0.0,
+    0.0,
+    0.0,
+    0.7074,
+    0.7068
+   ],
+   "end": [
+    -3.4392,
+    9.2956,
+    -0.0,
+    0.0,
+    0.0,
+    0.9935,
+    -0.1139
+   ]
+  }
+ ]
+}

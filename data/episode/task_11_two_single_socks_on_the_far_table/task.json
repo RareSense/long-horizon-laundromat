@@ -1,0 +1,147 @@
+{
+ "task": 11,
+ "title": "Two single socks on the far table: look for their partners on the corner tables and lay them together",
+ "goal": "two pairs of one colour each",
+ "start_frame": 75598,
+ "end_frame": 80720,
+ "start_time": 2267.94,
+ "end_time": 2421.6,
+ "frames": 5122,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 75598,
+   "end_frame": 76103,
+   "start_time": 2267.94,
+   "end_time": 2283.09,
+   "seconds": 15.15,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up red sock from the table",
+   "start_frame": 76103,
+   "end_frame": 76244,
+   "start_time": 2283.09,
+   "end_time": 2287.32,
+   "seconds": 4.23,
+   "folder": "steps/002_pick_up_red_sock_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 76244,
+   "end_frame": 77423,
+   "start_time": 2287.32,
+   "end_time": 2322.69,
+   "seconds": 35.37,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "put red sock on the table",
+   "start_frame": 77423,
+   "end_frame": 77594,
+   "start_time": 2322.69,
+   "end_time": 2327.82,
+   "seconds": 5.13,
+   "folder": "steps/004_put_red_sock_on_the_table"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 77594,
+   "end_frame": 78939,
+   "start_time": 2327.82,
+   "end_time": 2368.17,
+   "seconds": 40.35,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "pick up charcoal sock from the table",
+   "start_frame": 78939,
+   "end_frame": 79117,
+   "start_time": 2368.17,
+   "end_time": 2373.51,
+   "seconds": 5.34,
+   "folder": "steps/006_pick_up_charcoal_sock_from_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 79117,
+   "end_frame": 80517,
+   "start_time": 2373.51,
+   "end_time": 2415.51,
+   "seconds": 42.0,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "put charcoal sock on the table",
+   "start_frame": 80517,
+   "end_frame": 80619,
+   "start_time": 2415.51,
+   "end_time": 2418.57,
+   "seconds": 3.06,
+   "folder": "steps/008_put_charcoal_sock_on_the_table"
+  },
+  {
+   "step": 9,
+   "action": "lay the matching pairs together",
+   "start_frame": 80619,
+   "end_frame": 80720,
+   "start_time": 2418.57,
+   "end_time": 2421.6,
+   "seconds": 3.03,
+   "folder": "steps/009_lay_the_matching_pairs_together"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_charcoal__b2",
+   "start": [
+    2.81,
+    5.125,
+    0.9326,
+    0.0129,
+    -0.0022,
+    0.0,
+    0.9999
+   ],
+   "end": [
+    13.6115,
+    4.9479,
+    0.9326,
+    0.0129,
+    -0.0022,
+    -0.0042,
+    0.9999
+   ]
+  },
+  {
+   "name": "socks_red__c2",
+   "start": [
+    4.19,
+    5.938,
+    0.9327,
+    -0.0009,
+    -0.0003,
+    1.0,
+    0.0
+   ],
+   "end": [
+    13.6093,
+    5.2346,
+    0.9327,
+    0.0004,
+    -0.0009,
+    -0.1247,
+    -0.9922
+   ]
+  }
+ ]
+}

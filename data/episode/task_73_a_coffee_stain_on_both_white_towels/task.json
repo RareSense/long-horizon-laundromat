@@ -1,0 +1,259 @@
+{
+ "task": 73,
+ "title": "Order 12: a coffee stain on both white towels: from the far table into big washer 3",
+ "goal": "two towels in the drum, washer 3 running",
+ "start_frame": 474998,
+ "end_frame": 483298,
+ "start_time": 14249.94,
+ "end_time": 14498.94,
+ "frames": 8300,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 474998,
+   "end_frame": 476826,
+   "start_time": 14249.94,
+   "end_time": 14304.78,
+   "seconds": 54.84,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "open the door of big washer 3",
+   "start_frame": 476826,
+   "end_frame": 477000,
+   "start_time": 14304.78,
+   "end_time": 14310.0,
+   "seconds": 5.22,
+   "folder": "steps/002_open_the_door_of_big_washer_3"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 477000,
+   "end_frame": 477032,
+   "start_time": 14310.0,
+   "end_time": 14310.96,
+   "seconds": 0.96,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "open the door of big washer 3",
+   "start_frame": 477032,
+   "end_frame": 477337,
+   "start_time": 14310.96,
+   "end_time": 14320.11,
+   "seconds": 9.15,
+   "folder": "steps/004_open_the_door_of_big_washer_3"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 477337,
+   "end_frame": 479212,
+   "start_time": 14320.11,
+   "end_time": 14376.36,
+   "seconds": 56.25,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "pick up white towel from the table",
+   "start_frame": 479212,
+   "end_frame": 479318,
+   "start_time": 14376.36,
+   "end_time": 14379.54,
+   "seconds": 3.18,
+   "folder": "steps/006_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 7,
+   "action": "pick up white towel from the table",
+   "start_frame": 479318,
+   "end_frame": 479436,
+   "start_time": 14379.54,
+   "end_time": 14383.08,
+   "seconds": 3.54,
+   "folder": "steps/007_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 8,
+   "action": "walk",
+   "start_frame": 479436,
+   "end_frame": 481664,
+   "start_time": 14383.08,
+   "end_time": 14449.92,
+   "seconds": 66.84,
+   "folder": "steps/008_walk"
+  },
+  {
+   "step": 9,
+   "action": "put white towel into big washer 3",
+   "start_frame": 481664,
+   "end_frame": 481963,
+   "start_time": 14449.92,
+   "end_time": 14458.89,
+   "seconds": 8.97,
+   "folder": "steps/009_put_white_towel_into_big_washer_3"
+  },
+  {
+   "step": 10,
+   "action": "put white towel into big washer 3",
+   "start_frame": 481963,
+   "end_frame": 482230,
+   "start_time": 14458.89,
+   "end_time": 14466.9,
+   "seconds": 8.01,
+   "folder": "steps/010_put_white_towel_into_big_washer_3"
+  },
+  {
+   "step": 11,
+   "action": "walk",
+   "start_frame": 482230,
+   "end_frame": 482491,
+   "start_time": 14466.9,
+   "end_time": 14474.73,
+   "seconds": 7.83,
+   "folder": "steps/011_walk"
+  },
+  {
+   "step": 12,
+   "action": "close the door of big washer 3",
+   "start_frame": 482491,
+   "end_frame": 482760,
+   "start_time": 14474.73,
+   "end_time": 14482.8,
+   "seconds": 8.07,
+   "folder": "steps/012_close_the_door_of_big_washer_3"
+  },
+  {
+   "step": 13,
+   "action": "walk",
+   "start_frame": 482760,
+   "end_frame": 482902,
+   "start_time": 14482.8,
+   "end_time": 14487.06,
+   "seconds": 4.26,
+   "folder": "steps/013_walk"
+  },
+  {
+   "step": 14,
+   "action": "close the door of big washer 3",
+   "start_frame": 482902,
+   "end_frame": 482936,
+   "start_time": 14487.06,
+   "end_time": 14488.08,
+   "seconds": 1.02,
+   "folder": "steps/014_close_the_door_of_big_washer_3"
+  },
+  {
+   "step": 15,
+   "action": "walk",
+   "start_frame": 482936,
+   "end_frame": 483189,
+   "start_time": 14488.08,
+   "end_time": 14495.67,
+   "seconds": 7.59,
+   "folder": "steps/015_walk"
+  },
+  {
+   "step": 16,
+   "action": "press the start button of big washer 3",
+   "start_frame": 483189,
+   "end_frame": 483298,
+   "start_time": 14495.67,
+   "end_time": 14498.94,
+   "seconds": 3.27,
+   "folder": "steps/016_press_the_start_button_of_big_washer_3"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "bigwash_btn_1MN03",
+   "start": [
+    -1.2402,
+    -0.38,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "end": [
+    -1.24,
+    -0.38,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "bigwash_door_1MN03",
+   "start": [
+    -1.2398,
+    -0.3796,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    0.0005
+   ],
+   "end": [
+    -1.2397,
+    -0.3796,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0005
+   ]
+  },
+  {
+   "name": "towel_white__83",
+   "start": [
+    13.5973,
+    5.9784,
+    0.9675,
+    -0.7071,
+    0.0175,
+    0.7067,
+    0.0185
+   ],
+   "end": [
+    -0.9571,
+    -0.3118,
+    0.3911,
+    -0.1374,
+    0.4364,
+    -0.7157,
+    0.5277
+   ]
+  },
+  {
+   "name": "towel_white__c1",
+   "start": [
+    13.6197,
+    6.2023,
+    0.9675,
+    0.5278,
+    0.4706,
+    -0.5278,
+    0.4706
+   ],
+   "end": [
+    -1.0317,
+    -0.3812,
+    0.3771,
+    0.5634,
+    -0.1264,
+    0.1795,
+    -0.7965
+   ]
+  }
+ ]
+}

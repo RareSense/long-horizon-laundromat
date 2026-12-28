@@ -1,0 +1,127 @@
+{
+ "task": 37,
+ "title": "Order 10: the navy pair waits at the way out: carry it to the last long table and set both on end",
+ "goal": "navy pair on end at the way out",
+ "start_frame": 235575,
+ "end_frame": 239458,
+ "start_time": 7067.25,
+ "end_time": 7183.74,
+ "frames": 3883,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 235575,
+   "end_frame": 237270,
+   "start_time": 7067.25,
+   "end_time": 7118.1,
+   "seconds": 50.85,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up navy sock from the table",
+   "start_frame": 237270,
+   "end_frame": 237360,
+   "start_time": 7118.1,
+   "end_time": 7120.8,
+   "seconds": 2.7,
+   "folder": "steps/002_pick_up_navy_sock_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up navy sock from the table",
+   "start_frame": 237360,
+   "end_frame": 237482,
+   "start_time": 7120.8,
+   "end_time": 7124.46,
+   "seconds": 3.66,
+   "folder": "steps/003_pick_up_navy_sock_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 237482,
+   "end_frame": 239011,
+   "start_time": 7124.46,
+   "end_time": 7170.33,
+   "seconds": 45.87,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put navy sock on the table",
+   "start_frame": 239011,
+   "end_frame": 239123,
+   "start_time": 7170.33,
+   "end_time": 7173.69,
+   "seconds": 3.36,
+   "folder": "steps/005_put_navy_sock_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put navy sock on the table",
+   "start_frame": 239123,
+   "end_frame": 239184,
+   "start_time": 7173.69,
+   "end_time": 7175.52,
+   "seconds": 1.83,
+   "folder": "steps/006_put_navy_sock_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "stand the pieces on end",
+   "start_frame": 239184,
+   "end_frame": 239458,
+   "start_time": 7175.52,
+   "end_time": 7183.74,
+   "seconds": 8.22,
+   "folder": "steps/007_stand_the_pieces_on_end"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_navy__b1",
+   "start": [
+    -15.8236,
+    -15.2942,
+    0.9536,
+    -0.5955,
+    0.2444,
+    0.7248,
+    0.2455
+   ],
+   "end": [
+    -5.26,
+    -15.2773,
+    0.9536,
+    -0.6433,
+    0.0243,
+    0.765,
+    -0.0193
+   ]
+  },
+  {
+   "name": "socks_navy__b2",
+   "start": [
+    -16.0053,
+    -15.3412,
+    0.9322,
+    0.0343,
+    -0.0189,
+    0.6985,
+    -0.7146
+   ],
+   "end": [
+    -5.382,
+    -15.2862,
+    0.9541,
+    0.7425,
+    -0.2198,
+    -0.6168,
+    -0.1409
+   ]
+  }
+ ]
+}

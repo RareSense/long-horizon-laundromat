@@ -1,0 +1,127 @@
+{
+ "task": 65,
+ "title": "Order 10 is asked for at the front: bring the red pair from the south hall and match it there",
+ "goal": "one matched pair on the front table",
+ "start_frame": 398557,
+ "end_frame": 406617,
+ "start_time": 11956.71,
+ "end_time": 12198.51,
+ "frames": 8060,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 398557,
+   "end_frame": 402441,
+   "start_time": 11956.71,
+   "end_time": 12073.23,
+   "seconds": 116.52,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up red sock from the table",
+   "start_frame": 402441,
+   "end_frame": 402628,
+   "start_time": 12073.23,
+   "end_time": 12078.84,
+   "seconds": 5.61,
+   "folder": "steps/002_pick_up_red_sock_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up red sock from the table",
+   "start_frame": 402628,
+   "end_frame": 402729,
+   "start_time": 12078.84,
+   "end_time": 12081.87,
+   "seconds": 3.03,
+   "folder": "steps/003_pick_up_red_sock_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 402729,
+   "end_frame": 405987,
+   "start_time": 12081.87,
+   "end_time": 12179.61,
+   "seconds": 97.74,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put red sock on the table",
+   "start_frame": 405987,
+   "end_frame": 406089,
+   "start_time": 12179.61,
+   "end_time": 12182.67,
+   "seconds": 3.06,
+   "folder": "steps/005_put_red_sock_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put red sock on the table",
+   "start_frame": 406089,
+   "end_frame": 406147,
+   "start_time": 12182.67,
+   "end_time": 12184.41,
+   "seconds": 1.74,
+   "folder": "steps/006_put_red_sock_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "lay the matching pairs together",
+   "start_frame": 406147,
+   "end_frame": 406617,
+   "start_time": 12184.41,
+   "end_time": 12198.51,
+   "seconds": 14.1,
+   "folder": "steps/007_lay_the_matching_pairs_together"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_red__b1",
+   "start": [
+    -16.0296,
+    -15.2338,
+    0.9544,
+    -0.6412,
+    0.2294,
+    0.6836,
+    0.2626
+   ],
+   "end": [
+    -5.6014,
+    6.9901,
+    0.9327,
+    0.0009,
+    -0.0005,
+    -0.667,
+    -0.745
+   ]
+  },
+  {
+   "name": "socks_red__b2",
+   "start": [
+    -16.1982,
+    -15.2763,
+    0.9327,
+    0.0005,
+    0.0009,
+    -0.6942,
+    0.7198
+   ],
+   "end": [
+    -5.6926,
+    7.0015,
+    0.9327,
+    -0.0009,
+    0.0005,
+    0.6668,
+    0.7453
+   ]
+  }
+ ]
+}

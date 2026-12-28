@@ -1,0 +1,116 @@
+{
+ "task": 64,
+ "title": "Third table after the rush: wipe both long sides where the orders lay and leave the cloth there",
+ "goal": "two places wiped",
+ "start_frame": 393522,
+ "end_frame": 398557,
+ "start_time": 11805.66,
+ "end_time": 11956.71,
+ "frames": 5035,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 393522,
+   "end_frame": 395305,
+   "start_time": 11805.66,
+   "end_time": 11859.15,
+   "seconds": 53.49,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up face cloth from the table",
+   "start_frame": 395305,
+   "end_frame": 395482,
+   "start_time": 11859.15,
+   "end_time": 11864.46,
+   "seconds": 5.31,
+   "folder": "steps/002_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 395482,
+   "end_frame": 396017,
+   "start_time": 11864.46,
+   "end_time": 11880.51,
+   "seconds": 16.05,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "wipe the table",
+   "start_frame": 396017,
+   "end_frame": 396411,
+   "start_time": 11880.51,
+   "end_time": 11892.33,
+   "seconds": 11.82,
+   "folder": "steps/004_wipe_the_table"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 396411,
+   "end_frame": 397571,
+   "start_time": 11892.33,
+   "end_time": 11927.13,
+   "seconds": 34.8,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "wipe the table",
+   "start_frame": 397571,
+   "end_frame": 397959,
+   "start_time": 11927.13,
+   "end_time": 11938.77,
+   "seconds": 11.64,
+   "folder": "steps/006_wipe_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 397959,
+   "end_frame": 398457,
+   "start_time": 11938.77,
+   "end_time": 11953.71,
+   "seconds": 14.94,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "put face cloth on the table",
+   "start_frame": 398457,
+   "end_frame": 398557,
+   "start_time": 11953.71,
+   "end_time": 11956.71,
+   "seconds": 3.0,
+   "folder": "steps/008_put_face_cloth_on_the_table"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "cloth_b__98",
+   "start": [
+    9.5925,
+    4.9653,
+    0.925,
+    0.0,
+    0.0,
+    -0.9993,
+    -0.0376
+   ],
+   "end": [
+    8.2038,
+    7.1425,
+    0.925,
+    0.0,
+    -0.0,
+    0.0171,
+    -0.9999
+   ]
+  }
+ ]
+}

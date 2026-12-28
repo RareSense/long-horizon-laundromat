@@ -1,0 +1,352 @@
+{
+ "task": 17,
+ "title": "Order 8: receive a heap at the third table: wipe the place beside it, part the light pieces from the dark ones and lay both in rows",
+ "goal": "three light pieces in a row at the wiped place, three dark ones in a row where the heap was",
+ "start_frame": 117044,
+ "end_frame": 126143,
+ "start_time": 3511.32,
+ "end_time": 3784.29,
+ "frames": 9099,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 117044,
+   "end_frame": 120293,
+   "start_time": 3511.32,
+   "end_time": 3608.79,
+   "seconds": 97.47,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up face cloth from the table",
+   "start_frame": 120293,
+   "end_frame": 120514,
+   "start_time": 3608.79,
+   "end_time": 3615.42,
+   "seconds": 6.63,
+   "folder": "steps/002_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "wipe the table",
+   "start_frame": 120514,
+   "end_frame": 120905,
+   "start_time": 3615.42,
+   "end_time": 3627.15,
+   "seconds": 11.73,
+   "folder": "steps/003_wipe_the_table"
+  },
+  {
+   "step": 4,
+   "action": "put face cloth on the table",
+   "start_frame": 120905,
+   "end_frame": 121055,
+   "start_time": 3627.15,
+   "end_time": 3631.65,
+   "seconds": 4.5,
+   "folder": "steps/004_put_face_cloth_on_the_table"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 121055,
+   "end_frame": 121516,
+   "start_time": 3631.65,
+   "end_time": 3645.48,
+   "seconds": 13.83,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "pick up sand towel from the table",
+   "start_frame": 121516,
+   "end_frame": 121775,
+   "start_time": 3645.48,
+   "end_time": 3653.25,
+   "seconds": 7.77,
+   "folder": "steps/006_pick_up_sand_towel_from_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 121775,
+   "end_frame": 122347,
+   "start_time": 3653.25,
+   "end_time": 3670.41,
+   "seconds": 17.16,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "put sand towel on the table",
+   "start_frame": 122347,
+   "end_frame": 122468,
+   "start_time": 3670.41,
+   "end_time": 3674.04,
+   "seconds": 3.63,
+   "folder": "steps/008_put_sand_towel_on_the_table"
+  },
+  {
+   "step": 9,
+   "action": "walk",
+   "start_frame": 122468,
+   "end_frame": 122948,
+   "start_time": 3674.04,
+   "end_time": 3688.44,
+   "seconds": 14.4,
+   "folder": "steps/009_walk"
+  },
+  {
+   "step": 10,
+   "action": "pick up mint sock from the table",
+   "start_frame": 122948,
+   "end_frame": 123094,
+   "start_time": 3688.44,
+   "end_time": 3692.82,
+   "seconds": 4.38,
+   "folder": "steps/010_pick_up_mint_sock_from_the_table"
+  },
+  {
+   "step": 11,
+   "action": "walk",
+   "start_frame": 123094,
+   "end_frame": 123610,
+   "start_time": 3692.82,
+   "end_time": 3708.3,
+   "seconds": 15.48,
+   "folder": "steps/011_walk"
+  },
+  {
+   "step": 12,
+   "action": "put mint sock on the table",
+   "start_frame": 123610,
+   "end_frame": 123713,
+   "start_time": 3708.3,
+   "end_time": 3711.39,
+   "seconds": 3.09,
+   "folder": "steps/012_put_mint_sock_on_the_table"
+  },
+  {
+   "step": 13,
+   "action": "walk",
+   "start_frame": 123713,
+   "end_frame": 124193,
+   "start_time": 3711.39,
+   "end_time": 3725.79,
+   "seconds": 14.4,
+   "folder": "steps/013_walk"
+  },
+  {
+   "step": 14,
+   "action": "pick up white towel from the table",
+   "start_frame": 124193,
+   "end_frame": 124458,
+   "start_time": 3725.79,
+   "end_time": 3733.74,
+   "seconds": 7.95,
+   "folder": "steps/014_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 15,
+   "action": "walk",
+   "start_frame": 124458,
+   "end_frame": 124974,
+   "start_time": 3733.74,
+   "end_time": 3749.22,
+   "seconds": 15.48,
+   "folder": "steps/015_walk"
+  },
+  {
+   "step": 16,
+   "action": "put white towel on the table",
+   "start_frame": 124974,
+   "end_frame": 125090,
+   "start_time": 3749.22,
+   "end_time": 3752.7,
+   "seconds": 3.48,
+   "folder": "steps/016_put_white_towel_on_the_table"
+  },
+  {
+   "step": 17,
+   "action": "line the pieces up in a row",
+   "start_frame": 125090,
+   "end_frame": 125399,
+   "start_time": 3752.7,
+   "end_time": 3761.97,
+   "seconds": 9.27,
+   "folder": "steps/017_line_the_pieces_up_in_a_row"
+  },
+  {
+   "step": 18,
+   "action": "walk",
+   "start_frame": 125399,
+   "end_frame": 125879,
+   "start_time": 3761.97,
+   "end_time": 3776.37,
+   "seconds": 14.4,
+   "folder": "steps/018_walk"
+  },
+  {
+   "step": 19,
+   "action": "line the pieces up in a row",
+   "start_frame": 125879,
+   "end_frame": 126143,
+   "start_time": 3776.37,
+   "end_time": 3784.29,
+   "seconds": 7.92,
+   "folder": "steps/019_line_the_pieces_up_in_a_row"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "towel_blue__81",
+   "start": [
+    9.5548,
+    6.157,
+    0.9328,
+    -0.0001,
+    0.002,
+    0.9994,
+    -0.0346
+   ],
+   "end": [
+    9.5548,
+    6.1569,
+    0.9328,
+    -0.0,
+    0.0,
+    0.9994,
+    -0.0346
+   ]
+  },
+  {
+   "name": "towel_white__81",
+   "start": [
+    9.5508,
+    5.997,
+    0.9328,
+    -0.0,
+    0.0,
+    0.9966,
+    0.0826
+   ],
+   "end": [
+    9.5874,
+    5.1498,
+    0.9328,
+    -0.0,
+    0.0,
+    0.9999,
+    -0.0156
+   ]
+  },
+  {
+   "name": "socks_navy__81",
+   "start": [
+    9.5587,
+    5.9067,
+    0.9323,
+    0.0115,
+    -0.0401,
+    0.9983,
+    -0.0416
+   ],
+   "end": [
+    9.5449,
+    5.9558,
+    0.9322,
+    0.01,
+    -0.0379,
+    0.9992,
+    0.0119
+   ]
+  },
+  {
+   "name": "towel_sand__81",
+   "start": [
+    9.5357,
+    5.9522,
+    0.9801,
+    -0.0111,
+    -0.0097,
+    0.7763,
+    -0.6302
+   ],
+   "end": [
+    9.5824,
+    5.2549,
+    0.9328,
+    0.0,
+    -0.0004,
+    0.9996,
+    -0.0283
+   ]
+  },
+  {
+   "name": "socks_mint__81",
+   "start": [
+    9.5847,
+    6.1161,
+    0.9764,
+    0.0304,
+    0.0131,
+    0.7644,
+    -0.6439
+   ],
+   "end": [
+    9.5862,
+    5.3449,
+    0.9322,
+    0.0101,
+    -0.0371,
+    0.9991,
+    -0.0154
+   ]
+  },
+  {
+   "name": "towel_grey__81",
+   "start": [
+    9.5767,
+    6.0697,
+    0.9328,
+    0.0,
+    -0.0,
+    0.9966,
+    0.0826
+   ],
+   "end": [
+    9.5477,
+    6.0562,
+    0.9328,
+    0.0,
+    -0.0006,
+    1.0,
+    -0.0053
+   ]
+  },
+  {
+   "name": "cloth_b__98",
+   "start": [
+    9.59,
+    4.991,
+    0.925,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0
+   ],
+   "end": [
+    9.592,
+    4.9893,
+    0.925,
+    -0.0,
+    -0.0,
+    0.9979,
+    0.0643
+   ]
+  }
+ ]
+}

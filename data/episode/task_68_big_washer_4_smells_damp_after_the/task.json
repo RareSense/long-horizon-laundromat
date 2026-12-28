@@ -1,0 +1,76 @@
+{
+ "task": 68,
+ "title": "Big washer 4 smells damp after the dark wash: open the door wide and leave it open so that the drum dries",
+ "goal": "door wide open",
+ "start_frame": 437201,
+ "end_frame": 439156,
+ "start_time": 13116.03,
+ "end_time": 13174.68,
+ "frames": 1955,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 437201,
+   "end_frame": 438543,
+   "start_time": 13116.03,
+   "end_time": 13156.29,
+   "seconds": 40.26,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "open the door of big washer 4",
+   "start_frame": 438543,
+   "end_frame": 438718,
+   "start_time": 13156.29,
+   "end_time": 13161.54,
+   "seconds": 5.25,
+   "folder": "steps/002_open_the_door_of_big_washer_4"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 438718,
+   "end_frame": 438815,
+   "start_time": 13161.54,
+   "end_time": 13164.45,
+   "seconds": 2.91,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "open the door of big washer 4",
+   "start_frame": 438815,
+   "end_frame": 439156,
+   "start_time": 13164.45,
+   "end_time": 13174.68,
+   "seconds": 10.23,
+   "folder": "steps/004_open_the_door_of_big_washer_4"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "bigwash_door_1MN04",
+   "start": [
+    -1.2392,
+    -1.0486,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0016
+   ],
+   "end": [
+    -0.5521,
+    -0.8588,
+    -0.0,
+    0.0,
+    0.0,
+    0.7088,
+    0.7054
+   ]
+  }
+ ]
+}

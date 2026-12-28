@@ -1,0 +1,117 @@
+{
+ "task": 45,
+ "title": "Two cans are left over: collect them and put them into the pail at the third table",
+ "goal": "two cans in the pail",
+ "start_frame": 271753,
+ "end_frame": 273512,
+ "start_time": 8152.59,
+ "end_time": 8205.36,
+ "frames": 1759,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 271753,
+   "end_frame": 272347,
+   "start_time": 8152.59,
+   "end_time": 8170.41,
+   "seconds": 17.82,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up can from the table",
+   "start_frame": 272347,
+   "end_frame": 272475,
+   "start_time": 8170.41,
+   "end_time": 8174.25,
+   "seconds": 3.84,
+   "folder": "steps/002_pick_up_can_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up can from the table",
+   "start_frame": 272475,
+   "end_frame": 272547,
+   "start_time": 8174.25,
+   "end_time": 8176.41,
+   "seconds": 2.16,
+   "folder": "steps/003_pick_up_can_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 272547,
+   "end_frame": 273218,
+   "start_time": 8176.41,
+   "end_time": 8196.54,
+   "seconds": 20.13,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put can into the pail",
+   "start_frame": 273218,
+   "end_frame": 273327,
+   "start_time": 8196.54,
+   "end_time": 8199.81,
+   "seconds": 3.27,
+   "folder": "steps/005_put_can_into_the_pail"
+  },
+  {
+   "step": 6,
+   "action": "put can into the pail",
+   "start_frame": 273327,
+   "end_frame": 273512,
+   "start_time": 8199.81,
+   "end_time": 8205.36,
+   "seconds": 5.55,
+   "folder": "steps/006_put_can_into_the_pail"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "can_a__3",
+   "start": [
+    4.1932,
+    6.7158,
+    0.966,
+    0.0,
+    0.0,
+    -0.7495,
+    0.662
+   ],
+   "end": [
+    8.2335,
+    5.7485,
+    0.9695,
+    0.1743,
+    0.3305,
+    0.3875,
+    0.8428
+   ]
+  },
+  {
+   "name": "can_b__8",
+   "start": [
+    4.2131,
+    6.5825,
+    0.9662,
+    -0.0063,
+    0.0022,
+    0.7463,
+    -0.6656
+   ],
+   "end": [
+    8.1404,
+    5.7541,
+    0.9938,
+    0.1591,
+    0.4418,
+    -0.2056,
+    -0.8586
+   ]
+  }
+ ]
+}

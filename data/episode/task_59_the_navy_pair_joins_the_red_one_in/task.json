@@ -1,0 +1,264 @@
+{
+ "task": 59,
+ "title": "Order 6: the navy pair joins the red one in the pail at the window",
+ "goal": "two pairs in the pail",
+ "start_frame": 344358,
+ "end_frame": 347858,
+ "start_time": 10330.74,
+ "end_time": 10435.74,
+ "frames": 3500,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 344358,
+   "end_frame": 346618,
+   "start_time": 10330.74,
+   "end_time": 10398.54,
+   "seconds": 67.8,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up navy sock from the table",
+   "start_frame": 346618,
+   "end_frame": 346867,
+   "start_time": 10398.54,
+   "end_time": 10406.01,
+   "seconds": 7.47,
+   "folder": "steps/002_pick_up_navy_sock_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up navy sock from the table",
+   "start_frame": 346867,
+   "end_frame": 347054,
+   "start_time": 10406.01,
+   "end_time": 10411.62,
+   "seconds": 5.61,
+   "folder": "steps/003_pick_up_navy_sock_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 347054,
+   "end_frame": 347655,
+   "start_time": 10411.62,
+   "end_time": 10429.65,
+   "seconds": 18.03,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put navy sock into the pail",
+   "start_frame": 347655,
+   "end_frame": 347751,
+   "start_time": 10429.65,
+   "end_time": 10432.53,
+   "seconds": 2.88,
+   "folder": "steps/005_put_navy_sock_into_the_pail"
+  },
+  {
+   "step": 6,
+   "action": "put navy sock into the pail",
+   "start_frame": 347751,
+   "end_frame": 347858,
+   "start_time": 10432.53,
+   "end_time": 10435.74,
+   "seconds": 3.21,
+   "folder": "steps/006_put_navy_sock_into_the_pail"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_red__61",
+   "start": [
+    7.7063,
+    10.325,
+    0.9368,
+    0.0,
+    0.0017,
+    0.5975,
+    0.8018
+   ],
+   "end": [
+    7.7063,
+    10.3251,
+    0.9369,
+    0.0051,
+    0.0082,
+    0.6008,
+    0.7993
+   ]
+  },
+  {
+   "name": "socks_navy__61",
+   "start": [
+    8.4935,
+    10.2589,
+    0.9336,
+    -0.5262,
+    0.5709,
+    0.4299,
+    -0.4609
+   ],
+   "end": [
+    7.7115,
+    10.2919,
+    0.9869,
+    -0.0384,
+    0.2092,
+    0.9755,
+    -0.056
+   ]
+  },
+  {
+   "name": "socks_red__62",
+   "start": [
+    7.7505,
+    10.3114,
+    0.9514,
+    0.5933,
+    0.2139,
+    0.6306,
+    0.4523
+   ],
+   "end": [
+    7.7507,
+    10.3115,
+    0.9501,
+    0.5844,
+    0.2179,
+    0.6286,
+    0.4647
+   ]
+  },
+  {
+   "name": "socks_navy__62",
+   "start": [
+    8.5701,
+    10.2458,
+    0.9339,
+    -0.3271,
+    -0.2727,
+    -0.6407,
+    -0.6389
+   ],
+   "end": [
+    7.7171,
+    10.3518,
+    0.9984,
+    -0.0086,
+    -0.9502,
+    -0.2536,
+    -0.1807
+   ]
+  },
+  {
+   "name": "socks_charcoal__b1",
+   "start": [
+    7.7299,
+    10.2446,
+    0.9559,
+    -0.0028,
+    0.9771,
+    0.0213,
+    -0.2115
+   ],
+   "end": [
+    7.7306,
+    10.2445,
+    0.9559,
+    0.0079,
+    0.98,
+    -0.0191,
+    -0.1981
+   ]
+  },
+  {
+   "name": "socks_charcoal__b2",
+   "start": [
+    7.6965,
+    10.3963,
+    0.966,
+    0.3397,
+    -0.6884,
+    -0.2904,
+    -0.5713
+   ],
+   "end": [
+    7.6942,
+    10.3961,
+    0.9605,
+    0.2907,
+    -0.7138,
+    -0.2333,
+    -0.5929
+   ]
+  },
+  {
+   "name": "socks_red__c1",
+   "start": [
+    7.6607,
+    10.2661,
+    0.9397,
+    0.2616,
+    0.3571,
+    0.7191,
+    0.5356
+   ],
+   "end": [
+    7.6609,
+    10.2663,
+    0.9397,
+    0.2617,
+    0.3558,
+    0.7183,
+    0.5375
+   ]
+  },
+  {
+   "name": "socks_red__c2",
+   "start": [
+    7.6604,
+    10.3407,
+    0.9546,
+    -0.6289,
+    -0.5734,
+    0.5242,
+    0.0301
+   ],
+   "end": [
+    7.6585,
+    10.3433,
+    0.9534,
+    -0.6212,
+    -0.61,
+    0.4913,
+    0.0257
+   ]
+  },
+  {
+   "name": "pail__1",
+   "start": [
+    7.7003,
+    10.32,
+    0.91,
+    0.0,
+    0.0,
+    0.7073,
+    0.707
+   ],
+   "end": [
+    7.7006,
+    10.3201,
+    0.91,
+    0.0,
+    0.0,
+    0.7065,
+    0.7078
+   ]
+  }
+ ]
+}

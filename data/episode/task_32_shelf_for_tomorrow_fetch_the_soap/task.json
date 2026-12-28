@@ -1,0 +1,198 @@
+{
+ "task": 32,
+ "title": "Shelf for tomorrow: fetch the soap cartons from the customer tables and set them up on end on the wiped far table",
+ "goal": "three cartons on end on the far table",
+ "start_frame": 211020,
+ "end_frame": 217458,
+ "start_time": 6330.6,
+ "end_time": 6523.74,
+ "frames": 6438,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 211020,
+   "end_frame": 211834,
+   "start_time": 6330.6,
+   "end_time": 6355.02,
+   "seconds": 24.42,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up soap carton from the table",
+   "start_frame": 211834,
+   "end_frame": 211936,
+   "start_time": 6355.02,
+   "end_time": 6358.08,
+   "seconds": 3.06,
+   "folder": "steps/002_pick_up_soap_carton_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "walk",
+   "start_frame": 211936,
+   "end_frame": 213179,
+   "start_time": 6358.08,
+   "end_time": 6395.37,
+   "seconds": 37.29,
+   "folder": "steps/003_walk"
+  },
+  {
+   "step": 4,
+   "action": "pick up soap carton from the table",
+   "start_frame": 213179,
+   "end_frame": 213388,
+   "start_time": 6395.37,
+   "end_time": 6401.64,
+   "seconds": 6.27,
+   "folder": "steps/004_pick_up_soap_carton_from_the_table"
+  },
+  {
+   "step": 5,
+   "action": "walk",
+   "start_frame": 213388,
+   "end_frame": 214089,
+   "start_time": 6401.64,
+   "end_time": 6422.67,
+   "seconds": 21.03,
+   "folder": "steps/005_walk"
+  },
+  {
+   "step": 6,
+   "action": "put soap carton on the table",
+   "start_frame": 214089,
+   "end_frame": 214158,
+   "start_time": 6422.67,
+   "end_time": 6424.74,
+   "seconds": 2.07,
+   "folder": "steps/006_put_soap_carton_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "put soap carton on the table",
+   "start_frame": 214158,
+   "end_frame": 214307,
+   "start_time": 6424.74,
+   "end_time": 6429.21,
+   "seconds": 4.47,
+   "folder": "steps/007_put_soap_carton_on_the_table"
+  },
+  {
+   "step": 8,
+   "action": "walk",
+   "start_frame": 214307,
+   "end_frame": 215707,
+   "start_time": 6429.21,
+   "end_time": 6471.21,
+   "seconds": 42.0,
+   "folder": "steps/008_walk"
+  },
+  {
+   "step": 9,
+   "action": "pick up soap carton from the table",
+   "start_frame": 215707,
+   "end_frame": 215800,
+   "start_time": 6471.21,
+   "end_time": 6474.0,
+   "seconds": 2.79,
+   "folder": "steps/009_pick_up_soap_carton_from_the_table"
+  },
+  {
+   "step": 10,
+   "action": "walk",
+   "start_frame": 215800,
+   "end_frame": 217291,
+   "start_time": 6474.0,
+   "end_time": 6518.73,
+   "seconds": 44.73,
+   "folder": "steps/010_walk"
+  },
+  {
+   "step": 11,
+   "action": "put soap carton on the table",
+   "start_frame": 217291,
+   "end_frame": 217417,
+   "start_time": 6518.73,
+   "end_time": 6522.51,
+   "seconds": 3.78,
+   "folder": "steps/011_put_soap_carton_on_the_table"
+  },
+  {
+   "step": 12,
+   "action": "stand the pieces on end",
+   "start_frame": 217417,
+   "end_frame": 217458,
+   "start_time": 6522.51,
+   "end_time": 6523.74,
+   "seconds": 1.23,
+   "folder": "steps/012_stand_the_pieces_on_end"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "soap_carton__1",
+   "start": [
+    9.6108,
+    7.0964,
+    0.9375,
+    -0.0,
+    -0.0,
+    0.9128,
+    0.4083
+   ],
+   "end": [
+    13.6086,
+    6.8591,
+    0.9375,
+    -0.0,
+    -0.0,
+    0.4075,
+    -0.9132
+   ]
+  },
+  {
+   "name": "soap_carton__2",
+   "start": [
+    2.8117,
+    5.2569,
+    0.9375,
+    -0.0,
+    -0.0,
+    0.5123,
+    -0.8588
+   ],
+   "end": [
+    13.6197,
+    6.9667,
+    0.9375,
+    -0.0,
+    -0.0,
+    0.4012,
+    -0.916
+   ]
+  },
+  {
+   "name": "soap_carton__3",
+   "start": [
+    4.1993,
+    5.4002,
+    0.9375,
+    -0.0,
+    0.0,
+    0.9811,
+    -0.1936
+   ],
+   "end": [
+    13.5987,
+    6.7466,
+    0.9375,
+    0.0,
+    0.0,
+    0.404,
+    0.9148
+   ]
+  }
+ ]
+}

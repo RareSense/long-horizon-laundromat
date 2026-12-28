@@ -1,0 +1,417 @@
+{
+ "task": 12,
+ "title": "Clear the breakfast mess off the second corner table: cans to one side, cup and paper away, table wiped",
+ "goal": "three cans in a row, two pieces in the bin, table wiped",
+ "start_frame": 80720,
+ "end_frame": 88558,
+ "start_time": 2421.6,
+ "end_time": 2656.74,
+ "frames": 7838,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 80720,
+   "end_frame": 81773,
+   "start_time": 2421.6,
+   "end_time": 2453.19,
+   "seconds": 31.59,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up cup from the table",
+   "start_frame": 81773,
+   "end_frame": 81869,
+   "start_time": 2453.19,
+   "end_time": 2456.07,
+   "seconds": 2.88,
+   "folder": "steps/002_pick_up_cup_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up piece of rubbish from the table",
+   "start_frame": 81869,
+   "end_frame": 82023,
+   "start_time": 2456.07,
+   "end_time": 2460.69,
+   "seconds": 4.62,
+   "folder": "steps/003_pick_up_piece_of_rubbish_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 82023,
+   "end_frame": 83331,
+   "start_time": 2460.69,
+   "end_time": 2499.93,
+   "seconds": 39.24,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put cup into the small bin",
+   "start_frame": 83331,
+   "end_frame": 83439,
+   "start_time": 2499.93,
+   "end_time": 2503.17,
+   "seconds": 3.24,
+   "folder": "steps/005_put_cup_into_the_small_bin"
+  },
+  {
+   "step": 6,
+   "action": "put piece of rubbish into the small bin",
+   "start_frame": 83439,
+   "end_frame": 83621,
+   "start_time": 2503.17,
+   "end_time": 2508.63,
+   "seconds": 5.46,
+   "folder": "steps/006_put_piece_of_rubbish_into_the_small_bin"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 83621,
+   "end_frame": 84763,
+   "start_time": 2508.63,
+   "end_time": 2542.89,
+   "seconds": 34.26,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up face cloth from the table",
+   "start_frame": 84763,
+   "end_frame": 84931,
+   "start_time": 2542.89,
+   "end_time": 2547.93,
+   "seconds": 5.04,
+   "folder": "steps/008_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 9,
+   "action": "walk",
+   "start_frame": 84931,
+   "end_frame": 85473,
+   "start_time": 2547.93,
+   "end_time": 2564.19,
+   "seconds": 16.26,
+   "folder": "steps/009_walk"
+  },
+  {
+   "step": 10,
+   "action": "line the pieces up in a row",
+   "start_frame": 85473,
+   "end_frame": 85883,
+   "start_time": 2564.19,
+   "end_time": 2576.49,
+   "seconds": 12.3,
+   "folder": "steps/010_line_the_pieces_up_in_a_row"
+  },
+  {
+   "step": 11,
+   "action": "wipe the table",
+   "start_frame": 85883,
+   "end_frame": 86931,
+   "start_time": 2576.49,
+   "end_time": 2607.93,
+   "seconds": 31.44,
+   "folder": "steps/011_wipe_the_table"
+  },
+  {
+   "step": 12,
+   "action": "line the pieces up in a row",
+   "start_frame": 86931,
+   "end_frame": 87474,
+   "start_time": 2607.93,
+   "end_time": 2624.22,
+   "seconds": 16.29,
+   "folder": "steps/012_line_the_pieces_up_in_a_row"
+  },
+  {
+   "step": 13,
+   "action": "walk",
+   "start_frame": 87474,
+   "end_frame": 88027,
+   "start_time": 2624.22,
+   "end_time": 2640.81,
+   "seconds": 16.59,
+   "folder": "steps/013_walk"
+  },
+  {
+   "step": 14,
+   "action": "wipe the table",
+   "start_frame": 88027,
+   "end_frame": 88450,
+   "start_time": 2640.81,
+   "end_time": 2653.5,
+   "seconds": 12.69,
+   "folder": "steps/014_wipe_the_table"
+  },
+  {
+   "step": 15,
+   "action": "put face cloth on the table",
+   "start_frame": 88450,
+   "end_frame": 88558,
+   "start_time": 2653.5,
+   "end_time": 2656.74,
+   "seconds": 3.24,
+   "folder": "steps/015_put_face_cloth_on_the_table"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "litter_0__1",
+   "start": [
+    1.9889,
+    1.9079,
+    0.0252,
+    0.0114,
+    -0.2882,
+    -0.6883,
+    -0.6656
+   ],
+   "end": [
+    1.9724,
+    1.8976,
+    0.025,
+    0.0892,
+    -0.0359,
+    -0.7014,
+    -0.7062
+   ]
+  },
+  {
+   "name": "can_a__1",
+   "start": [
+    1.8574,
+    1.9749,
+    0.0603,
+    0.0002,
+    -0.0069,
+    0.2985,
+    0.9544
+   ],
+   "end": [
+    1.8536,
+    1.9683,
+    0.0609,
+    0.0073,
+    0.0196,
+    0.3036,
+    0.9526
+   ]
+  },
+  {
+   "name": "litter_1__1",
+   "start": [
+    1.9444,
+    1.7974,
+    0.0265,
+    -0.2593,
+    -0.5476,
+    0.3687,
+    -0.7049
+   ],
+   "end": [
+    1.933,
+    1.7866,
+    0.025,
+    -0.3829,
+    -0.4953,
+    0.1953,
+    -0.7549
+   ]
+  },
+  {
+   "name": "litter_2__1",
+   "start": [
+    1.9195,
+    1.9242,
+    0.0258,
+    -0.8134,
+    0.5643,
+    -0.1047,
+    0.0944
+   ],
+   "end": [
+    1.9059,
+    1.9115,
+    0.0258,
+    -0.7745,
+    0.5201,
+    -0.1568,
+    0.3242
+   ]
+  },
+  {
+   "name": "can_b__1",
+   "start": [
+    1.8941,
+    1.8292,
+    0.0303,
+    0.7066,
+    0.1052,
+    -0.3396,
+    0.6118
+   ],
+   "end": [
+    1.8909,
+    1.8236,
+    0.0303,
+    0.7055,
+    0.1119,
+    -0.3338,
+    0.615
+   ]
+  },
+  {
+   "name": "cloth_a__99",
+   "start": [
+    4.19,
+    5.804,
+    0.925,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "end": [
+    4.1934,
+    5.776,
+    0.925,
+    -0.0,
+    -0.0,
+    0.9993,
+    0.0373
+   ]
+  },
+  {
+   "name": "can_a__4",
+   "start": [
+    4.19,
+    6.751,
+    0.966,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0
+   ],
+   "end": [
+    4.1973,
+    6.9823,
+    0.966,
+    0.0,
+    -0.0,
+    0.9939,
+    -0.1104
+   ]
+  },
+  {
+   "name": "can_b__4",
+   "start": [
+    4.19,
+    7.019,
+    0.966,
+    0.0,
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "end": [
+    4.1989,
+    7.0905,
+    0.966,
+    -0.0,
+    -0.0,
+    0.9765,
+    0.2157
+   ]
+  },
+  {
+   "name": "cup__3",
+   "start": [
+    4.19,
+    6.483,
+    0.946,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "end": [
+    2.0384,
+    1.82,
+    0.0272,
+    -0.2505,
+    0.6316,
+    -0.2616,
+    -0.6855
+   ]
+  },
+  {
+   "name": "litter_0__4",
+   "start": [
+    4.19,
+    6.885,
+    0.931,
+    -0.0884,
+    -0.038,
+    0.9954,
+    0.0
+   ],
+   "end": [
+    2.031,
+    1.9914,
+    0.0252,
+    0.23,
+    -0.174,
+    -0.9512,
+    0.1097
+   ]
+  },
+  {
+   "name": "can_a__5",
+   "start": [
+    4.19,
+    6.617,
+    0.966,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0
+   ],
+   "end": [
+    4.1978,
+    6.8834,
+    0.966,
+    0.0,
+    -0.0,
+    0.8616,
+    -0.5075
+   ]
+  },
+  {
+   "name": "trash",
+   "start": [
+    1.957,
+    1.8934,
+    -0.0,
+    0.0,
+    -0.0,
+    0.029,
+    0.9996
+   ],
+   "end": [
+    1.9513,
+    1.888,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0393,
+    0.9992
+   ]
+  }
+ ]
+}

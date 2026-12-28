@@ -1,0 +1,119 @@
+{
+ "task": 24,
+ "title": "Order 5: set the four matched socks on end like soldiers so that the customer sees every colour",
+ "goal": "four socks on end",
+ "start_frame": 171424,
+ "end_frame": 173428,
+ "start_time": 5142.72,
+ "end_time": 5202.84,
+ "frames": 2004,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 171424,
+   "end_frame": 172332,
+   "start_time": 5142.72,
+   "end_time": 5169.96,
+   "seconds": 27.24,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "stand the pieces on end",
+   "start_frame": 172332,
+   "end_frame": 173428,
+   "start_time": 5169.96,
+   "end_time": 5202.84,
+   "seconds": 32.88,
+   "folder": "steps/002_stand_the_pieces_on_end"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_mint__51",
+   "start": [
+    -1.2221,
+    6.7615,
+    0.9322,
+    0.0078,
+    -0.0376,
+    0.9982,
+    0.0466
+   ],
+   "end": [
+    -1.1564,
+    6.5681,
+    0.954,
+    -0.2798,
+    0.635,
+    0.3278,
+    0.6411
+   ]
+  },
+  {
+   "name": "socks_navy__51",
+   "start": [
+    -1.2234,
+    6.9279,
+    0.9322,
+    0.0096,
+    -0.038,
+    0.999,
+    0.0215
+   ],
+   "end": [
+    -1.2762,
+    6.9324,
+    0.9537,
+    -0.3751,
+    0.5553,
+    0.438,
+    0.5993
+   ]
+  },
+  {
+   "name": "socks_mint__52",
+   "start": [
+    -1.2318,
+    6.6752,
+    0.9322,
+    0.0374,
+    0.0088,
+    0.0202,
+    -0.9991
+   ],
+   "end": [
+    -1.1589,
+    6.8534,
+    0.9537,
+    0.5719,
+    -0.3728,
+    0.584,
+    0.4393
+   ]
+  },
+  {
+   "name": "socks_navy__52",
+   "start": [
+    -1.2246,
+    7.0205,
+    0.9322,
+    0.0095,
+    -0.038,
+    0.999,
+    0.023
+   ],
+   "end": [
+    -1.1955,
+    6.9273,
+    0.9537,
+    0.2556,
+    -0.5971,
+    -0.3388,
+    -0.6807
+   ]
+  }
+ ]
+}

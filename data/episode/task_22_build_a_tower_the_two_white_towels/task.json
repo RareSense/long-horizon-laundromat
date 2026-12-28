@@ -1,0 +1,229 @@
+{
+ "task": 22,
+ "title": "Order 12 at the way out: build a tower: the two white towels below, the mint socks side by side on top",
+ "goal": "tower of four: two towels, two socks on top",
+ "start_frame": 157611,
+ "end_frame": 161245,
+ "start_time": 4728.33,
+ "end_time": 4837.35,
+ "frames": 3634,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 157611,
+   "end_frame": 157642,
+   "start_time": 4728.33,
+   "end_time": 4729.26,
+   "seconds": 0.93,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up white towel from the table",
+   "start_frame": 157642,
+   "end_frame": 157789,
+   "start_time": 4729.26,
+   "end_time": 4733.67,
+   "seconds": 4.41,
+   "folder": "steps/002_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up white towel from the table",
+   "start_frame": 157789,
+   "end_frame": 157910,
+   "start_time": 4733.67,
+   "end_time": 4737.3,
+   "seconds": 3.63,
+   "folder": "steps/003_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 157910,
+   "end_frame": 158665,
+   "start_time": 4737.3,
+   "end_time": 4759.95,
+   "seconds": 22.65,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put white towel on the table",
+   "start_frame": 158665,
+   "end_frame": 158784,
+   "start_time": 4759.95,
+   "end_time": 4763.52,
+   "seconds": 3.57,
+   "folder": "steps/005_put_white_towel_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put white towel on the table",
+   "start_frame": 158784,
+   "end_frame": 158885,
+   "start_time": 4763.52,
+   "end_time": 4766.55,
+   "seconds": 3.03,
+   "folder": "steps/006_put_white_towel_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 158885,
+   "end_frame": 159549,
+   "start_time": 4766.55,
+   "end_time": 4786.47,
+   "seconds": 19.92,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up mint sock from the table",
+   "start_frame": 159549,
+   "end_frame": 159653,
+   "start_time": 4786.47,
+   "end_time": 4789.59,
+   "seconds": 3.12,
+   "folder": "steps/008_pick_up_mint_sock_from_the_table"
+  },
+  {
+   "step": 9,
+   "action": "pick up mint sock from the table",
+   "start_frame": 159653,
+   "end_frame": 159794,
+   "start_time": 4789.59,
+   "end_time": 4793.82,
+   "seconds": 4.23,
+   "folder": "steps/009_pick_up_mint_sock_from_the_table"
+  },
+  {
+   "step": 10,
+   "action": "walk",
+   "start_frame": 159794,
+   "end_frame": 160594,
+   "start_time": 4793.82,
+   "end_time": 4817.82,
+   "seconds": 24.0,
+   "folder": "steps/010_walk"
+  },
+  {
+   "step": 11,
+   "action": "put mint sock on the table",
+   "start_frame": 160594,
+   "end_frame": 160682,
+   "start_time": 4817.82,
+   "end_time": 4820.46,
+   "seconds": 2.64,
+   "folder": "steps/011_put_mint_sock_on_the_table"
+  },
+  {
+   "step": 12,
+   "action": "put mint sock on the table",
+   "start_frame": 160682,
+   "end_frame": 160751,
+   "start_time": 4820.46,
+   "end_time": 4822.53,
+   "seconds": 2.07,
+   "folder": "steps/012_put_mint_sock_on_the_table"
+  },
+  {
+   "step": 13,
+   "action": "build a tower",
+   "start_frame": 160751,
+   "end_frame": 161245,
+   "start_time": 4822.53,
+   "end_time": 4837.35,
+   "seconds": 14.82,
+   "folder": "steps/013_build_a_tower"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_mint__61",
+   "start": [
+    -6.0744,
+    -15.2615,
+    0.9322,
+    -0.0332,
+    0.0194,
+    -0.7022,
+    0.7109
+   ],
+   "end": [
+    -8.4809,
+    -15.3198,
+    0.9755,
+    0.0121,
+    -0.0222,
+    -0.0866,
+    0.9959
+   ]
+  },
+  {
+   "name": "socks_mint__62",
+   "start": [
+    -5.877,
+    -15.2672,
+    0.9322,
+    -0.0326,
+    0.0203,
+    -0.7223,
+    0.6905
+   ],
+   "end": [
+    -8.4763,
+    -15.2376,
+    0.9757,
+    -0.0569,
+    0.0158,
+    -0.9979,
+    0.0266
+   ]
+  },
+  {
+   "name": "towel_white__83",
+   "start": [
+    -6.1835,
+    -15.2617,
+    0.9328,
+    -0.0,
+    0.0,
+    0.7251,
+    -0.6886
+   ],
+   "end": [
+    -8.5233,
+    -15.2747,
+    0.9328,
+    -0.0001,
+    0.0001,
+    0.7184,
+    -0.6956
+   ]
+  },
+  {
+   "name": "towel_white__c1",
+   "start": [
+    -5.9801,
+    -15.2647,
+    0.9328,
+    0.0,
+    -0.0,
+    -0.7181,
+    0.6959
+   ],
+   "end": [
+    -8.4281,
+    -15.2812,
+    0.9328,
+    -0.0,
+    0.0,
+    -0.7321,
+    0.6812
+   ]
+  }
+ ]
+}

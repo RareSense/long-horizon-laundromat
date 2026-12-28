@@ -1,0 +1,300 @@
+{
+ "task": 21,
+ "title": "Order 12: the student has to catch the train: bring all five pieces from the second long table to the one at the exit of the hall and line them up by kind",
+ "goal": "two towels, cloth, two socks in one row on the table at the exit",
+ "start_frame": 149236,
+ "end_frame": 157611,
+ "start_time": 4477.08,
+ "end_time": 4728.33,
+ "frames": 8375,
+ "complete": true,
+ "steps": [
+  {
+   "step": 1,
+   "action": "walk",
+   "start_frame": 149236,
+   "end_frame": 149273,
+   "start_time": 4477.08,
+   "end_time": 4478.19,
+   "seconds": 1.11,
+   "folder": "steps/001_walk"
+  },
+  {
+   "step": 2,
+   "action": "pick up white towel from the table",
+   "start_frame": 149273,
+   "end_frame": 149349,
+   "start_time": 4478.19,
+   "end_time": 4480.47,
+   "seconds": 2.28,
+   "folder": "steps/002_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 3,
+   "action": "pick up white towel from the table",
+   "start_frame": 149349,
+   "end_frame": 149645,
+   "start_time": 4480.47,
+   "end_time": 4489.35,
+   "seconds": 8.88,
+   "folder": "steps/003_pick_up_white_towel_from_the_table"
+  },
+  {
+   "step": 4,
+   "action": "walk",
+   "start_frame": 149645,
+   "end_frame": 150769,
+   "start_time": 4489.35,
+   "end_time": 4523.07,
+   "seconds": 33.72,
+   "folder": "steps/004_walk"
+  },
+  {
+   "step": 5,
+   "action": "put white towel on the table",
+   "start_frame": 150769,
+   "end_frame": 150890,
+   "start_time": 4523.07,
+   "end_time": 4526.7,
+   "seconds": 3.63,
+   "folder": "steps/005_put_white_towel_on_the_table"
+  },
+  {
+   "step": 6,
+   "action": "put white towel on the table",
+   "start_frame": 150890,
+   "end_frame": 151023,
+   "start_time": 4526.7,
+   "end_time": 4530.69,
+   "seconds": 3.99,
+   "folder": "steps/006_put_white_towel_on_the_table"
+  },
+  {
+   "step": 7,
+   "action": "walk",
+   "start_frame": 151023,
+   "end_frame": 151982,
+   "start_time": 4530.69,
+   "end_time": 4559.46,
+   "seconds": 28.77,
+   "folder": "steps/007_walk"
+  },
+  {
+   "step": 8,
+   "action": "pick up face cloth from the table",
+   "start_frame": 151982,
+   "end_frame": 152188,
+   "start_time": 4559.46,
+   "end_time": 4565.64,
+   "seconds": 6.18,
+   "folder": "steps/008_pick_up_face_cloth_from_the_table"
+  },
+  {
+   "step": 9,
+   "action": "walk",
+   "start_frame": 152188,
+   "end_frame": 152741,
+   "start_time": 4565.64,
+   "end_time": 4582.23,
+   "seconds": 16.59,
+   "folder": "steps/009_walk"
+  },
+  {
+   "step": 10,
+   "action": "pick up mint sock from the table",
+   "start_frame": 152741,
+   "end_frame": 153011,
+   "start_time": 4582.23,
+   "end_time": 4590.33,
+   "seconds": 8.1,
+   "folder": "steps/010_pick_up_mint_sock_from_the_table"
+  },
+  {
+   "step": 11,
+   "action": "walk",
+   "start_frame": 153011,
+   "end_frame": 154065,
+   "start_time": 4590.33,
+   "end_time": 4621.95,
+   "seconds": 31.62,
+   "folder": "steps/011_walk"
+  },
+  {
+   "step": 12,
+   "action": "put face cloth on the table",
+   "start_frame": 154065,
+   "end_frame": 154156,
+   "start_time": 4621.95,
+   "end_time": 4624.68,
+   "seconds": 2.73,
+   "folder": "steps/012_put_face_cloth_on_the_table"
+  },
+  {
+   "step": 13,
+   "action": "put mint sock on the table",
+   "start_frame": 154156,
+   "end_frame": 154333,
+   "start_time": 4624.68,
+   "end_time": 4629.99,
+   "seconds": 5.31,
+   "folder": "steps/013_put_mint_sock_on_the_table"
+  },
+  {
+   "step": 14,
+   "action": "walk",
+   "start_frame": 154333,
+   "end_frame": 155237,
+   "start_time": 4629.99,
+   "end_time": 4657.11,
+   "seconds": 27.12,
+   "folder": "steps/014_walk"
+  },
+  {
+   "step": 15,
+   "action": "pick up mint sock from the table",
+   "start_frame": 155237,
+   "end_frame": 155386,
+   "start_time": 4657.11,
+   "end_time": 4661.58,
+   "seconds": 4.47,
+   "folder": "steps/015_pick_up_mint_sock_from_the_table"
+  },
+  {
+   "step": 16,
+   "action": "walk",
+   "start_frame": 155386,
+   "end_frame": 156680,
+   "start_time": 4661.58,
+   "end_time": 4700.4,
+   "seconds": 38.82,
+   "folder": "steps/016_walk"
+  },
+  {
+   "step": 17,
+   "action": "put mint sock on the table",
+   "start_frame": 156680,
+   "end_frame": 156804,
+   "start_time": 4700.4,
+   "end_time": 4704.12,
+   "seconds": 3.72,
+   "folder": "steps/017_put_mint_sock_on_the_table"
+  },
+  {
+   "step": 18,
+   "action": "line the pieces up in a row",
+   "start_frame": 156804,
+   "end_frame": 157611,
+   "start_time": 4704.12,
+   "end_time": 4728.33,
+   "seconds": 24.21,
+   "folder": "steps/018_line_the_pieces_up_in_a_row"
+  }
+ ],
+ "moved_objects": [
+  {
+   "name": "socks_mint__61",
+   "start": [
+    -12.646,
+    -15.28,
+    0.9322,
+    -0.0331,
+    0.0196,
+    -0.7066,
+    0.7066
+   ],
+   "end": [
+    -6.0744,
+    -15.2615,
+    0.9322,
+    -0.0332,
+    0.0194,
+    -0.7022,
+    0.7109
+   ]
+  },
+  {
+   "name": "socks_mint__62",
+   "start": [
+    -12.512,
+    -15.28,
+    0.9322,
+    -0.0331,
+    0.0196,
+    -0.7066,
+    0.7066
+   ],
+   "end": [
+    -5.877,
+    -15.2672,
+    0.9322,
+    -0.0326,
+    0.0203,
+    -0.7223,
+    0.6905
+   ]
+  },
+  {
+   "name": "towel_white__83",
+   "start": [
+    -13.3618,
+    -15.3032,
+    0.9328,
+    -0.0,
+    0.0,
+    0.751,
+    -0.6603
+   ],
+   "end": [
+    -6.1835,
+    -15.2617,
+    0.9328,
+    -0.0,
+    0.0,
+    0.7251,
+    -0.6886
+   ]
+  },
+  {
+   "name": "towel_white__c1",
+   "start": [
+    -13.2706,
+    -15.2704,
+    0.9328,
+    0.0,
+    -0.0,
+    -0.6927,
+    0.7212
+   ],
+   "end": [
+    -5.9801,
+    -15.2647,
+    0.9328,
+    0.0,
+    -0.0,
+    -0.7181,
+    0.6959
+   ]
+  },
+  {
+   "name": "cloth_d__c1",
+   "start": [
+    -13.4288,
+    -15.3348,
+    0.925,
+    -0.0,
+    -0.0,
+    0.6923,
+    -0.7216
+   ],
+   "end": [
+    -5.7702,
+    -15.2694,
+    0.925,
+    -0.0,
+    -0.0,
+    0.7327,
+    -0.6806
+   ]
+  }
+ ]
+}
