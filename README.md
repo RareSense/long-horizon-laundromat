@@ -41,35 +41,64 @@ Four synchronised cameras, frame for frame the same timeline.
 
 
 
-## Recorded motion
+![The four cameras](look/four_cameras.jpg)
 
-The whole episode as numbers, frame for frame the same as the films: 610,497 frames, one file per task.
-Download: [motion_data.zip](https://github.com/RareSense/long-horizon-laundromat/releases/download/v1.0/motion_data.zip) (0.7 GB).
-`task_00` is the sorting work at the table, `task_01` to `task_93` are the tasks below, `task_94` is the task under way when the films end.
+## Folder map
+
+```
+README.md              this file
+data/episode/          the recorded episode
+  layout.npz           names of all joints and objects, object poses at the start
+  task_NN_*/           one folder per task, in order
+    task.json          the task in words, its goal, its frames, its steps, which objects moved from where to where
+    states/            full simulation state of every frame, 33.33 Hz (chunk_*.npz, 1000 frames each)
+    steps/NNN_*/       one folder per step ("pick up can from the floor", "walk", ...)
+      meta.json        the step in words, first and last frame
+      state.npz        state of the robot and all objects at the end of the step
+      look_head.jpg, look_room.jpg   head camera and corner camera at that moment
+dataset/laundromat_g1_dex1/   the episode as training data (LeRobot v2.1) with four camera videos per task
+docs/                  task list (tasks.csv, task_timeline.json)
+look/                  stills
+timelapse/             the timelapse
+```
+
+`task_00` is the sorting work at the first table, `task_01` to `task_93` are the tasks below, `task_94` is the task under
+way when the films end.
+
+## Recorded states
+
+610,497 frames, frame for frame the same timeline as the films, 0.03 s per frame.
 
 ```python
 import numpy as np
-z = np.load("motion/task_05.npz")
-print(z["task"], z["joint_position"].shape)   # frames x 33 joints
+z = np.load("data/episode/task_06_wipe_the_free_window_tables/states/chunk_00000_f0044147.npz")
+print(z["joint_position"].shape)   # frames x 33 joints
 ```
 
 | array | shape | content |
 |---|---|---|
-| `frame`, `time` | T | frame number in the films, seconds (0.03 s per frame) |
+| `frame`, `time` | T | frame number in the films, seconds |
 | `root_pose` | T x 7 | pelvis position (m) and quaternion x, y, z, w |
 | `root_velocity` | T x 6 | pelvis linear (m/s) and angular (rad/s) velocity |
-| `joint_position`, `joint_velocity`, `joint_torque` | T x 33 | all joints including the gripper fingers, order in `joint_names` |
-| `arm_command` | T x 14 | position command of the arm joints (rad), order in `arm_joint_names` |
-| `table_objects` | T x 19 x 13 | things at the first table: pose (7), linear and angular velocity (6), order in `table_object_names` |
-| `store_objects_start` | 414 x 7 | pose of every other movable thing and machine door at the start of the task, order in `store_object_names` |
-| `moving_objects` | T x M x 13 | those that move during the task: pose (7), velocities (6) |
-| `moving_object_index` | M | their rows in `store_object_names` |
-| `task` | | the task in words |
+| `joint_position`, `joint_velocity`, `joint_torque` | T x 33 | all joints including the gripper fingers, order in `layout.npz` |
+| `arm_command` | T x 14 | position command of the arm joints (rad) |
+| `table_objects` | T x 19 x 13 | things at the first table: pose (7), linear and angular velocity (6) |
+| `moving_objects` | T x M x 13 | the other things and machine doors that move during the task: pose (7), velocities (6) |
+| `moving_object_index` | M | their rows in `store_object_names` of `layout.npz` |
 
 Gripper finger joints are in metres and newtons, all other joints in radians and newton metres.
-Contact forces are not part of the data.
+All states in one download: [motion_data.zip](https://github.com/RareSense/long-horizon-laundromat/releases/download/v1.0/motion_data.zip) (0.7 GB).
 
-![The four cameras](look/four_cameras.jpg)
+## Training data
+
+`dataset/laundromat_g1_dex1/` is the episode in **LeRobot v2.1** format: **94 episodes**, one per task, **608,138 frames
+at 33.33 fps (5.07 h)**, each with its task in words. Concatenated in order they are the continuous recording.
+
+- `observation.state` (40): pelvis position + quaternion w, x, y, z and the 33 joint positions.
+- `observation.velocity` (39), `observation.effort` (33): pelvis and joint velocities, joint torques.
+- `action` (33): the next frame's joint positions. `action.arm_command` (14): the recorded position command of the arm joints.
+- `step_index`: the step inside the task; its words are in `meta/steps.jsonl`.
+- Videos per episode: `head`, `left_hand`, `right_hand` 640x480 and `room` 854x480, exactly as many frames as rows.
 
 ## Tasks
 

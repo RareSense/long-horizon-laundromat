@@ -1,0 +1,746 @@
+[
+ {
+  "n": 1,
+  "task": "Pick the rubbish off the floor of the work aisle and throw it into the small bin",
+  "start_frame": 17693,
+  "end_frame": 25158,
+  "start": "0:08:50",
+  "end": "0:12:34"
+ },
+ {
+  "n": 2,
+  "task": "Order 2: gather the damp towels and socks from the window tables into the laundry basket",
+  "start_frame": 25158,
+  "end_frame": 32342,
+  "start": "0:12:34",
+  "end": "0:16:10"
+ },
+ {
+  "n": 3,
+  "task": "Big washer 4 has stood shut since yesterday: open it, see that the drum is empty, shut it and let it rinse",
+  "start_frame": 32342,
+  "end_frame": 34625,
+  "start": "0:16:10",
+  "end": "0:17:18"
+ },
+ {
+  "n": 4,
+  "task": "Collect the socks lost on the floor between the tables and bring them to the lost property table",
+  "start_frame": 34625,
+  "end_frame": 40351,
+  "start": "0:17:18",
+  "end": "0:20:10"
+ },
+ {
+  "n": 5,
+  "task": "Set the drinks out for the waiting customers: cups and can from the end of the middle window table to its front end, in a row",
+  "start_frame": 40351,
+  "end_frame": 44147,
+  "start": "0:20:10",
+  "end": "0:22:04"
+ },
+ {
+  "n": 6,
+  "task": "Wipe the free window tables",
+  "start_frame": 44147,
+  "end_frame": 48360,
+  "start": "0:22:04",
+  "end": "0:24:10"
+ },
+ {
+  "n": 7,
+  "task": "Clean up around the big bin: floor of the front hall and the west table",
+  "start_frame": 48360,
+  "end_frame": 56003,
+  "start": "0:24:10",
+  "end": "0:28:00"
+ },
+ {
+  "n": 8,
+  "task": "Order 6: take a dry heap apart: the navy socks on end and the towels in line at the next place, the red pair stays matched where the heap was",
+  "start_frame": 56003,
+  "end_frame": 62875,
+  "start": "0:28:00",
+  "end": "0:31:26"
+ },
+ {
+  "n": 9,
+  "task": "Order 5: take the drop-off heap apart: face cloths to the end of the table, the four towels built into one tower, the socks matched",
+  "start_frame": 62875,
+  "end_frame": 68552,
+  "start": "0:31:26",
+  "end": "0:34:16"
+ },
+ {
+  "n": 10,
+  "task": "Hand out soap samples: one carton on each of three customer tables",
+  "start_frame": 68552,
+  "end_frame": 75598,
+  "start": "0:34:16",
+  "end": "0:37:47"
+ },
+ {
+  "n": 11,
+  "task": "Two single socks on the far table: look for their partners on the corner tables and lay them together",
+  "start_frame": 75598,
+  "end_frame": 80720,
+  "start": "0:37:47",
+  "end": "0:40:21"
+ },
+ {
+  "n": 12,
+  "task": "Clear the breakfast mess off the second corner table: cans to one side, cup and paper away, table wiped",
+  "start_frame": 80720,
+  "end_frame": 88558,
+  "start": "0:40:21",
+  "end": "0:44:16"
+ },
+ {
+  "n": 13,
+  "task": "Second aisle: gather the rubbish of floor and third table in the pail, carry the pail to the big bin, tip it out and bring it back",
+  "start_frame": 88558,
+  "end_frame": 98367,
+  "start": "0:44:16",
+  "end": "0:49:11"
+ },
+ {
+  "n": 14,
+  "task": "Deposit cans: fetch the cans from the third table and the floor of the second aisle to the others and close them up to one row of six",
+  "start_frame": 98367,
+  "end_frame": 103069,
+  "start": "0:49:11",
+  "end": "0:51:32"
+ },
+ {
+  "n": 15,
+  "task": "Order 7: bring the customer's scattered laundry together, build a tower of four towels, lay the cloths before it, pack the socks pair by pair into the pail",
+  "start_frame": 103069,
+  "end_frame": 113678,
+  "start": "0:51:32",
+  "end": "0:56:50"
+ },
+ {
+  "n": 16,
+  "task": "Order 10: the sock customer: match six socks of three colours on the first long table and set one of each pair on end to show the colours",
+  "start_frame": 113678,
+  "end_frame": 117044,
+  "start": "0:56:50",
+  "end": "0:58:31"
+ },
+ {
+  "n": 17,
+  "task": "Order 8: receive a heap at the third table: wipe the place beside it, part the light pieces from the dark ones and lay both in rows",
+  "start_frame": 117044,
+  "end_frame": 126143,
+  "start": "0:58:31",
+  "end": "1:03:04"
+ },
+ {
+  "n": 18,
+  "task": "South hall: clear the floor and the first long table of cans, cups and paper",
+  "start_frame": 126143,
+  "end_frame": 135486,
+  "start": "1:03:04",
+  "end": "1:07:44"
+ },
+ {
+  "n": 19,
+  "task": "South hall: wipe the long table and put the three soap bottles back in line",
+  "start_frame": 135486,
+  "end_frame": 140226,
+  "start": "1:07:44",
+  "end": "1:10:06"
+ },
+ {
+  "n": 20,
+  "task": "Orders 11 and 12 got mixed up: carry the sand towel over to order 11, take the white one there and bring it back to order 12",
+  "start_frame": 140226,
+  "end_frame": 149236,
+  "start": "1:10:06",
+  "end": "1:14:37"
+ },
+ {
+  "n": 21,
+  "task": "Order 12: the student has to catch the train: bring all five pieces from the second long table to the one at the exit of the hall and line them up by kind",
+  "start_frame": 149236,
+  "end_frame": 157611,
+  "start": "1:14:37",
+  "end": "1:18:48"
+ },
+ {
+  "n": 22,
+  "task": "Order 12 at the way out: build a tower: the two white towels below, the mint socks side by side on top",
+  "start_frame": 157611,
+  "end_frame": 161245,
+  "start": "1:18:48",
+  "end": "1:20:37"
+ },
+ {
+  "n": 23,
+  "task": "Before the evening guests: paper and cup from the third table, then the two papers by the entrance into the big bin",
+  "start_frame": 161245,
+  "end_frame": 171424,
+  "start": "1:20:37",
+  "end": "1:25:42"
+ },
+ {
+  "n": 24,
+  "task": "Order 5: set the four matched socks on end like soldiers so that the customer sees every colour",
+  "start_frame": 171424,
+  "end_frame": 173428,
+  "start": "1:25:42",
+  "end": "1:26:42"
+ },
+ {
+  "n": 25,
+  "task": "The laundry in dryers 2 and 3 is hot: open both doors and let them air",
+  "start_frame": 173428,
+  "end_frame": 175308,
+  "start": "1:26:42",
+  "end": "1:27:39"
+ },
+ {
+  "n": 26,
+  "task": "Lost property: match six socks by colour, one of each pair in each hand, and pack them pair by pair into the pail on the west table",
+  "start_frame": 175308,
+  "end_frame": 180254,
+  "start": "1:27:39",
+  "end": "1:30:07"
+ },
+ {
+  "n": 27,
+  "task": "Clear the drinks away into the trolley and park it at the end of the window for the night",
+  "start_frame": 180254,
+  "end_frame": 187511,
+  "start": "1:30:07",
+  "end": "1:33:45"
+ },
+ {
+  "n": 28,
+  "task": "Make the far table free for a big family wash: the single socks to the front table, then wipe it",
+  "start_frame": 187511,
+  "end_frame": 200276,
+  "start": "1:33:45",
+  "end": "1:40:08"
+ },
+ {
+  "n": 29,
+  "task": "Order 7: take the top layer off the tower and set the two towels on end beside it",
+  "start_frame": 200276,
+  "end_frame": 204825,
+  "start": "1:40:08",
+  "end": "1:42:24"
+ },
+ {
+  "n": 30,
+  "task": "Warm up dryer 5 for the evening guests: look inside, shut it, start it",
+  "start_frame": 204825,
+  "end_frame": 208624,
+  "start": "1:42:24",
+  "end": "1:44:18"
+ },
+ {
+  "n": 31,
+  "task": "Order 6: the red pair is paid: pack it into the pail at the window",
+  "start_frame": 208624,
+  "end_frame": 211020,
+  "start": "1:44:18",
+  "end": "1:45:30"
+ },
+ {
+  "n": 32,
+  "task": "Shelf for tomorrow: fetch the soap cartons from the customer tables and set them up on end on the wiped far table",
+  "start_frame": 211020,
+  "end_frame": 217458,
+  "start": "1:45:30",
+  "end": "1:48:43"
+ },
+ {
+  "n": 33,
+  "task": "Order 3: bring the four face cloths from two window tables together on the first window table",
+  "start_frame": 217458,
+  "end_frame": 222203,
+  "start": "1:48:43",
+  "end": "1:51:06"
+ },
+ {
+  "n": 34,
+  "task": "Lay a face cloth ready at each of two places of the south hall",
+  "start_frame": 222203,
+  "end_frame": 228568,
+  "start": "1:51:06",
+  "end": "1:54:17"
+ },
+ {
+  "n": 35,
+  "task": "South hall: move the three soap bottles to the third long table for the big order",
+  "start_frame": 228568,
+  "end_frame": 231893,
+  "start": "1:54:17",
+  "end": "1:55:56"
+ },
+ {
+  "n": 36,
+  "task": "Order 10: the mint pair goes into the pail of matched socks on the second long table",
+  "start_frame": 231893,
+  "end_frame": 235575,
+  "start": "1:55:56",
+  "end": "1:57:47"
+ },
+ {
+  "n": 37,
+  "task": "Order 10: the navy pair waits at the way out: carry it to the last long table and set both on end",
+  "start_frame": 235575,
+  "end_frame": 239458,
+  "start": "1:57:47",
+  "end": "1:59:43"
+ },
+ {
+  "n": 38,
+  "task": "Lost property goes on show: carry the pail with the found socks from the front table to the window",
+  "start_frame": 239458,
+  "end_frame": 243317,
+  "start": "1:59:43",
+  "end": "2:01:39"
+ },
+ {
+  "n": 39,
+  "task": "Deposit cans go back: pack four cans into the empty pail and set it at the window for the driver",
+  "start_frame": 243317,
+  "end_frame": 248151,
+  "start": "2:01:39",
+  "end": "2:04:04"
+ },
+ {
+  "n": 40,
+  "task": "Order 12 is taken apart again: the mint socks off the tower into the pail, both white towels on end",
+  "start_frame": 248151,
+  "end_frame": 254239,
+  "start": "2:04:04",
+  "end": "2:07:07"
+ },
+ {
+  "n": 41,
+  "task": "Nobody missed the navy socks from the sorting table: they go into the lost property pail at the window",
+  "start_frame": 254239,
+  "end_frame": 258143,
+  "start": "2:07:07",
+  "end": "2:09:04"
+ },
+ {
+  "n": 42,
+  "task": "The found pairs go to the window: the red and the charcoal pair, one sock of each on end so that they are seen",
+  "start_frame": 258143,
+  "end_frame": 265318,
+  "start": "2:09:04",
+  "end": "2:12:39"
+ },
+ {
+  "n": 43,
+  "task": "The driver does not come: tip the cans into the big bin and put the empty pail back at the window",
+  "start_frame": 265318,
+  "end_frame": 269817,
+  "start": "2:12:39",
+  "end": "2:14:54"
+ },
+ {
+  "n": 44,
+  "task": "The second pail is needed at the third table: carry the empty pail over from the corner table",
+  "start_frame": 269817,
+  "end_frame": 271753,
+  "start": "2:14:54",
+  "end": "2:15:52"
+ },
+ {
+  "n": 45,
+  "task": "Two cans are left over: collect them and put them into the pail at the third table",
+  "start_frame": 271753,
+  "end_frame": 273512,
+  "start": "2:15:52",
+  "end": "2:16:45"
+ },
+ {
+  "n": 46,
+  "task": "Order 3 is asked for: carry the four face cloths two by two from the window to the front table",
+  "start_frame": 273512,
+  "end_frame": 280021,
+  "start": "2:16:45",
+  "end": "2:20:00"
+ },
+ {
+  "n": 47,
+  "task": "Closing time at the window: the found socks go colour by colour into the window pail",
+  "start_frame": 280021,
+  "end_frame": 284666,
+  "start": "2:20:00",
+  "end": "2:22:19"
+ },
+ {
+  "n": 48,
+  "task": "Soap for the early customers: carry two bottles to the very first long table",
+  "start_frame": 284666,
+  "end_frame": 288962,
+  "start": "2:22:19",
+  "end": "2:24:28"
+ },
+ {
+  "n": 49,
+  "task": "South hall: the pail with the sorted socks goes to another long table, where the customers pass",
+  "start_frame": 288962,
+  "end_frame": 292778,
+  "start": "2:24:28",
+  "end": "2:26:23"
+ },
+ {
+  "n": 50,
+  "task": "Order 12 is fetched from the main hall: carry the two white towels to the far table and set them on end there",
+  "start_frame": 292778,
+  "end_frame": 297676,
+  "start": "2:26:23",
+  "end": "2:28:50"
+ },
+ {
+  "n": 51,
+  "task": "Order 8: carry the light half to the last window table and build a tower: two towels below, the mint sock on top",
+  "start_frame": 297676,
+  "end_frame": 302977,
+  "start": "2:28:50",
+  "end": "2:31:29"
+ },
+ {
+  "n": 52,
+  "task": "Dryers 2 and 3 have aired long enough: shut both doors and warm them up for the evening",
+  "start_frame": 302977,
+  "end_frame": 306436,
+  "start": "2:31:29",
+  "end": "2:33:13"
+ },
+ {
+  "n": 53,
+  "task": "Order 10: the last pair, navy, goes from the way out into the pail of matched socks",
+  "start_frame": 306436,
+  "end_frame": 310158,
+  "start": "2:33:13",
+  "end": "2:35:04"
+ },
+ {
+  "n": 54,
+  "task": "Order 6 is collected at the window: bring both towels and the navy socks over and set the towels on end",
+  "start_frame": 310158,
+  "end_frame": 317511,
+  "start": "2:35:04",
+  "end": "2:38:45"
+ },
+ {
+  "n": 55,
+  "task": "Order 8 goes with the trolley: lay the two light towels in it and push it along the window to the door",
+  "start_frame": 317511,
+  "end_frame": 320842,
+  "start": "2:38:45",
+  "end": "2:40:25"
+ },
+ {
+  "n": 56,
+  "task": "Order 6: it takes too much room: towels on end on the next window table, navy socks side by side as a pair",
+  "start_frame": 320842,
+  "end_frame": 323874,
+  "start": "2:40:25",
+  "end": "2:41:56"
+ },
+ {
+  "n": 57,
+  "task": "Order 6 is collected at the front: carry its two towels over from the window and set them on end",
+  "start_frame": 323874,
+  "end_frame": 326913,
+  "start": "2:41:56",
+  "end": "2:43:27"
+ },
+ {
+  "n": 58,
+  "task": "Single socks: wash the ones from the front table together with the mint one in big washer 6",
+  "start_frame": 326913,
+  "end_frame": 344358,
+  "start": "2:43:27",
+  "end": "2:52:10"
+ },
+ {
+  "n": 59,
+  "task": "Order 6: the navy pair joins the red one in the pail at the window",
+  "start_frame": 344358,
+  "end_frame": 347858,
+  "start": "2:52:10",
+  "end": "2:53:55"
+ },
+ {
+  "n": 60,
+  "task": "Collect four soap bottles left on the tables and set them up in a row in the middle of the sorting table",
+  "start_frame": 347858,
+  "end_frame": 352238,
+  "start": "2:53:55",
+  "end": "2:56:07"
+ },
+ {
+  "n": 61,
+  "task": "Night wash: gather the four used cleaning cloths from the tables all over the shop and wash them in big washer 2",
+  "start_frame": 352238,
+  "end_frame": 364264,
+  "start": "2:56:07",
+  "end": "3:02:07"
+ },
+ {
+  "n": 62,
+  "task": "Order 7 leaves the south hall: carry the four towels to the last window table and build a tower of three, the fourth stays beside it",
+  "start_frame": 364264,
+  "end_frame": 380763,
+  "start": "3:02:07",
+  "end": "3:10:22"
+ },
+ {
+  "n": 63,
+  "task": "Order 8: the rinse of big washer 4 is over, the dark half goes in",
+  "start_frame": 380763,
+  "end_frame": 393522,
+  "start": "3:10:22",
+  "end": "3:16:45"
+ },
+ {
+  "n": 64,
+  "task": "Third table after the rush: wipe both long sides where the orders lay and leave the cloth there",
+  "start_frame": 393522,
+  "end_frame": 398557,
+  "start": "3:16:45",
+  "end": "3:19:16"
+ },
+ {
+  "n": 65,
+  "task": "Order 10 is asked for at the front: bring the red pair from the south hall and match it there",
+  "start_frame": 398557,
+  "end_frame": 406617,
+  "start": "3:19:16",
+  "end": "3:23:18"
+ },
+ {
+  "n": 66,
+  "task": "Order 5: wash it, light and dark apart: the light half into big washer 1, the dark half into big washer 3",
+  "start_frame": 406617,
+  "end_frame": 424007,
+  "start": "3:23:18",
+  "end": "3:32:00"
+ },
+ {
+  "n": 67,
+  "task": "Order 8: the dark half is washed: navy socks and two dark towels out of big washer 4, the towels on end on the first corner table",
+  "start_frame": 424007,
+  "end_frame": 437201,
+  "start": "3:32:00",
+  "end": "3:38:36"
+ },
+ {
+  "n": 68,
+  "task": "Big washer 4 smells damp after the dark wash: open the door wide and leave it open so that the drum dries",
+  "start_frame": 437201,
+  "end_frame": 439156,
+  "start": "3:38:36",
+  "end": "3:39:34"
+ },
+ {
+  "n": 69,
+  "task": "Big washer 4 is dry inside: shut the door and let it run empty once",
+  "start_frame": 439156,
+  "end_frame": 440182,
+  "start": "3:39:34",
+  "end": "3:40:05"
+ },
+ {
+  "n": 70,
+  "task": "Order 3: the four face cloths are washed before they are handed out: from the front table into big washer 5",
+  "start_frame": 440182,
+  "end_frame": 451872,
+  "start": "3:40:05",
+  "end": "3:45:56"
+ },
+ {
+  "n": 71,
+  "task": "The single red sock is washed: out of big washer 6 and onto the second corner table; the other socks stay in for the next wash",
+  "start_frame": 451872,
+  "end_frame": 457787,
+  "start": "3:45:56",
+  "end": "3:48:53"
+ },
+ {
+  "n": 72,
+  "task": "Order 5: big washer 3 is done: a forgotten face cloth comes out first, then the two dark towels, on end on the third table to cool",
+  "start_frame": 457787,
+  "end_frame": 474998,
+  "start": "3:48:53",
+  "end": "3:57:29"
+ },
+ {
+  "n": 73,
+  "task": "Order 12: a coffee stain on both white towels: from the far table into big washer 3",
+  "start_frame": 474998,
+  "end_frame": 483298,
+  "start": "3:57:29",
+  "end": "4:01:38"
+ },
+ {
+  "n": 74,
+  "task": "Two of the four cleaning cloths are clean: out of big washer 2, one to the second corner table and one to the third table; the other two run once more",
+  "start_frame": 483298,
+  "end_frame": 491902,
+  "start": "4:01:38",
+  "end": "4:05:57"
+ },
+ {
+  "n": 75,
+  "task": "Order 6 comes back: a spot on its two towels: from the front table into big washer 4",
+  "start_frame": 491902,
+  "end_frame": 498003,
+  "start": "4:05:57",
+  "end": "4:09:00"
+ },
+ {
+  "n": 76,
+  "task": "Order 5: the light wash is through: out of big washer 1 and in a row on the sorting table",
+  "start_frame": 498003,
+  "end_frame": 507815,
+  "start": "4:09:00",
+  "end": "4:13:54"
+ },
+ {
+  "n": 77,
+  "task": "Order 7: juice was spilled over the two grey towels: from the window back into big washer 1",
+  "start_frame": 507815,
+  "end_frame": 514239,
+  "start": "4:13:54",
+  "end": "4:17:07"
+ },
+ {
+  "n": 78,
+  "task": "Order 10 looks for a third red sock: carry the red pair from the front table beside the washed one, three in line",
+  "start_frame": 514239,
+  "end_frame": 518040,
+  "start": "4:17:07",
+  "end": "4:19:01"
+ },
+ {
+  "n": 79,
+  "task": "Two clean face cloths for the window seats: one onto the first and one onto the middle window table",
+  "start_frame": 518040,
+  "end_frame": 521690,
+  "start": "4:19:01",
+  "end": "4:20:50"
+ },
+ {
+  "n": 80,
+  "task": "The navy socks join the left over socks in big washer 6 and the machine is started",
+  "start_frame": 521690,
+  "end_frame": 527553,
+  "start": "4:20:50",
+  "end": "4:23:46"
+ },
+ {
+  "n": 81,
+  "task": "Order 5 is folded: set its two light towels on end in the middle of the sorting table for the customer",
+  "start_frame": 527553,
+  "end_frame": 530626,
+  "start": "4:23:46",
+  "end": "4:25:18"
+ },
+ {
+  "n": 82,
+  "task": "The customer of order 5 is at the door: light towels and mint socks to the front table, towels on end, socks as a pair",
+  "start_frame": 530626,
+  "end_frame": 535860,
+  "start": "4:25:18",
+  "end": "4:27:55"
+ },
+ {
+  "n": 83,
+  "task": "Order 8: the dark towels are dry too: lay them in the trolley with the light ones",
+  "start_frame": 535860,
+  "end_frame": 539015,
+  "start": "4:27:55",
+  "end": "4:29:30"
+ },
+ {
+  "n": 84,
+  "task": "Order 7: the juice is out: both grey towels from big washer 1 to the third table, on end",
+  "start_frame": 539015,
+  "end_frame": 552025,
+  "start": "4:29:30",
+  "end": "4:36:00"
+ },
+ {
+  "n": 85,
+  "task": "End of the shift: collect the cleaning cloths from the third table and lay them together on the sorting table for the morning",
+  "start_frame": 552025,
+  "end_frame": 558445,
+  "start": "4:36:00",
+  "end": "4:39:13"
+ },
+ {
+  "n": 86,
+  "task": "The day is over: the two dirty cleaning cloths from the sorting table go into big washer 1",
+  "start_frame": 558445,
+  "end_frame": 565478,
+  "start": "4:39:13",
+  "end": "4:42:44"
+ },
+ {
+  "n": 87,
+  "task": "Order 12: the first white towel is clean: out of big washer 3 and onto the third table; the other one goes round once more",
+  "start_frame": 565478,
+  "end_frame": 572786,
+  "start": "4:42:44",
+  "end": "4:46:23"
+ },
+ {
+  "n": 88,
+  "task": "Order 7 is whole again: the sand towels come from the window and all four become one tower on the third table",
+  "start_frame": 572786,
+  "end_frame": 578468,
+  "start": "4:46:23",
+  "end": "4:49:14"
+ },
+ {
+  "n": 89,
+  "task": "The trolley with order 8 is rolled on along the window, out of the way of the last window table",
+  "start_frame": 578468,
+  "end_frame": 579897,
+  "start": "4:49:14",
+  "end": "4:49:56"
+ },
+ {
+  "n": 90,
+  "task": "Order 6: the white towel is clean: out of big washer 4 and onto the first corner table; the blue one stays in for a second wash",
+  "start_frame": 579897,
+  "end_frame": 586503,
+  "start": "4:49:56",
+  "end": "4:53:15"
+ },
+ {
+  "n": 91,
+  "task": "Dark colours together: the three red socks of order 10 join the blue towel in big washer 4 and the machine is started",
+  "start_frame": 586503,
+  "end_frame": 595629,
+  "start": "4:53:15",
+  "end": "4:57:48"
+ },
+ {
+  "n": 92,
+  "task": "Order 12: the clean white towel is still damp: from the third table into dryer 5 and start it",
+  "start_frame": 595629,
+  "end_frame": 602637,
+  "start": "4:57:48",
+  "end": "5:01:19"
+ },
+ {
+  "n": 93,
+  "task": "A cleaning cloth is needed again: one comes out of big washer 1 and onto the second corner table, the other one stays in",
+  "start_frame": 602637,
+  "end_frame": 608138,
+  "start": "5:01:19",
+  "end": "5:04:04"
+ }
+]
